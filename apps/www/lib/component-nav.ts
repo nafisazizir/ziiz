@@ -7,6 +7,7 @@ export const componentItems = [
   { name: "Attachment", href: "/components/attachment" },
   { name: "Avatar", href: "/components/avatar" },
   { name: "Badge", href: "/components/badge" },
+  { name: "Banner", href: "/components/banner" },
   { name: "Breadcrumb", href: "/components/breadcrumb" },
   { name: "Bubble", href: "/components/bubble" },
   { name: "Button", href: "/components/button" },

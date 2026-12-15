@@ -1,0 +1,177 @@
+---
+title: Banner
+description: Displays a full-width strip for a state that covers the whole app or a workspace.
+---
+
+<ComponentPreview name="banner-demo" previewClassName="p-6" />
+
+The `Banner` component is a flat strip that runs edge to edge across the top of a layout region. Use it for a state that affects everything below it until someone resolves it, such as an overdue payment, a rollback, or maintenance. For a message tied to one section or form, use [`Alert`](/components/alert). For a passing confirmation, use [`Toast`](/components/toast).
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ziiz/banner
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps className="mb-0 pt-2">
+
+<Step>Install the following dependencies:</Step>
+
+```bash
+npm install class-variance-authority
+```
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<RegistrySource name="banner" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx showLineNumbers
+import {
+  Banner,
+  BannerAction,
+  BannerContent,
+  BannerIcon,
+} from "@/components/ui/banner"
+```
+
+```tsx showLineNumbers
+<Banner variant="warning">
+  <BannerIcon>
+    <IconRotate />
+  </BannerIcon>
+  <BannerContent>Production was rolled back.</BannerContent>
+  <BannerAction>Undo Rollback</BannerAction>
+</Banner>
+```
+
+## Composition
+
+Use the following composition to build a banner:
+
+```text
+Banner
+├── BannerIcon
+├── BannerContent
+└── BannerAction
+```
+
+## Variants
+
+Match `variant` to how urgent the state is.
+
+<ComponentPreview name="banner-variants" previewClassName="p-6" />
+
+| Variant   | Use it for                                                       |
+| --------- | ---------------------------------------------------------------- |
+| `default` | A routine notice, such as scheduled maintenance.                 |
+| `success` | A positive temporary state, such as a protection that is on.     |
+| `warning` | An exceptional state that needs action soon, such as a rollback. |
+| `error`   | A state that needs action now, such as a failed payment.         |
+
+## Placement
+
+Render the banner as the first child of the region it covers, above the header, so it spans the full width. The banner draws only a bottom border, so it sits flush against the edges of its container.
+
+<ComponentPreview name="banner-layout" previewClassName="p-6" />
+
+## Links
+
+`BannerAction` renders a `<button>`. When the resolution is another page, pass `render={<a href="…" />}` so it is a real link. It keeps the same look either way: an underlined label one shade stronger than the message.
+
+<ComponentPreview name="banner-link" previewClassName="p-6" />
+
+## Guidelines
+
+- Write `BannerContent` as one sentence that names the impact, such as "Your Pro trial ends in 3 days." The variant carries the severity, so leave out openers like "Heads up".
+- Give the action a verb and a noun that resolves the state, such as "Update Payment Method".
+- Show one banner at a time. Stacked banners hide the most urgent one.
+- `Banner` has no close button. If the message can go away without the state being resolved, it belongs in an `Alert` or a `Toast`. If your app needs dismissal, add your own close button after `BannerAction`.
+
+## Building an App Banner
+
+Keep product rules in your app. Wrap `Banner` in a component that fixes the copy, the variant, and the action for one state, and decides when it shows:
+
+```tsx showLineNumbers
+export function PaymentFailedBanner({ project }: { project: Project }) {
+  if (project.billing.status !== "past_due") return null
+
+  return (
+    <Banner variant="error" role="alert">
+      <BannerIcon>
+        <IconAlertTriangle />
+      </BannerIcon>
+      <BannerContent>
+        Payment failed. Update your card before {project.name} is paused.
+      </BannerContent>
+      <BannerAction render={<a href="/billing" />}>
+        Update Payment Method
+      </BannerAction>
+    </Banner>
+  )
+}
+```
+
+## Accessibility
+
+`Banner` has no role by default, because a banner that is already on the page when it loads needs none: screen readers read it as ordinary content. When a banner appears while someone is using the page, add `role="status"` so it is announced, or `role="alert"` for the `error` variant so it is announced right away.
+
+`BannerIcon` is decorative and hidden from assistive tech with `aria-hidden`, so `BannerContent` must carry the full meaning.
+
+## API Reference
+
+### Banner
+
+The root strip. The file also exports `bannerVariants` for composing the banner styles into custom components.
+
+| Prop        | Type                                             | Default     | Description                                      |
+| ----------- | ------------------------------------------------ | ----------- | ------------------------------------------------ |
+| `variant`   | `"default" \| "success" \| "warning" \| "error"` | `"default"` | The banner's tint.                               |
+| `className` | `string`                                         | -           | Additional classes to apply to the root element. |
+
+### BannerIcon
+
+A decorative icon slot. Hidden from assistive tech with `aria-hidden`.
+
+| Prop        | Type     | Default | Description                                   |
+| ----------- | -------- | ------- | --------------------------------------------- |
+| `className` | `string` | -       | Additional classes to apply to the icon slot. |
+
+### BannerContent
+
+The banner's message, rendered as a paragraph.
+
+| Prop        | Type     | Default | Description                                      |
+| ----------- | -------- | ------- | ------------------------------------------------ |
+| `className` | `string` | -       | Additional classes to apply to the content slot. |
+
+### BannerAction
+
+The underlined text action that resolves the state, tinted to match the variant. Renders a `<button>` by default.
+
+| Prop        | Type                       | Default | Description                                    |
+| ----------- | -------------------------- | ------- | ---------------------------------------------- |
+| `render`    | `ReactElement \| function` | -       | Render as a different element, such as a link. |
+| `className` | `string`                   | -       | Additional classes to apply to the action.     |

@@ -54,6 +54,7 @@ function CodeCollapsible({
           variant="outline"
           size="sm"
           data-slot="code-collapsible-trigger"
+          className="text-gray-1000"
           aria-expanded={open}
           aria-controls={id}
           onClick={() => setOpen((o) => !o)}

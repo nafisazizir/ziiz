@@ -55,7 +55,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Textarea } from "@/components/ui/textarea"
 import { Toggle } from "@/components/ui/toggle"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
@@ -513,20 +512,6 @@ const groups: Group[] = [
               <ComboboxChipsInput data-text placeholder="Add fruit" />
             </ComboboxChips>
           </Combobox>
-        ),
-      },
-      {
-        label: "Tabs",
-        expect: 13,
-        render: () => (
-          <Tabs defaultValue="a">
-            <TabsList data-box>
-              <TabsTrigger data-text value="a">
-                Overview
-              </TabsTrigger>
-              <TabsTrigger value="b">Activity</TabsTrigger>
-            </TabsList>
-          </Tabs>
         ),
       },
     ],

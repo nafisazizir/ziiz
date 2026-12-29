@@ -168,16 +168,12 @@ export function SettingsDialog({
                 onChange={(e) => setQuery(e.target.value)}
               />
             </InputGroup>
-            <TabsList className="w-full border-transparent p-0">
+            <TabsList className="w-full">
               {groups.map((group, i) => (
                 <React.Fragment key={group[0].id}>
                   {i > 0 ? <Separator className="my-2 w-auto" /> : null}
                   {group.map((s) => (
-                    <TabsTrigger
-                      key={s.id}
-                      value={s.id}
-                      className="h-8 flex-none"
-                    >
+                    <TabsTrigger key={s.id} value={s.id}>
                       <s.icon data-icon="inline-start" />
                       {s.label}
                     </TabsTrigger>

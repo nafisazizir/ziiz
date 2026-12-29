@@ -1,5 +1,6 @@
 "use client"
 
+import * as React from "react"
 import { Tabs as TabsPrimitive } from "@base-ui/react/tabs"
 import { cva, type VariantProps } from "class-variance-authority"
 
@@ -29,7 +30,9 @@ const tabsListVariants = cva(
   {
     variants: {
       variant: {
-        default: "border border-gray-alpha-400 bg-transparent",
+        // No frame: the triggers are ghost buttons and only the active
+        // pill shows.
+        default: "gap-0.5 bg-transparent p-0 data-horizontal:h-8",
         line: "gap-1 bg-transparent",
       },
       shape: {
@@ -37,22 +40,40 @@ const tabsListVariants = cva(
         rounded: "",
       },
     },
-    // Concentric with the pill triggers: 4px of border and padding around
-    // a 27px trigger, or a 30px one when vertical.
-    compoundVariants: [
-      {
-        variant: "default",
-        shape: "rounded",
-        className:
-          "rounded-full data-vertical:rounded-[calc(var(--spacing)*4.75)]",
-      },
-    ],
     defaultVariants: {
       variant: "default",
       shape: "default",
     },
   }
 )
+
+// Button sm's corner: the md radius, capped so a 32px pill stays a
+// rounded rectangle. Shared by the default triggers and their indicator.
+const smRadius =
+  "rounded-[min(var(--radius-md),calc(10px*var(--radius-scale)))]"
+
+// Trigger sizing lives in cva, keyed by the list's variant through context,
+// so a className on a trigger still overrides it.
+const tabsTriggerVariants = cva("", {
+  variants: {
+    variant: {
+      // Button's sm size: 32px, text 12px in, the icon side 10px.
+      default: [
+        smRadius,
+        "h-8 gap-1 px-3 hover:not-data-active:bg-gray-alpha-100 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 data-vertical:flex-none",
+      ],
+      line: "h-[calc(100%-1px)] gap-1.5 px-2 py-1 has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5",
+    },
+  },
+  defaultVariants: {
+    variant: "default",
+  },
+})
+
+const TabsListContext =
+  React.createContext<VariantProps<typeof tabsListVariants>["variant"]>(
+    "default"
+  )
 
 function TabsList({
   className,
@@ -70,24 +91,31 @@ function TabsList({
       className={cn(tabsListVariants({ variant, shape }), className)}
       {...props}
     >
-      {children}
+      <TabsListContext.Provider value={variant}>
+        {children}
+      </TabsListContext.Provider>
       <span
         ref={active}
         aria-hidden
         data-hidden=""
         data-slot="tabs-indicator"
-        className="pointer-events-none absolute top-0 left-0 -z-1 rounded-md bg-gray-alpha-200 transition-[translate,width,height,opacity] duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-data-[shape=rounded]/tabs-list:rounded-full group-data-[variant=line]/tabs-list:bg-transparent group-data-[variant=line]/tabs-list:after:absolute group-data-[variant=line]/tabs-list:after:bg-gray-1000 group-data-horizontal/tabs-list:after:inset-x-px group-data-horizontal/tabs-list:after:-bottom-1 group-data-horizontal/tabs-list:after:h-0.5 group-data-vertical/tabs-list:after:inset-y-px group-data-vertical/tabs-list:after:-right-[3px] group-data-vertical/tabs-list:after:w-0.5 data-hidden:opacity-0 data-hidden:delay-50 motion-reduce:transition-[opacity]"
+        className={cn(
+          "pointer-events-none absolute top-0 left-0 -z-1 rounded-md bg-gray-alpha-200 transition-[translate,width,height,opacity] duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-data-[shape=rounded]/tabs-list:rounded-full group-data-[variant=line]/tabs-list:bg-transparent group-data-[variant=line]/tabs-list:after:absolute group-data-[variant=line]/tabs-list:after:bg-gray-1000 group-data-horizontal/tabs-list:after:inset-x-px group-data-horizontal/tabs-list:after:-bottom-1 group-data-horizontal/tabs-list:after:h-0.5 group-data-vertical/tabs-list:after:inset-y-px group-data-vertical/tabs-list:after:-right-[3px] group-data-vertical/tabs-list:after:w-0.5 data-hidden:opacity-0 data-hidden:delay-50 motion-reduce:transition-[opacity]",
+          variant === "default" && smRadius
+        )}
       />
     </TabsPrimitive.List>
   )
 }
 
 function TabsTrigger({ className, ...props }: TabsPrimitive.Tab.Props) {
+  const variant = React.useContext(TabsListContext)
   return (
     <TabsPrimitive.Tab
       data-slot="tabs-trigger"
       className={cn(
-        "relative inline-flex h-[calc(100%-1px)] flex-1 items-center justify-center gap-1.5 rounded-md border border-transparent px-2 py-1 text-button-14 whitespace-nowrap text-gray-900 transition-colors group-data-[shape=rounded]/tabs-list:rounded-full hover:text-gray-1000 focus-visible:border-gray-600 focus-visible:ring-3 focus-visible:ring-gray-600/50 focus-visible:outline-1 focus-visible:outline-gray-600 disabled:pointer-events-none disabled:opacity-50 has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-vertical:w-full data-vertical:justify-start [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+        "relative inline-flex flex-1 items-center justify-center rounded-md border border-transparent text-button-14 whitespace-nowrap text-gray-900 transition-colors group-data-[shape=rounded]/tabs-list:rounded-full hover:text-gray-1000 focus-visible:border-gray-600 focus-visible:ring-3 focus-visible:ring-gray-600/50 focus-visible:outline-1 focus-visible:outline-gray-600 disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-vertical:w-full data-vertical:justify-start [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+        tabsTriggerVariants({ variant }),
         "group-data-[variant=line]/tabs-list:bg-transparent group-data-[variant=line]/tabs-list:data-active:bg-transparent",
         "data-active:bg-gray-alpha-200 data-active:text-gray-1000 group-data-glide/tabs-list:data-active:bg-transparent",
         "after:absolute after:bg-gray-1000 after:opacity-0 after:transition-opacity group-data-glide/tabs-list:after:hidden group-data-[variant=line]/tabs-list:data-active:after:opacity-100 data-horizontal:after:inset-x-0 data-horizontal:after:bottom-[-5px] data-horizontal:after:h-0.5 data-vertical:after:inset-y-0 data-vertical:after:-right-1 data-vertical:after:w-0.5",

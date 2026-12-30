@@ -71,10 +71,14 @@ function useGlide(...lit: string[]) {
 
       list.setAttribute("data-glide", "")
       place(true)
+      // A state change places the highlight before the next paint, so it
+      // starts moving in the frame the new item turns active, not one after.
       const mutations = new MutationObserver((records) => {
         const own = (m: MutationRecord) =>
           m.target === el || (m.target === list && m.type === "attributes")
-        if (!records.every(own)) queue()
+        if (records.every(own)) return
+        cancelAnimationFrame(frame)
+        place()
       })
       mutations.observe(list, {
         subtree: true,

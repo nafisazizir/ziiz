@@ -1,5 +1,5 @@
 // money.x.com/en/i/legal, in the site's order. A slug is the last segment
-// of the document's path there and its route under /money-x; the one entry
+// of the document's path there and its route under /showcases/hairline/money; the one entry
 // with an href instead lives on another site.
 export type LegalDoc = { title: string; slug?: string; href?: string }
 

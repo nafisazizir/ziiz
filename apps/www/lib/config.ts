@@ -25,13 +25,13 @@ export const siteConfig = {
       ],
     },
     {
+      label: "Themes",
+      items: [{ name: "Gallery", href: "/themes" }],
+    },
+    {
       label: "Playground",
       items: [
-        { name: "Palettes", href: "/playground" },
-        { name: "X Business clone", href: "/business-x" },
-        { name: "X Money clone", href: "/money-x" },
-        { name: "X Help Center clone", href: "/help-x" },
-        { name: "Claude clone", href: "/claude-ai" },
+        { name: "Palette lab", href: "/playground" },
         { name: "X art", href: "/playground/x-art" },
         { name: "Pattern art", href: "/playground/pattern-art" },
         { name: "Letters", href: "/playground/letters" },
@@ -54,7 +54,7 @@ function covers(pathname: string, href: string) {
 
 // A nested page keeps its parent's entry marked (a blog post lights up "All
 // posts") unless a longer entry claims it, so /playground/inset marks "Inset
-// check" alone and not the palettes that live at /playground.
+// check" alone and not the palette lab that lives at /playground.
 export function isActiveHref(pathname: string, href: string) {
   return (
     covers(pathname, href) &&

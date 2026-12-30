@@ -47,7 +47,9 @@ export function getArticle(
 
 export function getArticleParams() {
   return searchIndex.map((entry) => {
-    const [category, ...slug] = entry.href.replace("/help-x/", "").split("/")
+    const [category, ...slug] = entry.href
+      .replace("/showcases/hairline/help-center/", "")
+      .split("/")
     return { category, slug }
   })
 }

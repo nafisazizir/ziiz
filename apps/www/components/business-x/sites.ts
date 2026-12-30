@@ -10,7 +10,7 @@ export type NavEntry = {
   match?: string[]
 }
 
-// Every document under money.x.com's legal index sits at /money-x/<slug>,
+// Every document under money.x.com's legal index sits at /showcases/hairline/money/<slug>,
 // beside the index, so the Legal link names them.
 const legalPaths = [
   "acceptable-use-policy",
@@ -27,7 +27,7 @@ const legalPaths = [
   "stored-value-account",
   "terms-and-conditions",
   "usa-patriot-act",
-].map((slug) => `/money-x/${slug}`)
+].map((slug) => `/showcases/hairline/money/${slug}`)
 
 export type SiteKey = "business" | "money" | "help"
 
@@ -45,66 +45,78 @@ export const sites: Record<
   business: {
     name: "Business",
     domain: "business.x.com",
-    href: "/business-x",
+    href: "/showcases/hairline",
     nav: [
-      { title: "Introduction", href: "/business-x" },
+      { title: "Introduction", href: "/showcases/hairline" },
       {
         title: "Basics",
-        href: "/business-x/basics",
+        href: "/showcases/hairline/basics",
         items: [
-          { title: "Overview", href: "/business-x/basics" },
-          { title: "Why X", href: "/business-x/basics/intro-x-for-business" },
+          { title: "Overview", href: "/showcases/hairline/basics" },
+          {
+            title: "Why X",
+            href: "/showcases/hairline/basics/intro-x-for-business",
+          },
           {
             title: "Get your business started with X",
-            href: "/business-x/basics/get-your-business-started-with-x",
+            href: "/showcases/hairline/basics/get-your-business-started-with-x",
           },
         ],
       },
       {
         title: "Advertising",
-        href: "/business-x/advertising",
+        href: "/showcases/hairline/advertising",
         items: [
-          { title: "Overview", href: "/business-x/advertising" },
+          { title: "Overview", href: "/showcases/hairline/advertising" },
           {
             title: "Get started",
-            href: "/business-x/advertising/get-started-with-twitter-ads",
+            href: "/showcases/hairline/advertising/get-started-with-twitter-ads",
           },
           {
             title: "Best practices",
-            href: "/business-x/advertising/creative-best-practices",
+            href: "/showcases/hairline/advertising/creative-best-practices",
           },
-          { title: "Measurement", href: "/business-x/advertising/measurement" },
-          { title: "Success Stories", href: "/business-x/success-stories" },
+          {
+            title: "Measurement",
+            href: "/showcases/hairline/advertising/measurement",
+          },
+          {
+            title: "Success Stories",
+            href: "/showcases/hairline/success-stories",
+          },
         ],
       },
       {
         title: "Products",
-        href: "/business-x/products",
+        href: "/showcases/hairline/products",
         items: [
-          { title: "Overview", href: "/business-x/products" },
+          { title: "Overview", href: "/showcases/hairline/products" },
           {
             title: "Vertical Video Ads",
-            href: "/business-x/products/vertical-video-ads",
+            href: "/showcases/hairline/products/vertical-video-ads",
           },
-          { title: "X Spaces", href: "/business-x/products/x-spaces" },
+          { title: "X Spaces", href: "/showcases/hairline/products/x-spaces" },
           {
             title: "Amplify Sponsorships",
-            href: "/business-x/products/amplify-sponsorships",
+            href: "/showcases/hairline/products/amplify-sponsorships",
           },
-          { title: "X Shopping", href: "/business-x/products/shopping" },
+          {
+            title: "X Shopping",
+            href: "/showcases/hairline/products/shopping",
+          },
           {
             title: "Timeline Takeovers",
-            href: "/business-x/products/timeline-takeovers",
+            href: "/showcases/hairline/products/timeline-takeovers",
           },
           {
             title: "Spotlight Takeovers",
-            href: "/business-x/products/spotlight-takeovers",
+            href: "/showcases/hairline/products/spotlight-takeovers",
           },
         ],
       },
-      { title: "Resources", href: "/business-x/resources" },
-      { title: "Help Center", href: "/business-x/help" },
-      { title: "Blog", href: "/business-x/blog" },
+      { title: "Resources", href: "/showcases/hairline/resources" },
+      { title: "Help Center", href: "/showcases/hairline/help" },
+      { title: "Blog", href: "/showcases/hairline/blog" },
       {
         title: "Premium Business",
         href: "https://x.com/i/premium_business",
@@ -114,28 +126,41 @@ export const sites: Record<
   money: {
     name: "Money",
     domain: "money.x.com",
-    href: "/money-x",
+    href: "/showcases/hairline/money",
     nav: [
-      { title: "Overview", href: "/money-x" },
-      { title: "Features", href: "/money-x#features" },
+      { title: "Overview", href: "/showcases/hairline/money" },
+      { title: "Features", href: "/showcases/hairline/money#features" },
       { title: "Updates", href: "https://x.com/XMoney", external: true },
-      { title: "Help", href: "/money-x/faq" },
-      { title: "Legal", href: "/money-x/legal", match: legalPaths },
+      { title: "Help", href: "/showcases/hairline/money/faq" },
+      {
+        title: "Legal",
+        href: "/showcases/hairline/money/legal",
+        match: legalPaths,
+      },
     ],
   },
   help: {
     name: "Help Center",
     domain: "help.x.com",
-    href: "/help-x",
+    href: "/showcases/hairline/help-center",
     nav: [
-      { title: "Home", href: "/help-x" },
-      { title: "Using >x<", href: "/help-x/using-x" },
-      { title: "Managing your Account", href: "/help-x/managing-your-account" },
-      { title: "Safety and Security", href: "/help-x/safety-and-security" },
-      { title: "Rules and Policies", href: "/help-x/rules-and-policies" },
+      { title: "Home", href: "/showcases/hairline/help-center" },
+      { title: "Using >x<", href: "/showcases/hairline/help-center/using-x" },
+      {
+        title: "Managing your Account",
+        href: "/showcases/hairline/help-center/managing-your-account",
+      },
+      {
+        title: "Safety and Security",
+        href: "/showcases/hairline/help-center/safety-and-security",
+      },
+      {
+        title: "Rules and Policies",
+        href: "/showcases/hairline/help-center/rules-and-policies",
+      },
       {
         title: "Business and Advertising",
-        href: "/help-x/business-and-advertising",
+        href: "/showcases/hairline/help-center/business-and-advertising",
       },
     ],
   },

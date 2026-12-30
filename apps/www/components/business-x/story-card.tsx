@@ -27,7 +27,7 @@ export function StoryCard({
   dark?: boolean
   className?: string
 }) {
-  const href = `/business-x/success-stories/${story.slug}`
+  const href = `/showcases/hairline/success-stories/${story.slug}`
   return (
     <li className={cn("flex flex-col gap-2", className)}>
       <div className="flex items-center justify-between gap-2 text-label-13 text-gray-1000">

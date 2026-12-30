@@ -57,7 +57,7 @@ const questions: Question[] = [
     a: [
       [
         "Premium+ users are eligible for 6.00% APY. All other users may be eligible for a boosted APY of 6.00% when Qualifying Direct Deposit requirements are met. New York residents do not obtain APY, interest, or interest boosts on Stored Value Accounts. See ",
-        { a: "/money-x/interest-faq", r: ["here"] },
+        { a: "/showcases/hairline/money/interest-faq", r: ["here"] },
         " for details, eligibility, and current rates.",
       ],
     ],
@@ -91,7 +91,7 @@ export function MoneyFaq() {
           shape="rounded"
           size="sm"
           nativeButton={false}
-          render={<Link href="/money-x/faq" />}
+          render={<Link href="/showcases/hairline/money/faq" />}
           className="mt-6"
         >
           See more FAQs

@@ -137,7 +137,7 @@ export function BlogList({ posts }: { posts: Post[] }) {
 }
 
 function Card({ post }: { post: Post }) {
-  const href = `/business-x/blog/${post.slug}`
+  const href = `/showcases/hairline/blog/${post.slug}`
   return (
     <li className="flex flex-col gap-2 md:h-full">
       <Link href={href} aria-hidden tabIndex={-1} className="block">

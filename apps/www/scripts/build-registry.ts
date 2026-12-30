@@ -13,6 +13,10 @@
 //                                  packages and CSS imports an app needs
 //   ../../.agents/skills/ziiz/  -> registry:file, the consumer skill,
 //                                  installed to the same path in the app
+//   themes/<id>/                -> registry:item theme-<id>: THEME.md as the
+//                                  skill .agents/skills/ziiz-theme-<id>, and
+//                                  the palette's tokens when the theme has a
+//                                  recipe.ts
 //
 // Dependencies are read off each file's imports: `@/components/ui/x` becomes
 // a registryDependency on `@ziiz/x`, `@/lib/utils` one on `@ziiz/utils`, a
@@ -34,8 +38,36 @@
 import fs from "node:fs"
 import path from "node:path"
 import { execFileSync } from "node:child_process"
+import * as nodeModule from "node:module"
+import { pathToFileURL } from "node:url"
 
 const ROOT = process.cwd()
+
+// A theme's tokens come from the generator the site itself runs, which
+// imports through the app's `@/` alias. Plain node does not know it, so this
+// hook maps it the way tsconfig's paths do.
+// registerHooks is newer than this repo's @types/node.
+type Resolve = (specifier: string, context: unknown) => unknown
+const { registerHooks } = nodeModule as unknown as {
+  registerHooks(hooks: {
+    resolve(specifier: string, context: unknown, next: Resolve): unknown
+  }): void
+}
+registerHooks({
+  resolve(specifier, context, next) {
+    if (!specifier.startsWith("@/")) return next(specifier, context)
+    return next(
+      pathToFileURL(path.join(ROOT, `${specifier.slice(2)}.ts`)).href,
+      context
+    )
+  },
+})
+
+type Tokens = Record<string, string>
+const appModule = (file: string) =>
+  import(pathToFileURL(path.join(ROOT, file)).href)
+const { recipePalettes } = await appModule("lib/palettes.ts")
+const { paletteTokens } = await appModule("lib/color-ramp.ts")
 const REGISTRY_JSON = path.join(ROOT, "registry.json")
 const REGISTRY_OUT = path.join(ROOT, "public/r")
 const NAMESPACE = "@ziiz"
@@ -62,7 +94,7 @@ type RegistryItem = {
   dependencies?: string[]
   registryDependencies?: string[]
   files: RegistryFile[]
-  css?: Record<string, Record<string, never>>
+  css?: Record<string, Record<string, string>>
   docs?: string
 }
 
@@ -224,7 +256,7 @@ function item(
   }
 }
 
-function buildItems(): RegistryItem[] {
+async function buildItems(): Promise<RegistryItem[]> {
   const uiDir = path.join(ROOT, "components/ui")
 
   const ui = fs
@@ -301,7 +333,64 @@ function buildItems(): RegistryItem[] {
     docs: "Installed to .agents/skills/ziiz/. Claude Code, Codex and Cursor read that folder; for another client, point it there or symlink it.",
   }
 
-  return [...ui, ...docs, ...hooks, ...lib, theme, skill]
+  return [...ui, ...docs, ...hooks, ...lib, theme, skill, ...(await themes())]
+}
+
+const THEMES_DIR = path.join(ROOT, "themes")
+
+// One item per theme folder. THEME.md is already a skill (its frontmatter is
+// a name and a description), so it installs as one. A theme with a recipe
+// also writes its light and dark tokens after the ziiz theme's own, which
+// they override at the same specificity.
+async function themes(): Promise<RegistryItem[]> {
+  const ids = fs
+    .readdirSync(THEMES_DIR, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort()
+
+  return Promise.all(
+    ids.map(async (id) => {
+      const file = path.join(THEMES_DIR, id, "THEME.md")
+      const source = fs.readFileSync(file, "utf8")
+      const skill = frontmatter(source, "name")
+      const description = frontmatter(source, "description")
+      if (skill !== `ziiz-theme-${id}` || !description) {
+        throw new Error(
+          `${rel(file)}: needs name ziiz-theme-${id} and a description`
+        )
+      }
+
+      let css: RegistryItem["css"]
+      if (fs.existsSync(path.join(THEMES_DIR, id, "recipe.ts"))) {
+        const recipe = (await appModule(`themes/${id}/recipe.ts`))[id]
+        if (!recipe) throw new Error(`themes/${id}/recipe.ts: export ${id}`)
+        const palettes = recipePalettes(recipe)
+        css = {
+          ":root": paletteTokens(palettes.light) as Tokens,
+          ".dark": paletteTokens(palettes.dark) as Tokens,
+        }
+      }
+
+      const name = id === "ziiz" ? id : id[0].toUpperCase() + id.slice(1)
+      return {
+        name: `theme-${id}`,
+        type: "registry:item" as const,
+        title: `${name} theme`,
+        description,
+        registryDependencies: [`${NAMESPACE}/theme`, `${NAMESPACE}/skill`],
+        files: [
+          {
+            path: rel(file),
+            type: "registry:file" as const,
+            target: `.agents/skills/${skill}/SKILL.md`,
+          },
+        ],
+        ...(css ? { css } : {}),
+        docs: `Installed to .agents/skills/${skill}/. Follow its Foundations section for the typeface; the CLI does not add fonts.`,
+      }
+    })
+  )
 }
 
 function writeManifest(items: RegistryItem[]) {
@@ -405,7 +494,7 @@ ${entries}
   return pages.length
 }
 
-const items = buildItems()
+const items = await buildItems()
 verifyCoverage(items)
 writeManifest(items)
 

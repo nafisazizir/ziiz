@@ -16,6 +16,7 @@ this repository. `apps/www` is the docs site that dogfoods both.
 packages/theme        @nafisazizir/ziiz: theme.css, shadcn.css, src/cn.ts, src/shiki.ts
 apps/www/components   ui/ (published), docs/ (published primitives), examples/, mdx/
 apps/www/content      docs/ (foundation pages, components/<name>.mdx), blog/
+apps/www/themes       <id>/THEME.md (published as @ziiz/theme-<id>), showcase.md, runs.md
 apps/www/scripts      build-registry.ts, check-docs.ts
 apps/www/public/r     the built registry, committed
 .agents/skills        migrate-component (maintainers), ziiz (consumers, also published)
@@ -28,7 +29,7 @@ pnpm dev                          # builds the theme, then apps/www on :3000
 pnpm build                        # theme, registry, then next build
 pnpm typecheck && pnpm lint
 pnpm docs:check                   # frontmatter, sidebar coverage, internal links
-pnpm --filter www registry:build  # after touching ui, docs primitives, hooks, skills or component pages
+pnpm --filter www registry:build  # after touching ui, docs primitives, hooks, skills, themes or component pages
 ```
 
 ## Rules

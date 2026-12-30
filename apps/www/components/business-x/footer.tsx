@@ -35,7 +35,7 @@ const groups = [
       { label: "Status", href: "https://docs.x.com/status" },
       {
         label: "Accessibility",
-        href: "/help-x/resources/accessibility",
+        href: "/showcases/hairline/help-center/resources/accessibility",
       },
       { label: "Embed a post", href: "https://publish.x.com" },
       { label: "Privacy center", href: "https://privacy.x.com" },
@@ -60,17 +60,17 @@ const groups = [
   {
     title: "Help",
     links: [
-      { label: "Help Center", href: "/help-x" },
-      { label: "Using >x<", href: "/help-x/using-x" },
+      { label: "Help Center", href: "/showcases/hairline/help-center" },
+      { label: "Using >x<", href: "/showcases/hairline/help-center/using-x" },
       {
         label: "Managing your account",
-        href: "/help-x/managing-your-account",
+        href: "/showcases/hairline/help-center/managing-your-account",
       },
       {
         label: "Rules and policies",
-        href: "/help-x/rules-and-policies",
+        href: "/showcases/hairline/help-center/rules-and-policies",
       },
-      { label: "Contact us", href: "/help-x/forms" },
+      { label: "Contact us", href: "/showcases/hairline/help-center/forms" },
     ],
   },
   {
@@ -91,8 +91,8 @@ const groups = [
     title: "Business resources",
     links: [
       { label: "Advertise", href: "https://ads.x.com" },
-      { label: ">x< for business", href: "/business-x" },
-      { label: "Resources and guides", href: "/business-x/resources" },
+      { label: ">x< for business", href: "/showcases/hairline" },
+      { label: "Resources and guides", href: "/showcases/hairline/resources" },
     ],
   },
 ]

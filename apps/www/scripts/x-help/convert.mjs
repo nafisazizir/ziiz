@@ -26,7 +26,7 @@ const CATEGORIES = {
   resources: "Resources",
 }
 // help.x.com redirects this one to money.x.com's FAQ.
-const MOVED = { "using-x/x-money-faqs": "/money-x/faq" }
+const MOVED = { "using-x/x-money-faqs": "/showcases/hairline/money/faq" }
 
 const files = []
 const walk = (dir) => {
@@ -49,7 +49,7 @@ const known = {
 
 // Runs in the page. Returns { title, description, crumbs, toc, blocks, warnings }.
 const CONVERT = ({ site, tabs, accordions, known, fallbackTitle }) => {
-  const moved = { "using-x/x-money-faqs": "/money-x/faq" }
+  const moved = { "using-x/x-money-faqs": "/showcases/hairline/money/faq" }
   const warnings = []
   const helpSet = new Set(known.help),
     moneySet = new Set(known.money)
@@ -76,17 +76,17 @@ const CONVERT = ({ site, tabs, accordions, known, fallbackTitle }) => {
       u.host === "help.twitter.com" ||
       u.host === "support.x.com"
     ) {
-      if (p === "") return "/help-x" + hash
+      if (p === "") return "/showcases/hairline/help-center" + hash
       if (moved[p]) return moved[p] + hash
-      if (helpSet.has(p)) return `/help-x/${p}${hash}`
-      if (p === "forms") return "/help-x/forms"
+      if (helpSet.has(p)) return `/showcases/hairline/help-center/${p}${hash}`
+      if (p === "forms") return "/showcases/hairline/help-center/forms"
       return `https://help.x.com/en/${p}${u.search}${hash}`
     }
     if (u.host === "money.x.com" || u.host === "money-support.x.com") {
       const s = p.replace(/^i\//, "")
-      if (s === "") return "/money-x" + hash
-      if (s === "legal") return "/money-x/legal"
-      if (moneySet.has(s)) return `/money-x/${s}${hash}`
+      if (s === "") return "/showcases/hairline/money" + hash
+      if (s === "legal") return "/showcases/hairline/money/legal"
+      if (moneySet.has(s)) return `/showcases/hairline/money/${s}${hash}`
       return u.href
     }
     return u.href
@@ -496,7 +496,7 @@ for (const p of helpPaths) {
   )
   search.push({
     title: doc.title,
-    href: `/help-x/${p}`,
+    href: `/showcases/hairline/help-center/${p}`,
     category: CATEGORIES[category],
   })
 }
@@ -553,7 +553,7 @@ for (const slug of Object.keys(CATEGORIES)) {
       const p = url.pathname.replace(/^\/en\//, "").replace(/^\/|\/$/g, "")
       if (MOVED[p]) item.href = MOVED[p]
       else if (url.host === "help.x.com" && articlePaths.has(p))
-        item.href = `/help-x/${p}${url.hash}`
+        item.href = `/showcases/hairline/help-center/${p}${url.hash}`
       else item.href = url.href
     }
   }

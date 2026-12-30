@@ -54,14 +54,16 @@ export function BlogPost({ post }: { post: Post }) {
             aria-label="Back to Blog"
             nativeButton={false}
             className="-ml-3 text-gray-900"
-            render={<Link href="/business-x/blog" />}
+            render={<Link href="/showcases/hairline/blog" />}
           >
             <IconArrowLeft />
           </Button>
           <Breadcrumb className="min-w-0">
             <BreadcrumbList className="flex-nowrap">
               <BreadcrumbItem className="shrink-0">
-                <BreadcrumbLink render={<Link href="/business-x/blog" />}>
+                <BreadcrumbLink
+                  render={<Link href="/showcases/hairline/blog" />}
+                >
                   Blog
                 </BreadcrumbLink>
               </BreadcrumbItem>

@@ -17,7 +17,7 @@ How the article data under `components/help-x/data` and
    `components/business-x/doc.ts`: one JSON file per article and document,
    plus `categories.json` (each category's titled runs of links) and
    `search.json` (title, route and category of every article). Links between
-   the scraped pages become clone routes (`/help-x/...`, `/money-x/...`);
+   the scraped pages become clone routes (`/showcases/hairline/help-center/...`, `/showcases/hairline/money/...`);
    every other link stays absolute. Images and videos keep their dimensions
    only. The three pages help.x.com still serves in its older design
    (cookies, glossary, accessibility) go through the same converter by their

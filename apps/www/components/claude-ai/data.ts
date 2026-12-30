@@ -1,7 +1,7 @@
 /* Fixtures for the claude.ai clone. Every chat, project and artifact is
  * invented; times are fixed strings so pages render the same every time. */
 
-export const BASE = "/claude-ai"
+export const BASE = "/showcases/claude"
 
 export const USER = {
   name: "Nafis",

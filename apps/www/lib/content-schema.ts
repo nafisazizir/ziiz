@@ -13,3 +13,10 @@ export const blogFrontmatterSchema = pageSchema.extend({
   // The filter the list page sorts a post under.
   category: z.string().default("Notes"),
 })
+
+// A theme's THEME.md is also an agent skill (SKILL.md once installed), so it
+// carries the two fields a skill takes and nothing a skill loader rejects.
+export const themeFrontmatterSchema = z.object({
+  name: z.string().regex(/^ziiz-theme-[a-z]+$/),
+  description: z.string(),
+})

@@ -71,7 +71,7 @@ export function DocsPageSkeleton() {
 // match and the prose stays centred. 784 less the lg padding is the same
 // 720px measure a blog post uses. The toc is the rail alone, so it drops
 // away with the rail on a narrow viewport.
-function DocsFrame({
+export function DocsFrame({
   rail,
   children,
   ...props

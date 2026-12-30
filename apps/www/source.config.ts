@@ -1,9 +1,14 @@
 import { ziizShikiOptions } from "@nafisazizir/ziiz/shiki"
-import { defineConfig, defineDocs } from "fumadocs-mdx/config"
+import {
+  defineCollections,
+  defineConfig,
+  defineDocs,
+} from "fumadocs-mdx/config"
 
 import {
   blogFrontmatterSchema,
   contentFrontmatterSchema,
+  themeFrontmatterSchema,
 } from "./lib/content-schema"
 
 // One pipeline for both collections: the same MDX options, highlighter and
@@ -28,6 +33,17 @@ export const blog = defineDocs({
     schema: blogFrontmatterSchema,
     postprocess,
   },
+})
+
+// Each theme's instructions, themes/<id>/THEME.md. The same file ships as
+// the theme's agent skill, so its frontmatter is a skill's: name and
+// description, no title.
+export const themes = defineCollections({
+  type: "doc",
+  dir: "themes",
+  files: ["*/THEME.md"],
+  schema: themeFrontmatterSchema,
+  postprocess,
 })
 
 export default defineConfig({

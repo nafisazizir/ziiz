@@ -1,11 +1,11 @@
-/* The palette library: every theme the /playground page offers, each one a
- * recipe the generator turns into a full light and dark palette. How the
- * branded ones were arrived at is in lib/color-ramp.md, "The library". */
+/* The palette library: every palette the palette lab offers, the stock one
+ * and each theme's recipe (themes/<id>/recipe.ts), which the generator turns
+ * into a full light and dark palette. How each recipe was arrived at is in
+ * lib/color-ramp.md, "The library". */
 
 import {
   currentPalette,
   hexToOklch,
-  NO_TINT,
   paletteTokens,
   uniformPalette,
   type Anchor,
@@ -16,6 +16,7 @@ import {
   type Theme,
 } from "@/lib/color-ramp"
 import { seedPalette, seedTheme } from "@/lib/seed-palette"
+import { graphite } from "@/themes/graphite/recipe"
 
 export const THEMES: Theme[] = ["light", "dark"]
 
@@ -66,63 +67,13 @@ export function seedPalettes(
   }
 }
 
-/* Oat, designed 2026-11-18: milk chocolate on a page halfway between warm
- * paper and Cursor's olive cream, softened hues, an espresso dark. */
-const OAT: Recipe = {
-  endpoints: {
-    light: { floor: "#FAF9F5", ceiling: "#28251F" },
-    dark: { floor: "#181510", ceiling: "#F0ECE6" },
-  },
-  tint: {
-    light: { hue: 84, strength: 0.11 },
-    dark: { hue: 76, strength: 0.17 },
-  },
-  anchors: {
-    blue: { hue: 248, solid: 56, hover: 50, saturation: 0.6 },
-    red: { hue: 26, solid: 57, hover: 51, saturation: 0.82 },
-    // Gold, 22° off the brand, so a warning never reads as brand.
-    amber: { hue: 84, solid: 80, hover: 75.5, saturation: 0.8 },
-    green: { hue: 140, solid: 60, hover: 54, saturation: 0.62 },
-    teal: { hue: 188, solid: 62, hover: 55, saturation: 0.58 },
-    purple: { hue: 310, solid: 55, hover: 48.5, saturation: 0.55 },
-    pink: { hue: 4, solid: 63, hover: 58.5, saturation: 0.65 },
-  },
-  // #795533, white on it at 6.6:1.
-  brand: {
-    name: "Milk chocolate",
-    anchor: { hue: 62, solid: 48, hover: 42, saturation: 0.62 },
-  },
-}
-
-/* Graphite, measured from claude.ai 2026-11-20: pure gray, a white page and
- * a #191919 dark one, ink at 90% and 93%. No brand: the app's clay marks
- * only its logo. Each hue's 700 is the app's fill, its 800 the fill's
- * hover; red takes the light-mode fill (#C83839) in both themes. */
-const GRAPHITE: Recipe = {
-  endpoints: {
-    light: { floor: "#FFFFFF", ceiling: "#191919" },
-    dark: { floor: "#191919", ceiling: "#EFEFEF" },
-  },
-  tint: { light: NO_TINT, dark: NO_TINT },
-  anchors: {
-    blue: { hue: 254.81, solid: 59.17, hover: 54.96, saturation: 0.888 },
-    red: { hue: 25, solid: 55.79, hover: 51.64, saturation: 0.801 },
-    amber: { hue: 78.54, solid: 81.38, hover: 75.22, saturation: 0.98 },
-    green: { hue: 143.71, solid: 61.68, hover: 57.14, saturation: 0.976 },
-    teal: { hue: 173.23, solid: 61.77, hover: 55.39, saturation: 0.998 },
-    purple: { hue: 287.18, solid: 58.14, hover: 53.98, saturation: 0.823 },
-    pink: { hue: 358.58, solid: 59.58, hover: 54.79, saturation: 0.744 },
-  },
-}
-
 export const LIBRARY: LibraryEntry[] = [
   {
     id: "ziiz",
     name: "ziiz",
     palettes: { light: currentPalette("light"), dark: currentPalette("dark") },
   },
-  { id: "oat", name: "Oat", palettes: recipePalettes(OAT) },
-  { id: "graphite", name: "Graphite", palettes: recipePalettes(GRAPHITE) },
+  { id: "graphite", name: "Graphite", palettes: recipePalettes(graphite) },
 ]
 
 export const SHIPPED = LIBRARY[0]

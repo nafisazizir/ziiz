@@ -17,6 +17,8 @@ type Collection = {
   dir: string
   baseUrl: string
   required: string[]
+  // Only files with this name count, routed by their folder.
+  file?: string
 }
 
 const COLLECTIONS: Collection[] = [
@@ -26,10 +28,23 @@ const COLLECTIONS: Collection[] = [
     baseUrl: "/blog",
     required: ["title", "description", "date"],
   },
+  {
+    dir: "themes",
+    baseUrl: "/themes",
+    required: ["name", "description"],
+    file: "THEME.md",
+  },
 ]
 
 // Routes that exist outside the content collections.
-const STATIC_ROUTES = ["/", "/blog", "/rss.xml", "/llms.txt", "/llms-full.txt"]
+const STATIC_ROUTES = [
+  "/",
+  "/blog",
+  "/themes",
+  "/rss.xml",
+  "/llms.txt",
+  "/llms-full.txt",
+]
 
 const problems: string[] = []
 
@@ -54,7 +69,17 @@ function readFrontmatter(source: string): Record<string, string> | null {
   return data
 }
 
+function filesOf(collection: Collection) {
+  const files = walk(path.join(ROOT, collection.dir))
+  return collection.file
+    ? files.filter((f) => path.basename(f) === collection.file)
+    : files
+}
+
 function routeFor(collection: Collection, file: string) {
+  if (collection.file) {
+    return `${collection.baseUrl}/${path.basename(path.dirname(file))}`
+  }
   const rel = path
     .relative(path.join(ROOT, collection.dir), file)
     .replace(/\\/g, "/")
@@ -69,7 +94,7 @@ const routes = new Set<string>(STATIC_ROUTES)
 const docsRoutes: string[] = []
 
 for (const collection of COLLECTIONS) {
-  for (const file of walk(path.join(ROOT, collection.dir))) {
+  for (const file of filesOf(collection)) {
     const rel = path.relative(ROOT, file)
     const source = fs.readFileSync(file, "utf8")
     const data = readFrontmatter(source)
@@ -117,7 +142,7 @@ function stripCode(source: string) {
 }
 
 for (const collection of COLLECTIONS) {
-  for (const file of walk(path.join(ROOT, collection.dir))) {
+  for (const file of filesOf(collection)) {
     const rel = path.relative(ROOT, file)
     const source = stripCode(fs.readFileSync(file, "utf8"))
     for (const match of source.matchAll(LINK_RE)) {

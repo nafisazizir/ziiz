@@ -31,7 +31,10 @@ export function HelpArticleView({ article }: { article: HelpArticle }) {
   const crumbs =
     article.crumbs.length > 0
       ? article.crumbs
-      : [{ title: "Help Center", href: "/help-x" }, { title: article.title }]
+      : [
+          { title: "Help Center", href: "/showcases/hairline/help-center" },
+          { title: article.title },
+        ]
 
   return (
     <DocTocProvider toc={article.toc}>

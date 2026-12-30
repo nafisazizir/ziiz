@@ -121,7 +121,7 @@ export function HelpHero() {
                   }}
                 >
                   <Link
-                    href={`/help-x/${slug}`}
+                    href={`/showcases/hairline/help-center/${slug}`}
                     className="block size-full rounded-xs outline-offset-2 outline-gray-1000 focus-visible:outline-2"
                   >
                     <span className="sr-only">{label}</span>
@@ -258,7 +258,11 @@ export function HelpCategories() {
                     shape="rounded"
                     size="sm"
                     nativeButton={false}
-                    render={<Link href={`/help-x/${category.slug}`} />}
+                    render={
+                      <Link
+                        href={`/showcases/hairline/help-center/${category.slug}`}
+                      />
+                    }
                   >
                     See all Articles
                   </Button>
@@ -267,7 +271,7 @@ export function HelpCategories() {
               <ArticleList
                 items={category.items.map(([title, path]) => ({
                   title,
-                  href: `/help-x/${path}`,
+                  href: `/showcases/hairline/help-center/${path}`,
                 }))}
                 className="h-14 px-3 py-4"
               />
@@ -284,25 +288,25 @@ const resources = [
     icon: IconRosetteDiscountCheck,
     title: "About >x< Premium",
     copy: "What >x< Premium includes, how the three tiers compare, and how to subscribe.",
-    href: "/help-x/using-x/x-premium",
+    href: "/showcases/hairline/help-center/using-x/x-premium",
   },
   {
     icon: IconCurrentLocation,
     title: "Identifying information for a post",
     copy: "How to find and copy the URL for any post, Moment, List, Space, or Community on >x<.",
-    href: "/help-x/using-x/post-and-moment-url",
+    href: "/showcases/hairline/help-center/using-x/post-and-moment-url",
   },
   {
     icon: IconBulb,
     title: 'About your "For you" timeline on >x<',
     copy: 'How your "For you" timeline works, what you see, and how to switch timelines.',
-    href: "/help-x/using-x/x-timeline",
+    href: "/showcases/hairline/help-center/using-x/x-timeline",
   },
   {
     icon: IconArrowBackUp,
     title: "Undo Post",
     copy: "How to retract a post before it goes live, and how to adjust the undo window duration.",
-    href: "/help-x/using-x/undo-post",
+    href: "/showcases/hairline/help-center/using-x/undo-post",
   },
 ]
 

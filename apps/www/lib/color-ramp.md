@@ -97,7 +97,7 @@ C = saturation × min(UNIFORM_CHROMA[step] × chromaLimit(L, H), TINT_CEILING[st
   whose secondary hues are deliberately muted (Granola's sit at 0.5–0.77)
   sets it below 1; its brand anchor stays on the edge. In light it skips the
   subtle steps 100–300: near white the gamut edge is already narrow, and
-  muting them a second time washes a highlight out to nothing (Oat's milk
+  muting them a second time washes a highlight out to nothing (a milk
   chocolate tint went from C 0.027 to 0.017). Dark tints have room and stay
   muted.
 
@@ -316,14 +316,12 @@ and keeps `blue-100` at `#EBF3FF`.
 
 ### The library
 
-Every palette on `/playground` is a recipe in `lib/palettes.ts`: endpoints,
-a tint per theme, and optionally anchors and a brand. The page shows only
-the result; how each recipe was arrived at lives here.
+Every palette in the palette lab (`/playground`) is either the stock ramp
+or a theme's recipe in `themes/<id>/recipe.ts`: endpoints, a tint per
+theme, and optionally anchors and a brand. `lib/palettes.ts` turns each
+into the `LIBRARY`. The page shows only the result; how each recipe was
+arrived at lives here.
 
-- **Oat** (2026-11-18) is designed, not measured: milk chocolate `#795533`
-  on a page halfway between warm paper and Cursor's olive cream (hue 84 at
-  0.11), softened hues, amber moved to gold, an espresso dark. It is the
-  palette that forced `TEXT_DEPTH` and the light-tint saturation rule.
 - **Graphite** (2026-11-20) is measured from claude.ai's live `--cds-*`
   tokens in both modes: pure gray, page `#FFFFFF` and `#191919`, ink at
   90% and 93% (`#191919`, `#EFEFEF`), sidebar `#FAFAFA` and `#1F1F1F`,
@@ -338,7 +336,7 @@ the result; how each recipe was arrived at lives here.
   the 4% dark hairline.
 - **Custom** is one colour and a strength, through `seedTheme`.
 
-To add one, add a recipe to `LIBRARY`. To base one on a real product,
+To add one, give a theme a `recipe.ts` and list it in `LIBRARY`. To base one on a real product,
 measure it with `scripts/brand-colors` and fit the recipe to what it
 reports.
 
@@ -392,7 +390,8 @@ True in all seven shipped ramps. A hue whose anchor is high (amber at 77)
 will fold back below its own hover step if 900 is pinned to a shared scale,
 and a ramp that reverses there reads as muddy rather than merely dark.
 
-A dark anchor breaks the other way. Oat's milk chocolate hovers at L42, so
+A dark anchor breaks the other way. A milk chocolate brand (`#795533`, from a
+since-retired palette) hovers at L42, so
 900 had to land at L41: darker than gray-900 (L57), with so little chroma
 that a brand highlight read as ink. In light, `TEXT_DEPTH` (7) stops 900 that
 far below gray-900 instead, so it folds back past 800 to L50 at C 0.085.

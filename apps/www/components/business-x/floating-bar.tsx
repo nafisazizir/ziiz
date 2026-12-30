@@ -23,7 +23,7 @@ export function FloatingBar() {
               shape="rounded"
               variant="secondary"
               nativeButton={false}
-              render={<Link href="/business-x/advertising#contact" />}
+              render={<Link href="/showcases/hairline/advertising#contact" />}
             >
               Talk to an expert
             </Button>

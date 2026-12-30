@@ -48,13 +48,6 @@ async function ThemePage({ params }: { params: Promise<{ id: string }> }) {
             <dd>
               <PaletteStrip entry={theme.palette} />
             </dd>
-            <dt className="text-label-13 text-gray-900">Typeface</dt>
-            <dd
-              className="text-copy-16 text-gray-1000"
-              style={{ fontFamily: theme.sans.family }}
-            >
-              {theme.sans.name}
-            </dd>
             <dt className="text-label-13 text-gray-900">Install</dt>
             <dd>
               <code className="text-copy-13-mono text-gray-1000">

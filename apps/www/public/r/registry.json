@@ -1416,7 +1416,7 @@
       "name": "theme-graphite",
       "type": "registry:item",
       "title": "Graphite theme",
-      "description": "The Graphite look for a ziiz app, a quiet gray and dense UI after claude.ai. Use when building or reviewing a chat, assistant or agent app on Graphite, or choosing its palette, typeface, component sizes or layout.",
+      "description": "The Graphite look for a ziiz app, a quiet gray and dense UI after claude.ai. Use when building or reviewing a chat, assistant or agent app on Graphite, or choosing its palette, component sizes or layout.",
       "registryDependencies": [
         "@ziiz/theme",
         "@ziiz/skill"

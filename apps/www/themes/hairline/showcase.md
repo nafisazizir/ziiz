@@ -39,5 +39,5 @@ Check each at 375px, 1024px and 1440px, in light and dark.
       are no photos, gradients or shadows.
 - [ ] Buttons are rounded pills.
 - [ ] On a phone the rail is a sheet behind a 56px header.
-- [ ] The text is Public Sans.
+- [ ] The text is Inter.
 - [ ] No off-system classes (the `ziiz` skill's review checklist passes).

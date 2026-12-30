@@ -38,5 +38,5 @@ Check each at 375px and 1280px, in light and dark.
 - [ ] The reply reads at full ink in `typeset`.
 - [ ] Cards have hairline borders and no shadow.
 - [ ] The page never scrolls; the sidebar and main pane scroll on their own.
-- [ ] The text is DM Sans.
+- [ ] The text is Inter.
 - [ ] No off-system classes (the `ziiz` skill's review checklist passes).

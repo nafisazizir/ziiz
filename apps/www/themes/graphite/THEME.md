@@ -1,6 +1,6 @@
 ---
 name: ziiz-theme-graphite
-description: The Graphite look for a ziiz app, a quiet gray and dense UI after claude.ai. Use when building or reviewing a chat, assistant or agent app on Graphite, or choosing its palette, typeface, component sizes or layout.
+description: The Graphite look for a ziiz app, a quiet gray and dense UI after claude.ai. Use when building or reviewing a chat, assistant or agent app on Graphite, or choosing its palette, component sizes or layout.
 ---
 
 Graphite is for apps where a conversation or a list of work is the content:
@@ -36,14 +36,13 @@ and a `#191919` dark one, ink at `#191919` and `#EFEFEF`.
   its own color; nothing else does.
 - **Hues** are fitted to claude.ai's fills: each 700 is a fill, its 800 the
   fill's hover. Red is `#C83839` in both modes; white on it clears 5.1:1.
-- **Typeface.** DM Sans for `--font-sans` and Geist Mono for
-  `--font-mono`. DM Sans stands in for Anthropic's own sans, which is not
-  free to use. Load the variable files so the roles' 450 weight lands:
+- **Typeface.** The site's own: Inter (variable, upright and italic) for
+  `--font-sans`, Geist Mono for `--font-mono`, the same as every ziiz theme.
 
 ```tsx title="app/layout.tsx"
-import { DM_Sans, Geist_Mono } from "next/font/google"
+import { Geist_Mono, Inter } from "next/font/google"
 
-const sans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" })
+const sans = Inter({ subsets: ["latin"], variable: "--font-sans" })
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" })
 ```
 

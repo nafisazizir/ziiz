@@ -31,14 +31,13 @@ npx shadcn@latest add @ziiz/theme-hairline
 
 - **No brand color.** Hues appear only in a product mock that needs one,
   such as a chart or a status.
-- **Typeface.** Public Sans for `--font-sans` and Geist Mono for
-  `--font-mono`. Public Sans stands in for X's Chirp, which is not free to
-  use. Load the variable file so the roles' 450 weight lands:
+- **Typeface.** The site's own: Inter (variable, upright and italic) for
+  `--font-sans`, Geist Mono for `--font-mono`, the same as every ziiz theme.
 
 ```tsx title="app/layout.tsx"
-import { Geist_Mono, Public_Sans } from "next/font/google"
+import { Geist_Mono, Inter } from "next/font/google"
 
-const sans = Public_Sans({ subsets: ["latin"], variable: "--font-sans" })
+const sans = Inter({ subsets: ["latin"], variable: "--font-sans" })
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" })
 ```
 

@@ -6,14 +6,15 @@ import { cn } from "@/lib/utils"
 
 // Shared by the field-style controls. Focus darkens the default border and
 // leaves secondary and ghost as they rest; the caret shows it. A pill fits
-// single-line fields only.
+// single-line fields only. A select trigger whose popup is open takes the
+// hover look and steps one further when hovered.
 const inputVariants = cva("", {
   variants: {
     variant: {
       default:
-        "border-gray-alpha-400 bg-background-100 focus-within:border-gray-800 not-focus-within:hover:border-gray-alpha-500",
+        "border-gray-alpha-400 bg-background-100 focus-within:border-gray-800 not-focus-within:hover:border-gray-alpha-500 data-popup-open:border-gray-alpha-500 data-popup-open:hover:border-gray-alpha-600",
       secondary:
-        "border-transparent bg-gray-100 not-focus-within:hover:bg-gray-200",
+        "border-transparent bg-gray-100 not-focus-within:hover:bg-gray-200 data-popup-open:bg-gray-200 data-popup-open:hover:bg-gray-300",
       ghost: "border-transparent bg-transparent",
     },
     shape: {

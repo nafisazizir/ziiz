@@ -24,10 +24,10 @@ import {
 import { IconCheck } from "@tabler/icons-react"
 
 function Menubar({ className, children, ...props }: MenubarPrimitive.Props) {
-  const glide = useGlide(
-    "[data-slot=menubar-trigger][aria-expanded=true]",
-    "[data-slot=menubar-trigger]:hover:not([data-disabled])"
-  )
+  // The pill marks the open menu only; hover is the trigger's own fill, which
+  // sits over the pill so the open trigger reads a step darker under the
+  // pointer, as on Tabs.
+  const glide = useGlide("[data-slot=menubar-trigger][aria-expanded=true]")
   return (
     <MenubarPrimitive
       data-slot="menubar"
@@ -73,7 +73,7 @@ function MenubarTrigger({
     <DropdownMenuTrigger
       data-slot="menubar-trigger"
       className={cn(
-        "flex items-center rounded-sm px-2 py-1 text-button-14 outline-hidden select-none",
+        "flex items-center rounded-sm px-2 py-1 text-button-14 outline-hidden transition-colors select-none hover:bg-gray-alpha-100 data-disabled:hover:bg-transparent",
         className
       )}
       {...props}

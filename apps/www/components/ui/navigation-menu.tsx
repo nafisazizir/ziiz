@@ -34,11 +34,10 @@ function NavigationMenuList({
   children,
   ...props
 }: React.ComponentPropsWithRef<typeof NavigationMenuPrimitive.List>) {
-  const glide = useGlide(
-    ":is([data-slot=navigation-menu-trigger],[data-slot=navigation-menu-link]):hover",
-    "[data-slot=navigation-menu-trigger][data-popup-open]",
-    ":is([data-slot=navigation-menu-trigger],[data-slot=navigation-menu-link]):focus-visible"
-  )
+  // The pill marks the open trigger only; hover and focus are the trigger's
+  // own fill, which sits over the pill so the open trigger reads a step
+  // darker under the pointer, as on Tabs.
+  const glide = useGlide("[data-slot=navigation-menu-trigger][data-popup-open]")
   return (
     <NavigationMenuPrimitive.List
       data-slot="navigation-menu-list"
@@ -75,7 +74,7 @@ function NavigationMenuItem({
 }
 
 const navigationMenuTriggerStyle = cva(
-  "group/navigation-menu-trigger inline-flex h-9 w-max items-center justify-center rounded-md px-4 py-2 text-button-14 transition-colors outline-none focus-visible:ring-3 focus-visible:ring-gray-600/50 focus-visible:outline-1 disabled:pointer-events-none disabled:opacity-50"
+  "group/navigation-menu-trigger inline-flex h-9 w-max items-center justify-center rounded-md px-4 py-2 text-button-14 transition-colors outline-none hover:bg-gray-alpha-100 focus-visible:bg-gray-alpha-100 focus-visible:ring-3 focus-visible:ring-gray-600/50 focus-visible:outline-1 disabled:pointer-events-none disabled:opacity-50 data-[active=true]:hover:bg-gray-alpha-300"
 )
 
 function NavigationMenuTrigger({

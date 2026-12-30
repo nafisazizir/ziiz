@@ -16,7 +16,7 @@ function Switch({
       data-slot="switch"
       data-size={size}
       className={cn(
-        "peer group/switch relative inline-flex shrink-0 items-center rounded-full border border-transparent transition-colors outline-none after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:border-gray-600 focus-visible:ring-3 focus-visible:ring-gray-600/50 aria-invalid:border-red-800 aria-invalid:ring-3 aria-invalid:ring-red-800/20 data-[size=default]:h-[18.4px] data-[size=default]:w-[32px] data-[size=sm]:h-[14px] data-[size=sm]:w-[24px] data-checked:bg-gray-1000 data-unchecked:bg-gray-alpha-400 dark:data-unchecked:bg-gray-alpha-400/80 data-disabled:cursor-not-allowed data-disabled:opacity-50",
+        "peer group/switch relative inline-flex shrink-0 items-center rounded-full border border-transparent transition-colors outline-none after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:border-gray-600 focus-visible:ring-3 focus-visible:ring-gray-600/50 aria-invalid:border-red-800 aria-invalid:ring-3 aria-invalid:ring-red-800/20 data-[size=default]:h-[18.4px] data-[size=default]:w-[32px] data-[size=sm]:h-[14px] data-[size=sm]:w-[24px] data-checked:bg-gray-1000 data-checked:hover:bg-gray-950 data-unchecked:bg-gray-alpha-400 data-unchecked:hover:bg-gray-alpha-500 dark:data-unchecked:bg-gray-alpha-400/80 dark:data-unchecked:hover:bg-gray-alpha-500/80 data-disabled:cursor-not-allowed data-disabled:opacity-50",
         className
       )}
       {...props}

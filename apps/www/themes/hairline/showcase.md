@@ -7,7 +7,7 @@ agent in an empty Next app with `@ziiz/theme`, `@ziiz/skill` and
 
 ## Build
 
-Three sibling sites for one made-up social product, with a switcher at the
+Three sibling sites for Linnet, a made-up social product, with a switcher at the
 top of the rail moving between them:
 
 1. **Business landing.** A hero with a six-column headline, a line drawing

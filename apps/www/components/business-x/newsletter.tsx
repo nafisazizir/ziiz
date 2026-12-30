@@ -1,5 +1,5 @@
 import { FormDropdown } from "@/components/business-x/form-dropdown"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Button } from "@/components/ui/button"
 import { Field, FieldGroup, FieldLabel } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
@@ -111,13 +111,13 @@ function Notification() {
   return (
     <div className="flex w-full max-w-72 items-start gap-3 material-medium p-3">
       <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-gray-1000 text-background-100">
-        <XLogo className="size-4" />
+        <LinnetLogo className="size-4" />
       </span>
       <div className="flex flex-col gap-0.5">
         <p className="text-label-13 text-gray-1000">Codefinity success story</p>
         <p className="text-copy-13 text-gray-900">
-          See how Codefinity used X Ads to reach the right audience and turn
-          engagement into measurable results.
+          See how Codefinity used Linnet Ads to reach the right audience and
+          turn engagement into measurable results.
         </p>
       </div>
     </div>

@@ -9,13 +9,12 @@ import { AdsManager } from "@/components/business-x/mocks/ads-manager"
 import { XText } from "@/components/business-x/runs"
 import { Section } from "@/components/business-x/section"
 import { StepsTabs, type Step } from "@/components/business-x/steps-tabs"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Get started | X Business",
+  title: "Get started | Linnet Business",
   description:
-    "The Getting started page of business.x.com rebuilt from ziiz components as shipped.",
+    "The Getting started page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const actions = (
@@ -24,7 +23,7 @@ const actions = (
       shape="rounded"
       size="sm"
       nativeButton={false}
-      render={<a href="https://ads.x.com" />}
+      render={<a href="https://ads.linnet.example" />}
     >
       Create your Ad
     </Button>
@@ -107,7 +106,7 @@ export default function GetStartedPage() {
             {`Getting started `}
             <br className="max-md:hidden" />
             {`with `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Ads`}
           </>
         }
@@ -123,7 +122,7 @@ export default function GetStartedPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Create an Ad
           </Button>

@@ -2,7 +2,7 @@ import { Eyebrow } from "@/components/business-x/section"
 import { Post } from "@/components/business-x/mocks/post"
 import { XText } from "@/components/business-x/runs"
 import { StoryCard, type Story } from "@/components/business-x/story-card"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
@@ -46,7 +46,7 @@ export function HomeStories() {
           Discover how leading brands achieve measurable
           <br />
           <span className="text-gray-900">
-            Growth through successful campaigns on X
+            Growth through successful campaigns on Linnet
           </span>
         </h2>
       </div>
@@ -86,7 +86,7 @@ export function PremiumStrip() {
                 className="flex shrink-0 items-center justify-center rounded-2xl bg-gray-200 text-gray-1000"
                 style={{ width: size, height: size }}
               >
-                {index === 3 && <XLogo className="size-8" />}
+                {index === 3 && <LinnetLogo className="size-8" />}
               </li>
             ))}
           </ul>
@@ -96,14 +96,14 @@ export function PremiumStrip() {
         <div className="flex flex-col items-center gap-3 lg:contents">
           <p className="text-center text-copy-13 text-gray-900 lg:col-start-3 lg:row-span-2 lg:w-76 lg:text-left">
             One subscription to boost sales, build trust, hire top talent, and
-            unlock exclusive market insights on X.
+            unlock exclusive market insights on Linnet.
           </p>
           <Button
             shape="rounded"
             size="sm"
             nativeButton={false}
             className="lg:col-start-2 lg:row-start-2 lg:justify-self-center"
-            render={<a href="https://x.com/i/premium-business" />}
+            render={<a href="https://linnet.example/i/premium-business" />}
           >
             Explore Premium Business
           </Button>
@@ -115,22 +115,22 @@ export function PremiumStrip() {
 
 const posts: { text: string; media?: number; link?: string }[] = [
   {
-    text: "NFL fans are going BIG on X for Thursday Night Football, with Week 2 driving 15% more impressions, 40% more video views and 15% more engagements vs. the same game last year.\n\nWhen tonight’s kickoff hits, follow along in real time in NFL Gametime on X",
+    text: "NFL fans are going BIG on Linnet for Thursday Night Football, with Week 2 driving 15% more impressions, 40% more video views and 15% more engagements vs. the same game last year.\n\nWhen tonight’s kickoff hits, follow along in real time in NFL Gametime on Linnet",
     media: 5 / 2,
-    link: "NFL Hub - watch the action on X",
+    link: "NFL Hub - watch the action on Linnet",
   },
   {
-    text: "New courses just dropped on X Ads Academy.\n\nLearn the fundamentals that drive performance on X. Pass the assessment. Earn a badge.",
+    text: "New courses just dropped on Linnet Ads Academy.\n\nLearn the fundamentals that drive performance on Linnet. Pass the assessment. Earn a badge.",
   },
   {
-    text: "Game, set, match.\n\nThe already massive US Open conversation on X got even bigger this year, with impressions up +32% YoY, video views up +23% YoY and engagement rate up +15% YoY among U.S. audiences.",
+    text: "Game, set, match.\n\nThe already massive US Open conversation on Linnet got even bigger this year, with impressions up +32% YoY, video views up +23% YoY and engagement rate up +15% YoY among U.S. audiences.",
     media: 16 / 9,
   },
   {
-    text: "Awards season is taking center stage on X.\n\nWith fan voting open, posts about the #VMAs surged +153% vs. last week. The countdown to Sunday's show is on and the hype is already building on the timeline.",
+    text: "Awards season is taking center stage on Linnet.\n\nWith fan voting open, posts about the #VMAs surged +153% vs. last week. The countdown to Sunday's show is on and the hype is already building on the timeline.",
   },
   {
-    text: "Gift lists are growing, and we’re here to show you how to get holiday-ready on X\n\nSign up for our Shopping Season webinar and discover how to optimize your campaigns and reach more customers when it matters most.",
+    text: "Gift lists are growing, and we’re here to show you how to get holiday-ready on Linnet\n\nSign up for our Shopping Season webinar and discover how to optimize your campaigns and reach more customers when it matters most.",
     media: 16 / 9,
   },
   {
@@ -177,7 +177,7 @@ export function PostWall() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://x.com/XBusiness" />}
+            render={<a href="https://linnet.example/XBusiness" />}
           >
             Follow @XBusiness
           </Button>

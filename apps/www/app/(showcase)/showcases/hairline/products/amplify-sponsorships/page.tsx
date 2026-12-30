@@ -16,9 +16,9 @@ import { Button } from "@/components/ui/button"
 import { IconAward, IconCalendar, IconStar } from "@tabler/icons-react"
 
 export const metadata: Metadata = {
-  title: "Amplify Sponsorships | X Business",
+  title: "Amplify Sponsorships | Linnet Business",
   description:
-    "business.x.com's Amplify Sponsorships page rebuilt from ziiz components as shipped.",
+    "business.linnet.example's Amplify Sponsorships page rebuilt from ziiz components as shipped.",
 }
 
 const rows = [
@@ -94,7 +94,7 @@ const reading = [
   {
     title: "Amplify Sponsorships",
     copy: "For brands seeking maximum impact, Amplify Sponsorships aligns advertisers with premium publishers around major events with a video pre-roll solution.",
-    href: "https://business.x.com/en/help/campaign-setup/amplify-sponsorships",
+    href: "https://business.linnet.example/en/help/campaign-setup/amplify-sponsorships",
     action: "Learn more",
     panel: (
       <PhoneScene share={1.1} className="items-start pt-8">
@@ -105,7 +105,7 @@ const reading = [
   {
     title: "How to create a pre-roll views campaign",
     copy: "Build brand relevance and align with consumers' passion points by running targeted pre-roll ads before videos your customers are watching.",
-    href: "https://business.x.com/en/help/campaign-setup/create-a-pre-roll-views-campaign",
+    href: "https://business.linnet.example/en/help/campaign-setup/create-a-pre-roll-views-campaign",
     action: "Learn more",
     panel: (
       <PhoneScene share={1.1} className="items-start pt-8">

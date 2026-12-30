@@ -35,9 +35,9 @@ import {
 } from "@tabler/icons-react"
 
 export const metadata: Metadata = {
-  title: "Vertical Video Ads | X Business",
+  title: "Vertical Video Ads | Linnet Business",
   description:
-    "business.x.com's Vertical Video Ads page rebuilt from ziiz components as shipped.",
+    "business.linnet.example's Vertical Video Ads page rebuilt from ziiz components as shipped.",
 }
 
 const whyRows = [
@@ -168,8 +168,12 @@ const steps = [
     copy: (
       <p>
         {`Go to `}
-        <a href="https://ads.x.com" target="_blank" rel="noopener noreferrer">
-          ads.x.com
+        <a
+          href="https://ads.linnet.example"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ads.linnet.example
         </a>
         {` and open the campaign form from the side menu. Choose Video views as your objective, then click Next.`}
       </p>
@@ -329,7 +333,7 @@ const reading = [
   {
     title: "Video views campaigns",
     copy: "People come to >x< with a discovery mindset, and relevant, fresh videos are the perfect way to catch their eye.",
-    href: "https://business.x.com/en/help/campaign-setup/create-a-video-views-campaign",
+    href: "https://business.linnet.example/en/help/campaign-setup/create-a-video-views-campaign",
     action: "Read More",
   },
   {
@@ -341,7 +345,7 @@ const reading = [
   {
     title: "Brand Safety at >x<",
     copy: "We serve the public conversation, and we protect the space where it happens. Brands included.",
-    href: "https://business.x.com/en/help/ads-policies/brand-safety",
+    href: "https://business.linnet.example/en/help/ads-policies/brand-safety",
     action: "Read More",
   },
 ]
@@ -364,7 +368,7 @@ export default function VerticalVideoAdsPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Get Started
           </Button>
@@ -476,7 +480,7 @@ export default function VerticalVideoAdsPage() {
           <p>
             {`Navigate to your `}
             <a
-              href="https://ads.x.com"
+              href="https://ads.linnet.example"
               target="_blank"
               rel="noopener noreferrer"
             >

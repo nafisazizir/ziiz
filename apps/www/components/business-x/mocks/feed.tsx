@@ -9,7 +9,7 @@ import {
 
 import { Phone } from "@/components/business-x/mocks/phone"
 import { Post, type PostProps } from "@/components/business-x/mocks/post"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { AspectRatio } from "@/components/ui/aspect-ratio"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
@@ -55,7 +55,7 @@ export function FeedPhone({
         <Avatar size="sm">
           <AvatarFallback>B</AvatarFallback>
         </Avatar>
-        <XLogo className="size-5" />
+        <LinnetLogo className="size-5" />
         <span className="size-6" />
       </div>
       <Tabs value={tab} className="gap-0">

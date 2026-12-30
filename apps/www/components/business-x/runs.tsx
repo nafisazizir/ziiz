@@ -2,24 +2,20 @@ import * as React from "react"
 import Link from "next/link"
 
 import type { Run } from "@/components/business-x/blog"
-import { XLogo } from "@/components/business-x/x-logo"
 
-// Copy from the site keeps ">x<" where it draws its logo inline. Every string
-// passes through here so the mark lands as a glyph-sized SVG on the baseline,
-// the way the hero's title does. A newline in the copy is a line break.
+// Copy from the site keeps ">x<" where x.com drew its logo as a word. The
+// showcase's made-up brand is a name, not a glyph, so the marker reads
+// "Linnet". A newline in the copy is a line break.
 export function XText({ children }: { children: string }) {
-  const parts = children.split(">x<")
-  return parts.map((part, index) => (
-    <React.Fragment key={index}>
-      {index > 0 && <XLogo className="inline size-[0.85em] align-[-0.08em]" />}
-      {part.split("\n").map((line, at) => (
-        <React.Fragment key={at}>
-          {at > 0 && <br />}
-          {line}
-        </React.Fragment>
-      ))}
-    </React.Fragment>
-  ))
+  return children
+    .replaceAll(">x<", "Linnet")
+    .split("\n")
+    .map((line, at) => (
+      <React.Fragment key={at}>
+        {at > 0 && <br />}
+        {line}
+      </React.Fragment>
+    ))
 }
 
 // Inline copy: text, bold, italic, superscript, code and links, nested. A

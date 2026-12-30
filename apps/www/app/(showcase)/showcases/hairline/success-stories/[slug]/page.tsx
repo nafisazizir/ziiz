@@ -22,7 +22,7 @@ export async function generateMetadata({
   const story = getStory(slug)
   if (!story) return {}
   return {
-    title: `${story.brand} | X Business`,
+    title: `${story.brand} | Linnet Business`,
     description: story.description,
   }
 }

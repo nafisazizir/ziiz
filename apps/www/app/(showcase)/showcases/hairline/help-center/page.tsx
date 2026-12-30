@@ -8,9 +8,9 @@ import {
 } from "@/components/help-x/home"
 
 export const metadata: Metadata = {
-  title: "X Help Center",
+  title: "Linnet Help Center",
   description:
-    "The home page of help.x.com rebuilt from ziiz components as shipped.",
+    "The home page of help.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 // help.x.com/en: the greeting and the shelf, the five categories with their

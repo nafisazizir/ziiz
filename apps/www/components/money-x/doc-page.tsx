@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { TextSkeleton, TypesetSkeleton } from "@/components/text-skeleton"
 
-const chat = "https://x.com/i/money/chat"
+const chat = "https://linnet.example/i/money/chat"
 
 // A document on money.x.com: the FAQ or one of the legal terms. The title
 // and the text take the column; a 256px column beside it from 1024px holds

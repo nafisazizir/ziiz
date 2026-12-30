@@ -35,9 +35,9 @@ import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 
 export const metadata: Metadata = {
-  title: "Advertising | X Business",
+  title: "Advertising | Linnet Business",
   description:
-    "The Advertising landing of business.x.com rebuilt from ziiz components as shipped.",
+    "The Advertising landing of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const benefits: Benefit[] = [
@@ -80,7 +80,7 @@ const stepActions = (
       shape="rounded"
       size="sm"
       nativeButton={false}
-      render={<a href="https://ads.x.com" />}
+      render={<a href="https://ads.linnet.example" />}
     >
       Get started
     </Button>
@@ -124,7 +124,9 @@ const steps: Step[] = [
 ]
 
 const create = (
-  <FeatureAction href="https://ads.x.com">Create this format</FeatureAction>
+  <FeatureAction href="https://ads.linnet.example">
+    Create this format
+  </FeatureAction>
 )
 
 const formats: Feature[] = [
@@ -202,8 +204,8 @@ const questions: Question[] = [
     a: [
       [
         "Log into ",
-        { a: "https://ads.x.com", r: ["ads.x.com"] },
-        " with your X account, set your country/time zone/currency (set once), add billing info, then click “Create campaign” and follow the prompts. Optimize your profile with a bio, photo, and link first.",
+        { a: "https://ads.linnet.example", r: ["ads.linnet.example"] },
+        " with your Linnet account, set your country/time zone/currency (set once), add billing info, then click “Create campaign” and follow the prompts. Optimize your profile with a bio, photo, and link first.",
       ],
     ],
   },
@@ -219,7 +221,7 @@ const questions: Question[] = [
     q: "What kind of businesses can advertise?",
     a: [
       [
-        "Most legitimate businesses and organizations can advertise if their account complies with X Rules, Ads Policies, and applicable laws. Restricted categories (e.g., certain political or financial) may need pre-approval.",
+        "Most legitimate businesses and organizations can advertise if their account complies with Linnet Rules, Ads Policies, and applicable laws. Restricted categories (e.g., certain political or financial) may need pre-approval.",
       ],
     ],
   },
@@ -227,7 +229,7 @@ const questions: Question[] = [
     q: "Do I need marketing experience?",
     a: [
       [
-        "No. X Ads Manager offers guided and simplified flows (including one-click sales campaign setup), plus X Ads Academy tutorials and templates for beginners.",
+        "No. Linnet Ads Manager offers guided and simplified flows (including one-click sales campaign setup), plus Linnet Ads Academy tutorials and templates for beginners.",
       ],
     ],
   },
@@ -263,14 +265,14 @@ export default function AdvertisingPage() {
             {`Real results`}
           </>
         }
-        description="Reach high-intent audiences, participate in real-time conversations, and drive measurable business results with X Ads."
+        description="Reach high-intent audiences, participate in real-time conversations, and drive measurable business results with Linnet Ads."
         actions={
           <>
             <Button
               shape="rounded"
               size="sm"
               nativeButton={false}
-              render={<a href="https://ads.x.com" />}
+              render={<a href="https://ads.linnet.example" />}
             >
               Get Started
             </Button>
@@ -290,7 +292,7 @@ export default function AdvertisingPage() {
       <Separator className="mt-10 lg:mt-0" />
       <Section>
         <SectionHeading
-          title="Why advertise on X?"
+          title="Why advertise on Linnet?"
           subtitle="The internet talks here first"
         />
         <BenefitGrid items={benefits} />
@@ -306,7 +308,7 @@ export default function AdvertisingPage() {
                 shape="rounded"
                 size="sm"
                 nativeButton={false}
-                render={<a href="https://ads.x.com" />}
+                render={<a href="https://ads.linnet.example" />}
               >
                 Create your Ad
               </Button>
@@ -328,14 +330,14 @@ export default function AdvertisingPage() {
             {
               value: "2.4x",
               label:
-                "New customer ROAS for men’s apparel advertisers using the new X Ads Manager.",
+                "New customer ROAS for men’s apparel advertisers using the new Linnet Ads Manager.",
               col: 1,
               row: 2,
             },
             {
               value: "18%",
               label:
-                "More conversions from new customers compared to other platforms for retail advertisers on X.",
+                "More conversions from new customers compared to other platforms for retail advertisers on Linnet.",
               height: "lg",
               col: 3,
               row: 1,
@@ -344,14 +346,14 @@ export default function AdvertisingPage() {
             {
               value: "4.74x",
               label:
-                "Incremental lift using in-feed video ads in the new X Ads Manager.",
+                "Incremental lift using in-feed video ads in the new Linnet Ads Manager.",
               col: 5,
               row: 1,
             },
             {
               value: "85%",
               label:
-                "Of net new customers for retailer advertisers came from the new X Ads Manager.",
+                "Of net new customers for retailer advertisers came from the new Linnet Ads Manager.",
               height: "md",
               col: 7,
               row: 1,
@@ -360,14 +362,14 @@ export default function AdvertisingPage() {
         >
           <QuoteTile
             className="lg:col-start-5 lg:row-start-2"
-            quote='"Despite the challenges facing the PC industry, X consistently delivered results. We averaged 10x ROAS across the quarter and never dropped below 4x in any single week."'
+            quote='"Despite the challenges facing the PC industry, Linnet consistently delivered results. We averaged 10x ROAS across the quarter and never dropped below 4x in any single week."'
             name="Skytech Gaming"
           />
         </StatTiles>
       </Section>
       <Section rule tight>
         <StepsTabs
-          title="Start advertising on X"
+          title="Start advertising on Linnet"
           subtitle="Launch your campaign in minutes"
           steps={steps}
         />

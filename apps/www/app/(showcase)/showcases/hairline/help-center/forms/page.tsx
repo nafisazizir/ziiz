@@ -28,12 +28,12 @@ import {
 } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Contact us | X Help Center",
+  title: "Contact us | Linnet Help Center",
   description:
-    "The contact page of help.x.com rebuilt from ziiz components as shipped.",
+    "The contact page of help.linnet.example rebuilt from ziiz components as shipped.",
 }
 
-const forms = "https://help.x.com/en/forms"
+const forms = "https://help.linnet.example/en/forms"
 
 const topics = [
   {
@@ -45,24 +45,24 @@ const topics = [
   {
     icon: IconUser,
     title: "Problems with account access",
-    copy: "Get help logging into X, or with reactivating or deactivating an account.",
+    copy: "Get help logging into Linnet, or with reactivating or deactivating an account.",
     href: `${forms}/account-access`,
   },
   {
     icon: IconEye,
-    title: "Privacy on X",
-    copy: "Get answers about your account and our privacy policies, and request your X information.",
-    href: "https://help.x.com/en/privacy",
+    title: "Privacy on Linnet",
+    copy: "Get answers about your account and our privacy policies, and request your Linnet information.",
+    href: "https://help.linnet.example/en/privacy",
   },
   {
     icon: IconShield,
-    title: "Staying safe on X and sensitive content",
+    title: "Staying safe on Linnet and sensitive content",
     copy: "Report harassment and threats from other accounts, and posts that may violate our rules.",
     href: `${forms}/safety-and-sensitive-content`,
   },
   {
     icon: IconRosetteDiscountCheck,
-    title: "Authenticity on X",
+    title: "Authenticity on Linnet",
     copy: "Report impersonation of a person or brand, and potential platform manipulation or spam.",
     href: `${forms}/authenticity`,
   },
@@ -75,7 +75,7 @@ const topics = [
   {
     icon: IconCurrencyDollar,
     title: "Help with paid features",
-    copy: "Request assistance with paid features like X Premium, Super Follows, or Tips.",
+    copy: "Request assistance with paid features like Linnet Premium, Super Follows, or Tips.",
     href: `${forms}/paid-features/general`,
   },
   {
@@ -88,7 +88,7 @@ const topics = [
 
 const more = [
   {
-    title: "About X Premium",
+    title: "About Linnet Premium",
     topic: "Posts",
     href: "/showcases/hairline/help-center/using-x/x-premium",
   },
@@ -99,12 +99,12 @@ const more = [
   },
   {
     title:
-      "Identifying information for a post, Moment, List, X Space, Community or X Shop",
+      "Identifying information for a post, Moment, List, Linnet Space, Community or Linnet Shop",
     topic: "Posts",
     href: "/showcases/hairline/help-center/using-x/post-and-moment-url",
   },
   {
-    title: "About your For you timeline on X",
+    title: "About your For you timeline on Linnet",
     topic: "Posts",
     href: "/showcases/hairline/help-center/using-x/x-timeline",
   },
@@ -173,7 +173,7 @@ export default function HelpXFormsPage() {
             }
           >
             <IconBrandApple data-icon="inline-start" />
-            Download X for iPhone
+            Download Linnet for iPhone
           </Button>
           <Button
             shape="rounded"
@@ -187,7 +187,7 @@ export default function HelpXFormsPage() {
             }
           >
             <IconBrandAndroid data-icon="inline-start" />
-            Download X for Android
+            Download Linnet for Android
           </Button>
         </div>
       </Section>

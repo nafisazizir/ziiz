@@ -65,7 +65,9 @@ export function HelpArticleView({ article }: { article: HelpArticle }) {
         summary={article.description && <XText>{article.description}</XText>}
         bar={<DocTocBar />}
         rail={<DocTocRail />}
-        footer={<ShareButton title={article.title.replaceAll(">x<", "X")} />}
+        footer={
+          <ShareButton title={article.title.replaceAll(">x<", "Linnet")} />
+        }
       >
         <DocBlocks blocks={article.blocks} />
       </Frame>

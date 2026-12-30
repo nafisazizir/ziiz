@@ -17,13 +17,12 @@ import {
 } from "@/components/business-x/numbered-features"
 import { XText } from "@/components/business-x/runs"
 import { Section, SectionHeading } from "@/components/business-x/section"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Basics | X Business",
+  title: "Basics | Linnet Business",
   description:
-    "The Basics landing of business.x.com rebuilt from ziiz components as shipped.",
+    "The Basics landing of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const steps: Feature[] = [
@@ -39,7 +38,7 @@ const steps: Feature[] = [
     panel: <SignInPhone />,
     wide: true,
     action: (
-      <FeatureAction href="https://business.x.com/en/resources/guides-and-webinars">
+      <FeatureAction href="https://business.linnet.example/en/resources/guides-and-webinars">
         Learn more
       </FeatureAction>
     ),
@@ -72,7 +71,7 @@ const steps: Feature[] = [
     wide: true,
     panelFirst: true,
     action: (
-      <FeatureAction href="https://business.x.com/en/basics/organic-best-practices">
+      <FeatureAction href="https://business.linnet.example/en/basics/organic-best-practices">
         Learn more
       </FeatureAction>
     ),
@@ -90,7 +89,7 @@ export default function BasicsPage() {
             {`Everything you `}
             <br className="max-md:hidden" />
             {`need to build on `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
           </>
         }
         description={
@@ -105,7 +104,7 @@ export default function BasicsPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Create an Ad
           </Button>

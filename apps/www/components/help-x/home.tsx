@@ -26,7 +26,7 @@ const shelf = {
       21.791,
       15.719,
     ],
-    ["using-x", "Using X", 12.118, 77.444, 20.252, 18.057],
+    ["using-x", "Using Linnet", 12.118, 77.444, 20.252, 18.057],
     [
       "safety-and-security",
       "Safety and Security",
@@ -54,7 +54,7 @@ const shelf = {
       50.258,
       10.642,
     ],
-    ["using-x", "Using X", 14.495, 61.411, 41.881, 20.618],
+    ["using-x", "Using Linnet", 14.495, 61.411, 41.881, 20.618],
     [
       "safety-and-security",
       "Safety and Security",

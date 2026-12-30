@@ -9,9 +9,9 @@ import { XText } from "@/components/business-x/runs"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Marketing Calendar | X Business",
+  title: "Marketing Calendar | Linnet Business",
   description:
-    "The 2026 marketing calendar of business.x.com rebuilt from ziiz components as shipped.",
+    "The 2026 marketing calendar of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 // business.x.com/en/resources/x-marketing-calendar: the hero, then the

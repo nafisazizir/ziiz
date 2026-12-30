@@ -18,9 +18,9 @@ import { MoneyPhone } from "@/components/money-x/mocks/screen"
 import { Showcase } from "@/components/money-x/showcase"
 
 export const metadata: Metadata = {
-  title: "X Money — Every dollar works harder on X",
+  title: "Linnet Money — Every dollar works harder on Linnet",
   description:
-    "The home page of money.x.com rebuilt from ziiz components as shipped.",
+    "The home page of money.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const earn = [

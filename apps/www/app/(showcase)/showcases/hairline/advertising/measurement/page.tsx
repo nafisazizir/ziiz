@@ -28,13 +28,12 @@ import {
   Section,
   SplitRow,
 } from "@/components/business-x/section"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Measurement | X Business",
+  title: "Measurement | Linnet Business",
   description:
-    "The X Ads Measurement page of business.x.com rebuilt from ziiz components as shipped.",
+    "The Linnet Ads Measurement page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const link = (href: string, label: string) => (
@@ -50,14 +49,14 @@ const solutions: Benefit[] = [
     copy: (
       <>
         <p>
-          Monitor campaign delivery and understand how your X Ads are performing
-          by viewing metrics based on your objective. Use metrics such as
-          audience reach, frequency, clicks, installs, cost per action, and more
-          to optimize the performance of your campaigns.
+          Monitor campaign delivery and understand how your Linnet Ads are
+          performing by viewing metrics based on your objective. Use metrics
+          such as audience reach, frequency, clicks, installs, cost per action,
+          and more to optimize the performance of your campaigns.
         </p>
         {link(
-          "https://business.x.com/en/help/campaign-measurement-and-analytics/campaign-dashboard",
-          "Learn more about X’s campaign dashboard"
+          "https://business.linnet.example/en/help/campaign-measurement-and-analytics/campaign-dashboard",
+          "Learn more about Linnet’s campaign dashboard"
         )}
       </>
     ),
@@ -67,7 +66,7 @@ const solutions: Benefit[] = [
     icon: IconUsersGroup,
     copy: (
       <p>
-        Get a demographic breakdown of your X Ads campaigns and use those
+        Get a demographic breakdown of your Linnet Ads campaigns and use those
         insights to help ensure you’re reaching your target audience. Audience
         Measurement allows you to see age, gender, location, gross ratings
         points metrics, and more.
@@ -79,9 +78,9 @@ const solutions: Benefit[] = [
     icon: IconChartLine,
     copy: (
       <p>
-        Get a detailed look at how much additional reach your X Ads campaigns
-        are delivering, in addition to your TV ad buys. Key metrics include
-        incremental reach on X, cost per reach point, and more.
+        Get a detailed look at how much additional reach your Linnet Ads
+        campaigns are delivering, in addition to your TV ad buys. Key metrics
+        include incremental reach on Linnet, cost per reach point, and more.
       </p>
     ),
   },
@@ -90,9 +89,9 @@ const solutions: Benefit[] = [
     icon: IconEye,
     copy: (
       <p>
-        Find out if your ad was seen by accessing viewability metrics in X’s Ads
-        Manager or by partnering with a third-party viewability vendor. Get
-        stats on measured ads, in-view ads, fraud rate, and more.
+        Find out if your ad was seen by accessing viewability metrics in
+        Linnet’s Ads Manager or by partnering with a third-party viewability
+        vendor. Get stats on measured ads, in-view ads, fraud rate, and more.
       </p>
     ),
   },
@@ -102,17 +101,17 @@ const solutions: Benefit[] = [
     copy: (
       <>
         <p>
-          Understand how your campaigns are driving brand lift using X Brand
-          Surveys. Measure campaigns (big and small) and see how your ad is
-          swaying brand metrics like awareness, favorability, consideration,
+          Understand how your campaigns are driving brand lift using Linnet
+          Brand Surveys. Measure campaigns (big and small) and see how your ad
+          is swaying brand metrics like awareness, favorability, consideration,
           purchase intent, and more. Survey insights can also help you pivot
-          your strategy to better drive brand goals. X also partners with
+          your strategy to better drive brand goals. Linnet also partners with
           third-party brand survey vendors to provide you additional
           flexibility.
         </p>
         {link(
-          "https://business.x.com/en/help/campaign-measurement-and-analytics/brand-surveys",
-          "Learn more about X Brand Surveys"
+          "https://business.linnet.example/en/help/campaign-measurement-and-analytics/brand-surveys",
+          "Learn more about Linnet Brand Surveys"
         )}
       </>
     ),
@@ -123,14 +122,14 @@ const solutions: Benefit[] = [
     copy: (
       <>
         <p>
-          Measure how much your X Ads drive website traffic using tools like the
-          X Pixel, the Conversions API, or leverage our third-party partner to
-          compare performance across platforms. Measure link clicks, site
-          visits, conversion events, and more.
+          Measure how much your Linnet Ads drive website traffic using tools
+          like the Linnet Pixel, the Conversions API, or leverage our
+          third-party partner to compare performance across platforms. Measure
+          link clicks, site visits, conversion events, and more.
         </p>
         <p>
           {`Learn more about Website Conversion Tracking `}
-          <a href="https://business.x.com/en/help/campaign-measurement-and-analytics/conversion-tracking-for-websites">
+          <a href="https://business.linnet.example/en/help/campaign-measurement-and-analytics/conversion-tracking-for-websites">
             here
           </a>
           .
@@ -146,7 +145,7 @@ const solutions: Benefit[] = [
         <p>
           Enable mobile app measurement to measure installs, in-app purchases,
           and other in-app events. With this measurement tool, mobile marketers
-          can see how their X Ads spend leads to conversions and use those
+          can see how their Linnet Ads spend leads to conversions and use those
           insights to create more cost-efficient, optimized campaigns.
         </p>
         <p>
@@ -162,7 +161,7 @@ const solutions: Benefit[] = [
     icon: IconMapPin,
     copy: (
       <p>
-        Quantify the impact of X Ads in driving in-store foot traffic.
+        Quantify the impact of Linnet Ads in driving in-store foot traffic.
         Understand outcomes like number of incremental store visits, visit
         rates, and more.
       </p>
@@ -173,8 +172,8 @@ const solutions: Benefit[] = [
     icon: IconCar,
     copy: (
       <p>
-        Understand how exposure to X Ads correlates with car sales and use the
-        insights to adjust your marketing spend towards the most effective
+        Understand how exposure to Linnet Ads correlates with car sales and use
+        the insights to adjust your marketing spend towards the most effective
         channels. The key metric measured is units purchased by the exposed
         served group.
       </p>
@@ -185,8 +184,8 @@ const solutions: Benefit[] = [
     icon: IconDeviceTv,
     copy: (
       <p>
-        Measure the effectiveness of X in driving TV tune-ins. Use this
-        measurement to find correlations between X engagement and tune-ins
+        Measure the effectiveness of Linnet in driving TV tune-ins. Use this
+        measurement to find correlations between Linnet engagement and tune-ins
         across primetime broadcasts, cable programming, streaming series, and
         more.
       </p>
@@ -197,8 +196,8 @@ const solutions: Benefit[] = [
     icon: IconShoppingCart,
     copy: (
       <p>
-        Through sales impact studies, marketers can measure the impact of X Ads
-        campaigns on driving lift in online or offline sales and penetration
+        Through sales impact studies, marketers can measure the impact of Linnet
+        Ads campaigns on driving lift in online or offline sales and penetration
         across various targeting and creative strategies. Key metrics include
         lift in sales per household, return on ad spend (ROAS), and more.
       </p>
@@ -211,9 +210,9 @@ const solutions: Benefit[] = [
       <p>
         MMM quantifies the impact of several marketing inputs (e.g. media
         activity, pricing, promotion, etc.) on sales and market share. Measure
-        your X Ads campaigns’ return on investment (ROI) by partnering with X to
-        gather and share data requested by your MMM vendor. Use the insights to
-        help you effectively allocate budget across channels.
+        your Linnet Ads campaigns’ return on investment (ROI) by partnering with
+        Linnet to gather and share data requested by your MMM vendor. Use the
+        insights to help you effectively allocate budget across channels.
       </p>
     ),
   },
@@ -228,7 +227,7 @@ export default function MeasurementPage() {
       <Hero
         title={
           <>
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Ads Measurement `}
             <br className="max-md:hidden" />
             {`for smarter decisions`}
@@ -240,7 +239,7 @@ export default function MeasurementPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Get started
           </Button>
@@ -268,7 +267,7 @@ export default function MeasurementPage() {
           </Body>
           <Footnote>
             Please note that the availability for these measurement solutions
-            varies by market. Contact your X Account Manager for more
+            varies by market. Contact your Linnet Account Manager for more
             information.
           </Footnote>
         </SplitRow>
@@ -282,7 +281,7 @@ export default function MeasurementPage() {
             </p>
             <p className="text-copy-13 text-gray-900">
               Learn more about the right measurement solutions for your
-              campaigns by contacting your X Account Manager. Availability
+              campaigns by contacting your Linnet Account Manager. Availability
               varies by market. Don&apos;t have an Account Manager?
             </p>
           </div>

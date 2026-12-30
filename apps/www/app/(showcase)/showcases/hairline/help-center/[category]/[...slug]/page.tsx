@@ -24,8 +24,8 @@ export async function generateMetadata({
   const article = getArticle(category, slug)
   if (!article) return {}
   return {
-    title: `${article.title.replaceAll(">x<", "X")} | X Help Center`,
-    description: article.description.replaceAll(">x<", "X") || undefined,
+    title: `${article.title.replaceAll(">x<", "Linnet")} | Linnet Help Center`,
+    description: article.description.replaceAll(">x<", "Linnet") || undefined,
   }
 }
 

@@ -48,13 +48,13 @@ import {
   type NavEntry,
   type SiteKey,
 } from "@/components/business-x/sites"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 
 const icons: Record<
   SiteKey,
   (props: { className?: string }) => React.ReactNode
 > = {
-  business: XLogo,
+  business: LinnetLogo,
   money: IconCurrencyDollar,
   help: IconBook2,
 }

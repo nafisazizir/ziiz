@@ -10,13 +10,12 @@ import { Newsletter } from "@/components/business-x/newsletter"
 import { XText } from "@/components/business-x/runs"
 import { Body, Section, SplitRow } from "@/components/business-x/section"
 import { Testimonials } from "@/components/business-x/testimonials"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Products | X Business",
+  title: "Products | Linnet Business",
   description:
-    "The Products landing of business.x.com rebuilt from ziiz components as shipped.",
+    "The Products landing of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const formats: Format[] = [
@@ -166,7 +165,7 @@ export default function ProductsPage() {
             {`The full toolkit `}
             <br className="max-md:hidden" />
             {`for advertising on `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
           </>
         }
         description={
@@ -177,7 +176,7 @@ export default function ProductsPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Create an Ad
           </Button>
@@ -219,7 +218,7 @@ export default function ProductsPage() {
                 shape="rounded"
                 size="sm"
                 nativeButton={false}
-                render={<a href="https://ads.x.com" />}
+                render={<a href="https://ads.linnet.example" />}
               >
                 Create your Ad
               </Button>

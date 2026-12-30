@@ -13,7 +13,7 @@ import type {
 } from "@/components/business-x/data/success-stories"
 import { XText } from "@/components/business-x/runs"
 import { TextSkeleton } from "@/components/text-skeleton"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { AspectRatio } from "@/components/ui/aspect-ratio"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
@@ -40,7 +40,7 @@ export function StoryPage({ story }: { story: StoryDetail }) {
           </p>
         }
       >
-        <XLogo className="size-16 text-gray-1000" />
+        <LinnetLogo className="size-16 text-gray-1000" />
         <span className="h-9 w-0.5 bg-gray-alpha-400" />
         <span aria-hidden className="h-16 w-16 bg-gray-alpha-300" />
       </Opening>
@@ -269,7 +269,7 @@ function EmbeddedPost({ post }: { post: StoryPost }) {
             <span className="text-gray-1000">Follow</span>
           </p>
         </div>
-        <XLogo className="size-4 shrink-0 text-gray-1000" />
+        <LinnetLogo className="size-4 shrink-0 text-gray-1000" />
       </CardHeader>
       <CardContent className="flex flex-col gap-3">
         <p className="text-copy-13 whitespace-pre-line text-gray-1000">
@@ -356,7 +356,7 @@ function FollowCard({
           )}
         >
           {mark ? (
-            <XLogo className="size-8" />
+            <LinnetLogo className="size-8" />
           ) : (
             <span className="size-8 rounded-full border-2 border-current" />
           )}
@@ -371,7 +371,7 @@ function FollowCard({
         nativeButton={false}
         render={
           <a
-            href={`https://x.com/${handle.replace("@", "")}`}
+            href={`https://linnet.example/${handle.replace("@", "")}`}
             target="_blank"
             rel="noopener noreferrer"
           />

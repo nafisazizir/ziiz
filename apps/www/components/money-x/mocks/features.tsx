@@ -9,7 +9,7 @@ import {
 } from "@tabler/icons-react"
 
 import { XText } from "@/components/business-x/runs"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { XCard } from "@/components/money-x/mocks/x-card"
 import { Bubble, BubbleContent } from "@/components/ui/bubble"
 import { cn } from "@/lib/utils"
@@ -25,7 +25,7 @@ const activity = [
     lead: true,
   },
   {
-    icon: XLogo,
+    icon: LinnetLogo,
     name: ">x< Premium",
     gold: true,
     date: "18 Jul 2026",

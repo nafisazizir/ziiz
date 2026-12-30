@@ -75,7 +75,7 @@ export function FormatsExplorer({
             )
           }
           options={formats.map((f) => ({
-            label: f.name.replaceAll(">x<", "X"),
+            label: f.name.replaceAll(">x<", "Linnet"),
             value: f.name,
           }))}
         />

@@ -11,7 +11,7 @@ import {
 
 import { Phone } from "@/components/business-x/mocks/phone"
 import { Post } from "@/components/business-x/mocks/post"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Avatar, AvatarFallback, AvatarGroup } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -48,10 +48,10 @@ export function SignInPhone() {
           <p className="text-label-13 text-gray-1000">Sign in with Apple</p>
           <div className="flex items-center gap-3">
             <span className="flex size-9 items-center justify-center rounded-lg bg-gray-1000 text-background-100">
-              <XLogo className="size-4" />
+              <LinnetLogo className="size-4" />
             </span>
             <p className="text-copy-13 text-gray-900">
-              Sign in to X using your Apple account.
+              Sign in to Linnet using your Apple account.
             </p>
           </div>
           <div className="flex items-center gap-3 border-t border-gray-alpha-400 pt-3">

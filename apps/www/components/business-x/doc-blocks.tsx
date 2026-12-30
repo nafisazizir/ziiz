@@ -113,7 +113,9 @@ function BlockView({ block, plain }: { block: DocBlock; plain?: boolean }) {
     case "note":
       return (
         <Callout
-          title={block.title && runText(block.title).replaceAll(">x<", "X")}
+          title={
+            block.title && runText(block.title).replaceAll(">x<", "Linnet")
+          }
         >
           <DocBlocks blocks={block.blocks} plain />
         </Callout>

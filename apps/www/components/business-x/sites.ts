@@ -44,7 +44,7 @@ export const sites: Record<
 > = {
   business: {
     name: "Business",
-    domain: "business.x.com",
+    domain: "business.linnet.example",
     href: "/showcases/hairline",
     nav: [
       { title: "Introduction", href: "/showcases/hairline" },
@@ -54,11 +54,11 @@ export const sites: Record<
         items: [
           { title: "Overview", href: "/showcases/hairline/basics" },
           {
-            title: "Why X",
+            title: "Why Linnet",
             href: "/showcases/hairline/basics/intro-x-for-business",
           },
           {
-            title: "Get your business started with X",
+            title: "Get your business started with Linnet",
             href: "/showcases/hairline/basics/get-your-business-started-with-x",
           },
         ],
@@ -95,13 +95,16 @@ export const sites: Record<
             title: "Vertical Video Ads",
             href: "/showcases/hairline/products/vertical-video-ads",
           },
-          { title: "X Spaces", href: "/showcases/hairline/products/x-spaces" },
+          {
+            title: "Linnet Spaces",
+            href: "/showcases/hairline/products/x-spaces",
+          },
           {
             title: "Amplify Sponsorships",
             href: "/showcases/hairline/products/amplify-sponsorships",
           },
           {
-            title: "X Shopping",
+            title: "Linnet Shopping",
             href: "/showcases/hairline/products/shopping",
           },
           {
@@ -119,18 +122,22 @@ export const sites: Record<
       { title: "Blog", href: "/showcases/hairline/blog" },
       {
         title: "Premium Business",
-        href: "https://x.com/i/premium_business",
+        href: "https://linnet.example/i/premium_business",
       },
     ],
   },
   money: {
     name: "Money",
-    domain: "money.x.com",
+    domain: "money.linnet.example",
     href: "/showcases/hairline/money",
     nav: [
       { title: "Overview", href: "/showcases/hairline/money" },
       { title: "Features", href: "/showcases/hairline/money#features" },
-      { title: "Updates", href: "https://x.com/XMoney", external: true },
+      {
+        title: "Updates",
+        href: "https://linnet.example/XMoney",
+        external: true,
+      },
       { title: "Help", href: "/showcases/hairline/money/faq" },
       {
         title: "Legal",
@@ -141,7 +148,7 @@ export const sites: Record<
   },
   help: {
     name: "Help Center",
-    domain: "help.x.com",
+    domain: "help.linnet.example",
     href: "/showcases/hairline/help-center",
     nav: [
       { title: "Home", href: "/showcases/hairline/help-center" },

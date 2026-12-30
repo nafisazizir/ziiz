@@ -16,9 +16,9 @@ import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 export const metadata: Metadata = {
-  title: "Creative best practices | X Business",
+  title: "Creative best practices | Linnet Business",
   description:
-    "The Creative best practices page of business.x.com rebuilt from ziiz components as shipped.",
+    "The Creative best practices page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const tips: { title: string; copy: React.ReactNode[]; wide?: boolean }[] = [
@@ -47,7 +47,7 @@ const tips: { title: string; copy: React.ReactNode[]; wide?: boolean }[] = [
       <span key="3">
         {`See `}
         <a
-          href="https://business.x.com/en/help/ads-policies/ads-content-policies/quality-policy"
+          href="https://business.linnet.example/en/help/ads-policies/ads-content-policies/quality-policy"
           className="text-gray-1000 underline underline-offset-2"
         >
           here
@@ -196,7 +196,7 @@ export default function CreativeBestPracticesPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Create an Ad
           </Button>
@@ -255,7 +255,7 @@ export default function CreativeBestPracticesPage() {
             {
               title: "Creative ad specs",
               copy: "Access the detailed specifications of our ad formats in the Ads Help Center.",
-              href: "https://business.x.com/en/help/campaign-setup/advertiser-card-specifications",
+              href: "https://business.linnet.example/en/help/campaign-setup/advertiser-card-specifications",
               art: StackedFrames,
             },
             {

@@ -32,7 +32,7 @@ export function MoneyHero() {
               nativeButton={false}
               render={
                 <a
-                  href="https://x.com/XMoney"
+                  href="https://linnet.example/XMoney"
                   target="_blank"
                   rel="noopener noreferrer"
                 />

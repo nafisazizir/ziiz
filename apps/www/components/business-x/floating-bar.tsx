@@ -15,7 +15,7 @@ export function FloatingBar() {
             <Button
               shape="rounded"
               nativeButton={false}
-              render={<a href="https://ads.x.com" />}
+              render={<a href="https://ads.linnet.example" />}
             >
               Get started
             </Button>

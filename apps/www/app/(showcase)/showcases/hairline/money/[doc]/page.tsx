@@ -19,7 +19,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const doc = getDoc((await params).doc)
   if (!doc) return {}
-  return { title: `${doc.title} | X Money` }
+  return { title: `${doc.title} | Linnet Money` }
 }
 
 // money.x.com/en/i/<document>: the FAQ and the legal terms. The document

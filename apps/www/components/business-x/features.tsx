@@ -69,7 +69,7 @@ export function Features() {
   return (
     <section className="flex flex-col gap-14">
       <h2 className="text-heading-32 text-balance text-gray-1000">
-        Why brands choose X Ads
+        Why brands choose Linnet Ads
         <br />
         <span className="text-gray-900">
           to grow their brand and drive results

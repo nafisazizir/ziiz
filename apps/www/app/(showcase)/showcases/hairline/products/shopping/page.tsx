@@ -22,13 +22,12 @@ import {
   Section,
   SectionHeading,
 } from "@/components/business-x/section"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "X Shopping | X Business",
+  title: "Linnet Shopping | Linnet Business",
   description:
-    "business.x.com's X Shopping page rebuilt from ziiz components as shipped.",
+    "business.linnet.example's Linnet Shopping page rebuilt from ziiz components as shipped.",
 }
 
 const learn = (
@@ -37,7 +36,9 @@ const learn = (
     size="sm"
     variant="secondary"
     nativeButton={false}
-    render={<a href="https://business.x.com/en/help/campaign-setup/shopping" />}
+    render={
+      <a href="https://business.linnet.example/en/help/campaign-setup/shopping" />
+    }
   >
     Learn More
   </Button>
@@ -57,7 +58,7 @@ const features: Format[] = [
     name: "Shop Spotlight",
     intro: [
       "A swipeable showcase of your top products",
-      "Display your top five products directly on your brand’s X profile and let the window-shopping begin.",
+      "Display your top five products directly on your brand’s Linnet profile and let the window-shopping begin.",
     ],
     phone: <ShopPhone title="Shop Spotlight" action="Follow" />,
     actions: learn,
@@ -66,7 +67,7 @@ const features: Format[] = [
     name: "Product Drops",
     intro: [
       "Drop your products in a buzzworthy moment",
-      "Launch your hottest product in front of your biggest fans natively on X, and auto-remind them to shop the drop.",
+      "Launch your hottest product in front of your biggest fans natively on Linnet, and auto-remind them to shop the drop.",
     ],
     phone: (
       <FeedPhone>
@@ -100,7 +101,7 @@ const features: Format[] = [
     ],
     kind: "dpa",
     actions: learn,
-    note: "Available to all X Advertisers that sell physical goods.",
+    note: "Available to all Linnet Advertisers that sell physical goods.",
   },
 ]
 
@@ -151,7 +152,7 @@ export default function ShoppingPage() {
       <Hero
         title={
           <>
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Shopping`}
           </>
         }
@@ -161,7 +162,7 @@ export default function ShoppingPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com" />}
+            render={<a href="https://ads.linnet.example" />}
           >
             Get Started
           </Button>
@@ -233,7 +234,7 @@ export default function ShoppingPage() {
           <Footnote className="lg:col-span-3 lg:row-start-2 lg:self-end">
             <XText>
               {
-                "* >x< Internal Data, August - September 2021. 500 X users sampled and surveyed."
+                "* >x< Internal Data, August - September 2021. 500 Linnet users sampled and surveyed."
               }
             </XText>
           </Footnote>

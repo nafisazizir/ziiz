@@ -1,7 +1,7 @@
 import Link from "next/link"
 
 import { XText } from "@/components/business-x/runs"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
@@ -45,7 +45,7 @@ export function StoryCard({
             : "bg-gray-100 text-gray-1000"
         )}
       >
-        <XLogo className="size-8" />
+        <LinnetLogo className="size-8" />
         <span
           aria-hidden
           className={cn("h-8 w-24", dark ? "bg-gray-800" : "bg-gray-alpha-300")}

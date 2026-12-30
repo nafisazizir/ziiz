@@ -62,7 +62,7 @@ export function HelpSearch({ className }: { className?: string }) {
     if (!index || words.length === 0) return []
     const hits: SearchEntry[] = []
     for (const entry of index) {
-      const title = entry.title.replaceAll(">x<", "x").toLowerCase()
+      const title = entry.title.replaceAll(">x<", "linnet").toLowerCase()
       if (words.every((word) => title.includes(word))) hits.push(entry)
       if (hits.length === LIMIT) break
     }

@@ -63,7 +63,7 @@ export function Contact() {
           />
           <div className="relative flex w-full max-w-100 flex-col gap-3">
             <h2 className="text-heading-32 text-balance text-gray-1000">
-              Connect with an X Ads specialist
+              Connect with a Linnet Ads specialist
             </h2>
             <p className="text-copy-13 text-balance text-gray-900">
               Our team will reach out within one business day to help set up
@@ -116,9 +116,9 @@ export function Contact() {
         <div className="col-span-8 flex flex-col-reverse gap-6 lg:col-span-4 lg:col-start-5 lg:flex-row lg:items-start lg:gap-8">
           <p className="w-full text-copy-13 text-gray-700 lg:flex-1">
             By submitting this form, you agree to receive various marketing
-            communications via email, telephone and/or text message from X and
-            our official sales partners in relation to advertising on X. You may
-            unsubscribe at any time.
+            communications via email, telephone and/or text message from Linnet
+            and our official sales partners in relation to advertising on
+            Linnet. You may unsubscribe at any time.
           </p>
           <Button
             shape="rounded"

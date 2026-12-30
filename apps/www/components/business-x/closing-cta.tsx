@@ -1,6 +1,6 @@
 import { CrossingRods } from "@/components/art/sections/crossing-rods"
 import { XText } from "@/components/business-x/runs"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Button } from "@/components/ui/button"
 
 // "Your audience is on X. Your ads should be too." The closing section on
@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button"
 // wider than 480px.
 export function ClosingCta({
   action = "Create your Ad",
-  href = "https://ads.x.com",
+  href = "https://ads.linnet.example",
 }: {
   action?: string
   href?: string
@@ -98,7 +98,7 @@ export function Tag({ children }: { children: React.ReactNode }) {
   return (
     <span className="inline-flex items-stretch gap-2 border border-gray-1000 bg-background-100 pr-2 text-label-12 text-gray-1000 max-lg:gap-3.5 max-lg:pr-3.5 max-lg:text-label-16">
       <span className="flex shrink-0 items-center justify-center bg-gray-1000 p-1 text-background-100 max-lg:p-2">
-        <XLogo className="size-3 max-lg:size-5" />
+        <LinnetLogo className="size-3 max-lg:size-5" />
       </span>
       <span className="py-0.5 max-lg:py-1">{children}</span>
     </span>

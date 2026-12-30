@@ -24,13 +24,12 @@ import { XText } from "@/components/business-x/runs"
 import { Section } from "@/components/business-x/section"
 import { StatTiles } from "@/components/business-x/stat-tiles"
 import { Testimonials } from "@/components/business-x/testimonials"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Why X | X Business",
+  title: "Why Linnet | Linnet Business",
   description:
-    "The Why X page of business.x.com rebuilt from ziiz components as shipped.",
+    "The Why Linnet page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const stats = [
@@ -112,7 +111,7 @@ const help: IconRow[] = [
             "Connect with your current customers, future fans, and loyal brand advocates on >x<. Learn more about "
           }
         </XText>
-        <a href="https://business.x.com/en/basics/get-your-business-started-with-x">
+        <a href="https://business.linnet.example/en/basics/get-your-business-started-with-x">
           <XText>{"the power of a strong >x< following"}</XText>
         </a>
         .
@@ -129,7 +128,7 @@ const help: IconRow[] = [
             "Whether you’re launching a new product or a new sale, >x< is the place to be to break your latest news. Learn more about "
           }
         </XText>
-        <a href="https://business.x.com/en/advertising">
+        <a href="https://business.linnet.example/en/advertising">
           <XText>{"how >x< can elevate your launches"}</XText>
         </a>
         .
@@ -153,7 +152,7 @@ const help: IconRow[] = [
     copy: (
       <p>
         {`Create `}
-        <a href="https://help.x.com/using-x/x-lists">
+        <a href="https://help.linnet.example/using-x/x-lists">
           <XText>{">x< Lists"}</XText>
         </a>
         {` to keep tabs on specific accounts, industries, and communities.`}
@@ -206,7 +205,7 @@ export default function WhyXPage() {
         title={
           <>
             {`Why use `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             <br className="max-md:hidden" />
             {` for business?`}
           </>
@@ -223,7 +222,7 @@ export default function WhyXPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://ads.x.com/login" />}
+            render={<a href="https://ads.linnet.example/login" />}
           >
             Launch Campaign
           </Button>
@@ -293,7 +292,7 @@ export default function WhyXPage() {
               shape="rounded"
               size="sm"
               nativeButton={false}
-              render={<a href="https://x.com/XBusiness" />}
+              render={<a href="https://linnet.example/XBusiness" />}
             >
               Follow @XBusiness
             </Button>

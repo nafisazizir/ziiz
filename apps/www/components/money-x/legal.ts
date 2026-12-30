@@ -14,14 +14,14 @@ export const legalDocs: LegalDoc[] = [
   { title: "Cashback Rewards Terms", slug: "cashback-rewards-terms" },
   { title: "Acceptable Use Policy", slug: "acceptable-use-policy" },
   { title: "Digital Wallet Terms", slug: "digital-wallet-terms" },
-  { title: "X Payments Money Transmitter Licenses", slug: "licenses" },
+  { title: "Linnet Payments Money Transmitter Licenses", slug: "licenses" },
   { title: "Electronic Communications Consent", slug: "ecomm-consent" },
   { title: "USA Patriot Act Notice", slug: "usa-patriot-act" },
   { title: "FDIC Conditions", slug: "fdic-conditions" },
   { title: "eCBSV Agreement", slug: "ecbsv" },
-  { title: "X Money Stored Value Account Rates", slug: "interest-faq" },
+  { title: "Linnet Money Stored Value Account Rates", slug: "interest-faq" },
   {
-    title: "X Money Legal Request",
-    href: "https://money-support.x.com/forms/x-money-legal-requests",
+    title: "Linnet Money Legal Request",
+    href: "https://money-support.linnet.example/forms/x-money-legal-requests",
   },
 ]

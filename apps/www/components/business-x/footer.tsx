@@ -3,7 +3,7 @@
 import * as React from "react"
 import { useTheme } from "next-themes"
 
-import { XcomWordmark } from "@/components/art/sections/xcom-wordmark"
+import { LinnetWordmark } from "@/components/business-x/linnet-wordmark"
 import { XText } from "@/components/business-x/runs"
 import {
   IconChevronDown,
@@ -31,30 +31,35 @@ const groups = [
   {
     title: ">x< Platform",
     links: [
-      { label: ">x<.com", href: "https://x.com" },
-      { label: "Status", href: "https://docs.x.com/status" },
+      { label: ">x<.com", href: "https://linnet.example" },
+      { label: "Status", href: "https://docs.linnet.example/status" },
       {
         label: "Accessibility",
         href: "/showcases/hairline/help-center/resources/accessibility",
       },
-      { label: "Embed a post", href: "https://publish.x.com" },
-      { label: "Privacy center", href: "https://privacy.x.com" },
-      { label: "Transparency center", href: "https://transparency.x.com" },
-      { label: "Download the >x< app", href: "https://x.com/download" },
-      { label: "Try Grok.com", href: "https://grok.com" },
+      { label: "Embed a post", href: "https://publish.linnet.example" },
+      { label: "Privacy center", href: "https://privacy.linnet.example" },
+      {
+        label: "Transparency center",
+        href: "https://transparency.linnet.example",
+      },
+      {
+        label: "Download the >x< app",
+        href: "https://linnet.example/download",
+      },
     ],
   },
   {
     title: ">x< Corp",
     links: [
-      { label: "About the company", href: "https://about.x.com" },
-      { label: "Company news", href: "https://blog.x.com" },
+      { label: "About the company", href: "https://about.linnet.example" },
+      { label: "Company news", href: "https://blog.linnet.example" },
       {
         label: "Brand toolkit",
-        href: "https://about.x.com/en/who-we-are/brand-toolkit",
+        href: "https://about.linnet.example/en/who-we-are/brand-toolkit",
       },
-      { label: "Jobs and internships", href: "https://careers.x.com" },
-      { label: "Investors", href: "https://investor.x.com" },
+      { label: "Jobs and internships", href: "https://careers.linnet.example" },
+      { label: "Investors", href: "https://investor.linnet.example" },
     ],
   },
   {
@@ -76,21 +81,27 @@ const groups = [
   {
     title: "Developer resources",
     links: [
-      { label: "Developer home", href: "https://developer.x.com" },
-      { label: "Documentation", href: "https://docs.x.com" },
-      { label: "Forums", href: "https://devcommunity.x.com" },
-      { label: "Communities", href: "https://developer.x.com/en/community" },
-      { label: "Engineering blog", href: "https://blog.x.com/engineering" },
+      { label: "Developer home", href: "https://developer.linnet.example" },
+      { label: "Documentation", href: "https://docs.linnet.example" },
+      { label: "Forums", href: "https://devcommunity.linnet.example" },
+      {
+        label: "Communities",
+        href: "https://developer.linnet.example/en/community",
+      },
+      {
+        label: "Engineering blog",
+        href: "https://blog.linnet.example/engineering",
+      },
       {
         label: "Developer terms",
-        href: "https://developer.x.com/en/developer-terms",
+        href: "https://developer.linnet.example/en/developer-terms",
       },
     ],
   },
   {
     title: "Business resources",
     links: [
-      { label: "Advertise", href: "https://ads.x.com" },
+      { label: "Advertise", href: "https://ads.linnet.example" },
       { label: ">x< for business", href: "/showcases/hairline" },
       { label: "Resources and guides", href: "/showcases/hairline/resources" },
     ],
@@ -105,7 +116,7 @@ export function Footer() {
       <div className="flex w-full flex-col gap-16 lg:gap-24">
         <div className="flex flex-col gap-20 lg:flex-row lg:gap-8">
           <div className="order-2 flex w-full flex-col gap-3 lg:order-1 lg:w-40 lg:shrink-0 lg:gap-4">
-            <XcomWordmark className="w-full text-gray-1000 lg:hidden" />
+            <LinnetWordmark className="w-full text-gray-1000 lg:hidden" />
             <p className="order-3 text-copy-13 text-gray-900 lg:order-4 lg:text-label-12 lg:text-gray-700">
               <XText>{"© 2026 >x< Corp."}</XText>
             </p>
@@ -139,7 +150,7 @@ export function Footer() {
             ))}
           </nav>
         </div>
-        <XcomWordmark className="hidden w-full text-gray-1000 lg:block" />
+        <LinnetWordmark className="hidden w-full text-gray-1000 lg:block" />
       </div>
     </footer>
   )

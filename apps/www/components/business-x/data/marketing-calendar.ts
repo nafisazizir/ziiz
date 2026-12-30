@@ -86,7 +86,7 @@ export const calendar: { month: string; events: CalendarEvent[] }[] = [
       {
         category: "Sports",
         date: "January 23 – 25",
-        name: "X Games - Aspen",
+        name: "Linnet Games - Aspen",
       },
       {
         category: "Occasion",

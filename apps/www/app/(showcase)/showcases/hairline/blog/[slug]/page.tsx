@@ -19,8 +19,8 @@ export async function generateMetadata({
   const post = getPost(slug)
   if (!post) return {}
   return {
-    title: `${post.title.replaceAll(">x<", "X")} | X Business`,
-    description: post.description.replaceAll(">x<", "X"),
+    title: `${post.title.replaceAll(">x<", "Linnet")} | Linnet Business`,
+    description: post.description.replaceAll(">x<", "Linnet"),
   }
 }
 

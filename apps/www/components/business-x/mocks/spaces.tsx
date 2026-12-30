@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react"
 
 import { Phone } from "@/components/business-x/mocks/phone"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -97,7 +97,7 @@ export function ListenPhone({ className }: { className?: string }) {
         <span className="flex size-8 items-center justify-center rounded-full bg-gray-100">
           <IconX className="size-4" />
         </span>
-        <XLogo className="size-5" />
+        <LinnetLogo className="size-5" />
         <span className="flex size-8 items-center justify-center rounded-full bg-gray-100">
           <IconDots className="size-4" />
         </span>
@@ -105,7 +105,7 @@ export function ListenPhone({ className }: { className?: string }) {
       <div className="flex flex-col gap-2 px-6 pt-6">
         <p className="text-heading-32 text-gray-1000">
           {`Listen up, it’s `}
-          <XLogo className="inline size-[0.8em] align-[-0.08em]" />
+          <LinnetLogo className="inline size-[0.8em] align-[-0.08em]" />
           {` Spaces`}
         </p>
         <p className="text-copy-14 text-gray-900">

@@ -13,14 +13,13 @@ import {
 } from "@/components/business-x/mocks/get-started"
 import { XText } from "@/components/business-x/runs"
 import { Body, Section } from "@/components/business-x/section"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 export const metadata: Metadata = {
-  title: "Get your business started with X | X Business",
+  title: "Get your business started with Linnet | Linnet Business",
   description:
-    "The Get started page of business.x.com rebuilt from ziiz components as shipped.",
+    "The Get started page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 type Step = {
@@ -44,7 +43,7 @@ const steps: Step[] = [
           Professional Profile.
         </p>
         <p>
-          To convert your account, select “X for Professionals” from the
+          To convert your account, select “Linnet for Professionals” from the
           left-side menu (swipe right to see it on mobile).
         </p>
       </>
@@ -65,7 +64,7 @@ const steps: Step[] = [
         detail: "Share what you do, your value, and why to follow.",
       },
     ],
-    href: "https://help.x.com/managing-your-account/how-to-customize-your-profile",
+    href: "https://help.linnet.example/managing-your-account/how-to-customize-your-profile",
   },
   {
     title: "Posting",
@@ -91,7 +90,7 @@ const steps: Step[] = [
         term: 'Include a clear call-to-action where applicable (e.g. "Visit our site")',
       },
     ],
-    href: "https://help.x.com/using-x/how-to-post",
+    href: "https://help.linnet.example/using-x/how-to-post",
   },
   {
     title: "Engaging",
@@ -125,7 +124,7 @@ const steps: Step[] = [
         detail: "Send a DM to privately connect or provide support.",
       },
     ],
-    href: "https://help.x.com/using-x/x-engagement",
+    href: "https://help.linnet.example/using-x/x-engagement",
   },
 ]
 
@@ -168,7 +167,7 @@ export default function GetStartedPage() {
         title={
           <>
             {`Get started with `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             <br className="max-md:hidden" />
             {` and build your voice`}
           </>
@@ -181,7 +180,7 @@ export default function GetStartedPage() {
             shape="rounded"
             size="sm"
             nativeButton={false}
-            render={<a href="https://x.com/i/flow/signup" />}
+            render={<a href="https://linnet.example/i/flow/signup" />}
           >
             Sign up
           </Button>

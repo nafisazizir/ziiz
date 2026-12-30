@@ -27,13 +27,12 @@ import {
   SplitRow,
 } from "@/components/business-x/section"
 import { SpacesTabs } from "@/components/business-x/spaces-page"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "X Spaces | X Business",
+  title: "Linnet Spaces | Linnet Business",
   description:
-    "business.x.com's X Spaces page rebuilt from ziiz components as shipped.",
+    "business.linnet.example's Linnet Spaces page rebuilt from ziiz components as shipped.",
 }
 
 const tools = [
@@ -160,7 +159,7 @@ const recordedFeatures: Format[] = [
     subs: [
       {
         name: "Open settings",
-        copy: "From the main menu of the >x< App or x.com, click or tap Settings and privacy, then tap Your account.",
+        copy: "From the main menu of the >x< App or linnet.example, click or tap Settings and privacy, then tap Your account.",
       },
       {
         name: "Request your archive",
@@ -187,7 +186,7 @@ const reading = [
   {
     title: "About >x< Spaces",
     copy: "Live audio conversations on >x< where anyone can join and listen, while selected users can speak. Hosts can schedule, record, invite speakers, and moderate the conversation.",
-    href: "https://help.x.com/using-x/spaces",
+    href: "https://help.linnet.example/using-x/spaces",
     action: "Learn More",
     panel: (
       <ListenPhone className="mt-12 h-auto min-h-full self-center rounded-b-none border-b-0" />
@@ -196,7 +195,7 @@ const reading = [
   {
     title: "Communities on >x<",
     copy: "Dedicated spaces on >x< built around specific interests or topics, where members can connect, post, and engage with others who share the same interests.",
-    href: "https://help.x.com/using-x/communities",
+    href: "https://help.linnet.example/using-x/communities",
     action: "Learn More",
     panel: <AvatarCluster className="m-4" />,
   },
@@ -206,7 +205,7 @@ const recordedReading = [
   {
     title: ">x< Spaces Spark Program policy",
     copy: "The >x< Spaces Spark Program supports and rewards creators who host engaging conversations on >x< Spaces, with guidelines and requirements for participating in the program.",
-    href: "https://help.x.com/rules-and-policies/spaces-spark-program",
+    href: "https://help.linnet.example/rules-and-policies/spaces-spark-program",
     action: "Learn More",
     panel: (
       <SpacePhone className="mt-12 h-auto min-h-full self-center rounded-b-none border-b-0" />
@@ -215,7 +214,7 @@ const recordedReading = [
   {
     title: "Podcasts on >x< Spaces Tab",
     copy: "Discover podcasts, live Spaces, and recorded conversations personalized to your interests, the people you follow, and trending topics on >x<.",
-    href: "https://help.x.com/using-x/spaces",
+    href: "https://help.linnet.example/using-x/spaces",
     action: "Learn More",
     panel: <AvatarCluster className="m-4" />,
   },
@@ -302,7 +301,7 @@ export default function XSpacesPage() {
       <Hero
         title={
           <>
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Spaces`}
           </>
         }
@@ -319,7 +318,7 @@ export default function XSpacesPage() {
             size="sm"
             variant="secondary"
             nativeButton={false}
-            render={<a href="https://help.x.com/using-x/spaces" />}
+            render={<a href="https://help.linnet.example/using-x/spaces" />}
           >
             Learn More
           </Button>

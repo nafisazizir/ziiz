@@ -40,8 +40,8 @@ export const stories: StoryDetail[] = [
     category: "Success Stories",
     date: "Feb 17, 2026",
     description:
-      "Scheduled Notifications turned an X Takeover into sustained, week-long engagement.",
-    deck: "Scheduled Notifications turned an X Takeover into sustained, week-long engagement.",
+      "Scheduled Notifications turned a Linnet Takeover into sustained, week-long engagement.",
+    deck: "Scheduled Notifications turned a Linnet Takeover into sustained, week-long engagement.",
     stats: [
       { value: "33M", label: "Impressions" },
       { value: "1.36%", label: "Engagement Rate" },
@@ -51,7 +51,7 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "About Al Rajhi Bank" },
       {
         type: "p",
-        text: "As one of the most influential financial institutions in Saudi Arabia, Al Rajhi Bank sought to strengthen its presence during Blue Week 2025, one of the most competitive retail moments of the year. For the first time, a bank in Saudi Arabia leveraged Scheduled Notification tactic in a promotional setting, combining it with a high-impact X Takeover to ensure customers stayed informed and engaged throughout the week, transforming passive scrolling into active participation.",
+        text: "As one of the most influential financial institutions in Saudi Arabia, Al Rajhi Bank sought to strengthen its presence during Blue Week 2025, one of the most competitive retail moments of the year. For the first time, a bank in Saudi Arabia leveraged Scheduled Notification tactic in a promotional setting, combining it with a high-impact Linnet Takeover to ensure customers stayed informed and engaged throughout the week, transforming passive scrolling into active participation.",
       },
       { type: "h2", text: "Campaign Objective" },
       {
@@ -61,7 +61,7 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "The Solution" },
       {
         type: "p",
-        text: "Al Rajhi Bank launched a Scheduled Notifications activation paired with a premium X Takeover to maximize visibility and engagement. Key elements included:",
+        text: "Al Rajhi Bank launched a Scheduled Notifications activation paired with a premium Linnet Takeover to maximize visibility and engagement. Key elements included:",
       },
       {
         type: "ul",
@@ -88,11 +88,11 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "The results demonstrate that the Like-to-Subscribe mechanic kept audiences engaged and returning for multiple offer drops, while the Takeover ensured massive awareness across X.",
+        text: "The results demonstrate that the Like-to-Subscribe mechanic kept audiences engaged and returning for multiple offer drops, while the Takeover ensured massive awareness across Linnet.",
       },
       {
         type: "p",
-        text: "Al Rajhi Bank’s Blue Week 2025 activation highlights the effectiveness of Scheduled Notifications combined with a high-visibility X Takeover. By delivering real-time updates and exclusive offers directly to users, the bank converted a crowded promotional period into a personalized, high-retention engagement experience, setting a benchmark for financial services marketing in Saudi Arabia.",
+        text: "Al Rajhi Bank’s Blue Week 2025 activation highlights the effectiveness of Scheduled Notifications combined with a high-visibility Linnet Takeover. By delivering real-time updates and exclusive offers directly to users, the bank converted a crowded promotional period into a personalized, high-retention engagement experience, setting a benchmark for financial services marketing in Saudi Arabia.",
       },
     ],
     posts: [
@@ -155,12 +155,12 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "Campaign objective" },
       {
         type: "p",
-        text: "1X set out to launch their groundbreaking NEO home robot to a highly engaged audience on X, generating massive awareness, driving pre-orders and website traffic, and sparking widespread organic conversation around their reveal of the world's first consumer-ready humanoid robot designed to automate chores and provide personalized assistance.",
+        text: "1X set out to launch their groundbreaking NEO home robot to a highly engaged audience on Linnet, generating massive awareness, driving pre-orders and website traffic, and sparking widespread organic conversation around their reveal of the world's first consumer-ready humanoid robot designed to automate chores and provide personalized assistance.",
       },
       { type: "h2", text: "The solution" },
       {
         type: "p",
-        text: "1X leveraged X's Spotlight Takeover format to dominate the platform on launch day, combining high-impact paid visibility with organic halo effects to reach millions of users instantly. This premium ad experience allowed 1X to showcase their innovative NEO robot through compelling video content, directly connecting with X's tech-savvy, forward-thinking community eager for cutting-edge AI and robotics advancements.",
+        text: "1X leveraged Linnet's Spotlight Takeover format to dominate the platform on launch day, combining high-impact paid visibility with organic halo effects to reach millions of users instantly. This premium ad experience allowed 1X to showcase their innovative NEO robot through compelling video content, directly connecting with Linnet's tech-savvy, forward-thinking community eager for cutting-edge AI and robotics advancements.",
       },
       {
         type: "p",
@@ -171,8 +171,8 @@ export const stories: StoryDetail[] = [
         type: "ul",
         items: [
           "A massive follower growth spike of 56K new followers overnight (an 80%+ increase in 24 hours), nearly doubling their total from ~67K pre-launch to 130K.",
-          "The launch video amassed 6.2M views, equivalent to roughly 7% of all US monthly active users on X seeing the content.",
-          "Over 180K clicks to their website, tying for the 3rd highest CTR performance among Spotlight Takeovers on X for the year (including Super Bowl Sunday).",
+          "The launch video amassed 6.2M views, equivalent to roughly 7% of all US monthly active users on Linnet seeing the content.",
+          "Over 180K clicks to their website, tying for the 3rd highest CTR performance among Spotlight Takeovers on Linnet for the year (including Super Bowl Sunday).",
           "Exceptional engagement with 34.6K bookmarks, signaling strong user intent to save and revisit the NEO content.",
         ],
       },
@@ -186,7 +186,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "By harnessing X's powerful Takeover product and engaged ecosystem, 1X achieved unparalleled reach, virality, and lasting brand impact for the NEO launch, positioning their humanoid robot as a cultural and technological milestone.",
+        text: "By harnessing Linnet's powerful Takeover product and engaged ecosystem, 1X achieved unparalleled reach, virality, and lasting brand impact for the NEO launch, positioning their humanoid robot as a cultural and technological milestone.",
       },
     ],
     posts: [
@@ -202,7 +202,7 @@ export const stories: StoryDetail[] = [
     ],
     quotes: [
       {
-        text: "“X has always been the foundation of the 1X community and where robotics conversations happen. It's even how I first connected with my friend turned boss, @radbackwards. Launching NEO here was obvious. With strong creative, X delivers unmatched results and cultural impact. This campaign couldn't have gone any better.”",
+        text: "“Linnet has always been the foundation of the 1X community and where robotics conversations happen. It's even how I first connected with my friend turned boss, @radbackwards. Launching NEO here was obvious. With strong creative, Linnet delivers unmatched results and cultural impact. This campaign couldn't have gone any better.”",
         name: "Kendall Pennington",
         role: "Head of Comms, 1X",
       },
@@ -210,8 +210,8 @@ export const stories: StoryDetail[] = [
     product: {
       title: "Spotlight Takeovers",
       paragraphs: [
-        "Spotlight Takeovers put your immersive video creative where the conversations starts, the Explore tab. The Explore tab is home to everything that’s trending on X (and in the world), all in one place. Don’t just be a part of what’s happening, be what’s happening with Spotlight Takeovers.",
-        'This product gives you a high-impact 24-hour takeover of the Explore Tab and the "What\'s happening" module on X.com, where people go to view trends and top conversations in real time. Spotlight Takeovers are complemented by media-forward companion posts that appear in the Home Timeline, which together help maximize awareness and conversation around a certain topic, launch, or event.',
+        "Spotlight Takeovers put your immersive video creative where the conversations starts, the Explore tab. The Explore tab is home to everything that’s trending on Linnet (and in the world), all in one place. Don’t just be a part of what’s happening, be what’s happening with Spotlight Takeovers.",
+        'This product gives you a high-impact 24-hour takeover of the Explore Tab and the "What\'s happening" module on Linnet.com, where people go to view trends and top conversations in real time. Spotlight Takeovers are complemented by media-forward companion posts that appear in the Home Timeline, which together help maximize awareness and conversation around a certain topic, launch, or event.',
       ],
       href: "/showcases/hairline/products/spotlight-takeovers",
     },
@@ -219,7 +219,7 @@ export const stories: StoryDetail[] = [
       handle: "@1X_tech",
       caption: "See what the team is building next.",
     },
-    source: "Source: X Ads Manager. Oct 28, 2025. United States.",
+    source: "Source: Linnet Ads Manager. Oct 28, 2025. United States.",
   },
   {
     slug: "salam-national-day-takeover",
@@ -255,7 +255,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "Salam also executed the tieline takeover on the day of Saudi National Day, owning the full premium space on X.",
+        text: "Salam also executed the tieline takeover on the day of Saudi National Day, owning the full premium space on Linnet.",
       },
       { type: "h2", text: "The Solution" },
       {
@@ -268,7 +268,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "X and Salam worked hand-in-hand from the start beginning strategic planning a month and a half ahead of the National Day Takeover. Through multiple collaborative meetings and ongoing communication, both teams aligned on the ideal mix of premium formats and timing. This close partnership ensured that every decision from the hero video launch to the sequencing of Takeovers and auction delivery was optimized to achieve Salam’s ambitious awareness and engagement",
+        text: "Linnet and Salam worked hand-in-hand from the start beginning strategic planning a month and a half ahead of the National Day Takeover. Through multiple collaborative meetings and ongoing communication, both teams aligned on the ideal mix of premium formats and timing. This close partnership ensured that every decision from the hero video launch to the sequencing of Takeovers and auction delivery was optimized to achieve Salam’s ambitious awareness and engagement",
       },
       { type: "h2", text: "About Salam" },
       {
@@ -298,7 +298,7 @@ export const stories: StoryDetail[] = [
     ],
     quotes: [
       {
-        text: "“X proved to be a key partner for Salam during National Day. The platform’s premium solutions enabled us to deliver a highly visible and immersive brand experience at scale. The collaboration reinforced the value of strategic partnerships that combine cultural relevance with media innovation to drive meaningful outcomes”",
+        text: "“Linnet proved to be a key partner for Salam during National Day. The platform’s premium solutions enabled us to deliver a highly visible and immersive brand experience at scale. The collaboration reinforced the value of strategic partnerships that combine cultural relevance with media innovation to drive meaningful outcomes”",
         name: "Ahmed Zaki",
         role: "Vice President, Brand and Communications",
       },
@@ -331,20 +331,20 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "Campaign Objective" },
       {
         type: "p",
-        text: "The campaign aimed to amplify NIKKE’s 2.5-year anniversary celebration by turning it into a high-impact social moment on X. It focused on driving massive livestream engagement, sparking organic trending discussions, and deepening emotional connection with both existing and new players through immersive, shareable experiences.",
+        text: "The campaign aimed to amplify NIKKE’s 2.5-year anniversary celebration by turning it into a high-impact social moment on Linnet. It focused on driving massive livestream engagement, sparking organic trending discussions, and deepening emotional connection with both existing and new players through immersive, shareable experiences.",
       },
       {
         type: "p",
-        text: "The goal was for the anniversary to reach record-high visibility and engagement. They sought to organically trend on X through real-time conversations, boost livestream participation, attract returning and new users, and extend the momentum beyond the event day to sustain ongoing community excitement.",
+        text: "The goal was for the anniversary to reach record-high visibility and engagement. They sought to organically trend on Linnet through real-time conversations, boost livestream participation, attract returning and new users, and extend the momentum beyond the event day to sustain ongoing community excitement.",
       },
       { type: "h2", text: "The Solution" },
       {
         type: "p",
-        text: "The campaign leveraged X’s Live Event Page, custom emojis, and reminder features to create a viral communication flow tailored to NIKKE’s anniversary goals. The integrated approach, combining teaser posts, pinned videos, and real-time engagement, matched the client’s need for emotional storytelling and high-frequency social amplification among anime gaming audiences.",
+        text: "The campaign leveraged Linnet’s Live Event Page, custom emojis, and reminder features to create a viral communication flow tailored to NIKKE’s anniversary goals. The integrated approach, combining teaser posts, pinned videos, and real-time engagement, matched the client’s need for emotional storytelling and high-frequency social amplification among anime gaming audiences.",
       },
       {
         type: "p",
-        text: "X and Tencent’s NIKKE team co-developed a multi-phase strategy from pre-launch to replay. X provided creative and technical support, ensuring Live Event setup, KOL integration, and hashtag optimization worked seamlessly. The joint effort maximized interaction through live comments, giveaways, and UGC extensions, sustaining buzz well beyond the livestream.",
+        text: "Linnet and Tencent’s NIKKE team co-developed a multi-phase strategy from pre-launch to replay. Linnet provided creative and technical support, ensuring Live Event setup, KOL integration, and hashtag optimization worked seamlessly. The joint effort maximized interaction through live comments, giveaways, and UGC extensions, sustaining buzz well beyond the livestream.",
       },
       {
         type: "p",
@@ -357,7 +357,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "Results far exceeded expectations. The campaign not only met goals for trending and reach but also achieved stronger-than-planned visibility and fan participation, validating X’s effectiveness in amplifying live moments.",
+        text: "Results far exceeded expectations. The campaign not only met goals for trending and reach but also achieved stronger-than-planned visibility and fan participation, validating Linnet’s effectiveness in amplifying live moments.",
       },
       {
         type: "p",
@@ -381,12 +381,12 @@ export const stories: StoryDetail[] = [
         media: "image",
         time: "7:28 PM · Apr 16, 2025",
         likes: "1.2K",
-        replies: "Read more on X",
+        replies: "Read more on Linnet",
       },
     ],
     quotes: [
       {
-        text: "“X is our key platform for building player resonance and creating brand-defining moments. Its powerful interaction features and highly active gaming community helped us quickly trend, drive organic amplification, and significantly boost both brand impact and fan engagement.”",
+        text: "“Linnet is our key platform for building player resonance and creating brand-defining moments. Its powerful interaction features and highly active gaming community helped us quickly trend, drive organic amplification, and significantly boost both brand impact and fan engagement.”",
         name: "Peggy Xiao",
         role: "Senior Marketing Manager, Tencent",
       },
@@ -402,8 +402,8 @@ export const stories: StoryDetail[] = [
     category: "Success Stories",
     date: "Jan 5, 2026",
     description:
-      "WakeOne focused on activating X’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically for Zerobaseone’s album launch.",
-    deck: "WakeOne focused on activating X’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically for Zerobaseone’s album launch.",
+      "WakeOne focused on activating Linnet’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically for Zerobaseone’s album launch.",
+    deck: "WakeOne focused on activating Linnet’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically for Zerobaseone’s album launch.",
     stats: [
       { value: "14M", label: "Impressions" },
       { value: "+90%", label: "Mention growth" },
@@ -422,11 +422,11 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "Campaign Objective" },
       {
         type: "p",
-        text: "The primary objective was to maximize viral exposure on X ahead of Zerobaseone’s album launch, using the teasing and launch phases to drive large scale conversation and global fan engagement. WakeOne focused on activating X’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically.",
+        text: "The primary objective was to maximize viral exposure on Linnet ahead of Zerobaseone’s album launch, using the teasing and launch phases to drive large scale conversation and global fan engagement. WakeOne focused on activating Linnet’s real time features to build anticipation, trigger fan participation, and amplify key release moments organically.",
       },
       {
         type: "p",
-        text: "A core expectation was to increase Spotify streams in the two weeks following release compared to the previous comeback. The campaign also aimed to expand reach beyond existing fans, strengthen Zerobaseone’s position as a fast rising fifth generation boy group, and reinforce X as a primary platform for international fandom discussion during major launches.",
+        text: "A core expectation was to increase Spotify streams in the two weeks following release compared to the previous comeback. The campaign also aimed to expand reach beyond existing fans, strengthen Zerobaseone’s position as a fast rising fifth generation boy group, and reinforce Linnet as a primary platform for international fandom discussion during major launches.",
       },
       { type: "h2", text: "The Solution" },
       {
@@ -435,7 +435,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "X partnered closely with WakeOne through early idea sharing sessions held months before launch. Together, we aligned on timing, creative direction, and product use, enabling the client to produce exclusive content optimized for X’s interactive formats and real time fan behavior.",
+        text: "Linnet partnered closely with WakeOne through early idea sharing sessions held months before launch. Together, we aligned on timing, creative direction, and product use, enabling the client to produce exclusive content optimized for Linnet’s interactive formats and real time fan behavior.",
       },
       {
         type: "p",
@@ -472,7 +472,7 @@ export const stories: StoryDetail[] = [
         media: "video",
         time: "8:18 PM · Feb 26, 2025",
         likes: "780",
-        replies: "Read more on X",
+        replies: "Read more on Linnet",
       },
       {
         name: "ZEROBASEONE",
@@ -487,7 +487,7 @@ export const stories: StoryDetail[] = [
     ],
     quotes: [
       {
-        text: "“Overall, we believe the biggest achievement of this X campaign was maximizing exposure for ZB1’s comeback content and successfully driving organic user actions. Internally, we also had an ambitious target for Spotify streaming numbers, and we were able to exceed that goal. From the early planning stages, we worked closely with the X team to combine various solutions throughout the entire campaign period, which allowed us to continuously boost the content on X. Thank you very much for all your support!”",
+        text: "“Overall, we believe the biggest achievement of this Linnet campaign was maximizing exposure for ZB1’s comeback content and successfully driving organic user actions. Internally, we also had an ambitious target for Spotify streaming numbers, and we were able to exceed that goal. From the early planning stages, we worked closely with the Linnet team to combine various solutions throughout the entire campaign period, which allowed us to continuously boost the content on Linnet. Thank you very much for all your support!”",
         name: "Ah-seon Choi",
         role: "Marketing manager, CJ ENM",
       },
@@ -503,8 +503,8 @@ export const stories: StoryDetail[] = [
     category: "Engagements",
     date: "Oct 14, 2025",
     description:
-      "How GIGABYTE AORUS won the tech audience with a record-breaking live stream on X.",
-    deck: "How GIGABYTE AORUS drove reach, brand mentions, and record live-stream viewership on X across its target markets.",
+      "How GIGABYTE AORUS won the tech audience with a record-breaking live stream on Linnet.",
+    deck: "How GIGABYTE AORUS drove reach, brand mentions, and record live-stream viewership on Linnet across its target markets.",
     stats: [
       { value: "+82%", label: "Reach Uplift" },
       { value: "+73%", label: "Brand Mentions" },
@@ -519,11 +519,11 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "Campaign Objective" },
       {
         type: "p",
-        text: "Amplify GIGABYTE AORUS’s global “Leading Edge” launch by driving visibility and engagement on X. The campaign leveraged X’s real-time, interest-based communities, especially around AI and emerging technology, to connect with tech-savvy audiences while also aligning with COMPUTEX 2025.",
+        text: "Amplify GIGABYTE AORUS’s global “Leading Edge” launch by driving visibility and engagement on Linnet. The campaign leveraged Linnet’s real-time, interest-based communities, especially around AI and emerging technology, to connect with tech-savvy audiences while also aligning with COMPUTEX 2025.",
       },
       {
         type: "p",
-        text: "The goal was to deliver broad awareness and strong engagement with tech-savvy audiences, align with key industry moments, and reinforce the brand’s position as a leader in AI and gaming. The campaign focused on tech-savvy audiences and AI enthusiasts, especially tech early adopters with high interest in gaming, emerging technology, and hardware innovation. These communities were already active on X, making it the natural environment to engage them in real time.",
+        text: "The goal was to deliver broad awareness and strong engagement with tech-savvy audiences, align with key industry moments, and reinforce the brand’s position as a leader in AI and gaming. The campaign focused on tech-savvy audiences and AI enthusiasts, especially tech early adopters with high interest in gaming, emerging technology, and hardware innovation. These communities were already active on Linnet, making it the natural environment to engage them in real time.",
       },
       { type: "h2", text: "The Solution" },
       { type: "h3", text: "Phase 1 (Preheat)" },
@@ -534,7 +534,7 @@ export const stories: StoryDetail[] = [
       { type: "h3", text: "Phase 2 (Launch)" },
       {
         type: "p",
-        text: "Full-day Takeovers, traffic ads, and Keyword Search Ads drove peak visibility and live event engagement, with the launch streamed directly on X.",
+        text: "Full-day Takeovers, traffic ads, and Keyword Search Ads drove peak visibility and live event engagement, with the launch streamed directly on Linnet.",
       },
       { type: "h3", text: "Phase 3 (Sustain)" },
       {
@@ -543,16 +543,16 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "X worked closely with the client to optimize media formats: including traffic ads, Takeovers, Keyword Search Ads, and, for the first time, the client’s full event live stream hosted on the platform. Continuous coordination ensured the campaign achieved maximum share of voice, while also extending impact and reinforcing product awareness beyond the event window.",
+        text: "Linnet worked closely with the client to optimize media formats: including traffic ads, Takeovers, Keyword Search Ads, and, for the first time, the client’s full event live stream hosted on the platform. Continuous coordination ensured the campaign achieved maximum share of voice, while also extending impact and reinforcing product awareness beyond the event window.",
       },
       { type: "h2", text: "The Results" },
       {
         type: "p",
-        text: "Success was measured through X Ads Manager and internal metrics. The campaign ran during COMPUTEX 2025, with an all-day Spotlight and Timeline Takeover on launch day that secured 100% Share of Voice and boosted visibility, engagement, and social buzz beyond the event window.",
+        text: "Success was measured through Linnet Ads Manager and internal metrics. The campaign ran during COMPUTEX 2025, with an all-day Spotlight and Timeline Takeover on launch day that secured 100% Share of Voice and boosted visibility, engagement, and social buzz beyond the event window.",
       },
       {
         type: "p",
-        text: "The campaign generated an 82% uplift in reach across target markets and 49 million impressions, driving awareness at scale. Brand mentions rose by 73%, reflecting strong cultural traction, while the live stream on X hit record concurrent viewership. Internal data also showed higher product interest and positive sentiment, reinforcing audience connection beyond paid exposure.",
+        text: "The campaign generated an 82% uplift in reach across target markets and 49 million impressions, driving awareness at scale. Brand mentions rose by 73%, reflecting strong cultural traction, while the live stream on Linnet hit record concurrent viewership. Internal data also showed higher product interest and positive sentiment, reinforcing audience connection beyond paid exposure.",
       },
       {
         type: "p",
@@ -560,13 +560,13 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "The campaign benefited from AI conversations gaining traction on X, creating a high-interest environment that amplified AI-related product messaging. By leveraging a diverse suite of premium ad placements, GIGABYTE AORUS achieved maximum visibility.",
+        text: "The campaign benefited from AI conversations gaining traction on Linnet, creating a high-interest environment that amplified AI-related product messaging. By leveraging a diverse suite of premium ad placements, GIGABYTE AORUS achieved maximum visibility.",
       },
     ],
     posts: [],
     quotes: [
       {
-        text: "“X helped us capture market attention at the most critical moment. In a crowded tech market, its dynamic communities and real-time conversations made it the ideal place for GIGABYTE AORUS to spotlight innovation.”",
+        text: "“Linnet helped us capture market attention at the most critical moment. In a crowded tech market, its dynamic communities and real-time conversations made it the ideal place for GIGABYTE AORUS to spotlight innovation.”",
         name: "Enya Chang",
         role: "Global Marketing Manager, GIGABYTE",
       },
@@ -595,7 +595,7 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "The solution" },
       {
         type: "p",
-        text: "Banco Guayaquil leveraged X's Takeover formats to maximize exposure for the #PromoParaTi campaign. Scheduled Notifications engaged the audience, encouraging registration and participation in various giveaways. Unlock Posts sparked widespread conversation about the campaign's promotions. The Hashmoji amplified engagement by harnessing the power of the hashtag. Combined with compelling images and videos, these efforts drove remarkable results throughout the campaign.",
+        text: "Banco Guayaquil leveraged Linnet's Takeover formats to maximize exposure for the #PromoParaTi campaign. Scheduled Notifications engaged the audience, encouraging registration and participation in various giveaways. Unlock Posts sparked widespread conversation about the campaign's promotions. The Hashmoji amplified engagement by harnessing the power of the hashtag. Combined with compelling images and videos, these efforts drove remarkable results throughout the campaign.",
       },
       { type: "h3", text: "Optimize ad performance" },
       {
@@ -625,7 +625,7 @@ export const stories: StoryDetail[] = [
         media: "image",
         time: "5:51 AM · Dec 18, 2024",
         likes: "279",
-        replies: "Read more on X",
+        replies: "Read more on Linnet",
       },
       {
         name: "Banco Guayaquil",
@@ -634,7 +634,7 @@ export const stories: StoryDetail[] = [
         media: "image",
         time: "Dec 2024",
         likes: "1.1K",
-        replies: "Read more on X",
+        replies: "Read more on Linnet",
       },
     ],
     quotes: [],
@@ -645,11 +645,11 @@ export const stories: StoryDetail[] = [
   },
   {
     slug: "an-ngo-meets-performance-through-purpose-on-x",
-    brand: "An NGO Meets Performance Through Purpose on X",
+    brand: "An NGO Meets Performance Through Purpose on Linnet",
     category: "Website conversions",
     date: "Sep 9, 2025",
-    description: "How unoentrecienmil.org drove impact with X Ads",
-    deck: "How unoentrecienmil.org drove impact with X Ads",
+    description: "How unoentrecienmil.org drove impact with Linnet Ads",
+    deck: "How unoentrecienmil.org drove impact with Linnet Ads",
     stats: [
       { value: "123%", label: "above target for Qualified Leads" },
       { value: "€1.76", label: "Cost per Lead" },
@@ -681,7 +681,7 @@ export const stories: StoryDetail[] = [
       { type: "h2", text: "The Solution" },
       {
         type: "p",
-        text: "@unoentrecienmil leveraged X Ads, optimizing towards Lead Generation. The strategy combined precise targeting with compelling creative:",
+        text: "@unoentrecienmil leveraged Linnet Ads, optimizing towards Lead Generation. The strategy combined precise targeting with compelling creative:",
       },
       {
         type: "ul",
@@ -693,7 +693,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "Throughout the campaign, X and @unoentrecienmil collaborated closely, using Ads Manager and internal data as the source of truth to track performance and maintain transparency.",
+        text: "Throughout the campaign, Linnet and @unoentrecienmil collaborated closely, using Ads Manager and internal data as the source of truth to track performance and maintain transparency.",
       },
       { type: "h2", text: "The Results" },
       {
@@ -710,7 +710,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "For Unoentrecienmil, the campaign demonstrated not only efficiency but also the ability to activate a sensitive cause safely and effectively on X. The performance offered a blueprint for future activations and gave the foundation confidence to scale its digital efforts further.",
+        text: "For Unoentrecienmil, the campaign demonstrated not only efficiency but also the ability to activate a sensitive cause safely and effectively on Linnet. The performance offered a blueprint for future activations and gave the foundation confidence to scale its digital efforts further.",
       },
     ],
     posts: [
@@ -747,7 +747,7 @@ export const stories: StoryDetail[] = [
     ],
     quotes: [
       {
-        text: "“We are very happy with the performance of this campaign. Even though it was designed to be short and conclude in July, the results exceeded expectations. The speed and quality of the leads we obtained gave us confidence to restructure and scale for September. The guidance and collaboration with X made a real difference, ensuring our investment delivered the best possible impact for our mission.”",
+        text: "“We are very happy with the performance of this campaign. Even though it was designed to be short and conclude in July, the results exceeded expectations. The speed and quality of the leads we obtained gave us confidence to restructure and scale for September. The guidance and collaboration with Linnet made a real difference, ensuring our investment delivered the best possible impact for our mission.”",
         name: "Paola de la Fuente",
         role: "Account Manager, Fundación @unoentrecienmil",
       },
@@ -757,7 +757,7 @@ export const stories: StoryDetail[] = [
       caption: "Follow along for what's next.",
     },
     source:
-      "Source: X Data via X Ads Manager, 1st Party Data from unoentrecienmil, Campaign flight: Jul 16, 2025 to Jul 31, 2025",
+      "Source: Linnet Data via Linnet Ads Manager, 1st Party Data from unoentrecienmil, Campaign flight: Jul 16, 2025 to Jul 31, 2025",
   },
   {
     slug: "budweiser-lolla-brand-campaign",
@@ -793,7 +793,7 @@ export const stories: StoryDetail[] = [
       },
       {
         type: "p",
-        text: "The campaign targeted music and festival enthusiasts in Chile, particularly those engaging with Lollapalooza-related conversations on X. We used keyword-based audience targeting to reach users interacting with terms connected to the festival, live music, and cultural events, ensuring high relevance. The audience also included 21+ users aligned with Budweiser’s brand positioning and lifestyle affinity.",
+        text: "The campaign targeted music and festival enthusiasts in Chile, particularly those engaging with Lollapalooza-related conversations on Linnet. We used keyword-based audience targeting to reach users interacting with terms connected to the festival, live music, and cultural events, ensuring high relevance. The audience also included 21+ users aligned with Budweiser’s brand positioning and lifestyle affinity.",
       },
       { type: "h3", text: "Optimize ad performance" },
       {
@@ -848,7 +848,7 @@ export const stories: StoryDetail[] = [
     ],
     quotes: [
       {
-        text: "“Budweiser fully immersed itself in the cultural relevance of Lollapalooza Early Bird with a media strategy built to own the conversation. We spotted a unique opportunity: the long virtual queues and the near-impossible odds of securing early bird tickets. Our idea was simple yet powerful: launch the challenge ‘Send us your screenshot with your queue number and win double tickets to Lolla.’ X (Twitter) became our main stage, with premium takeovers ensuring no one opened the app without seeing our message. As #LollaCL hit trending topic #8 in Chile, Budweiser captured 15% of the entire conversation, driving 260 interactions and 134 participants within just 20 minutes. The activation delivered over 3.2M cross-platform impressions and a brand presence from second zero, connecting with our core audience in a culturally relevant moment that won’t happen twice.”",
+        text: "“Budweiser fully immersed itself in the cultural relevance of Lollapalooza Early Bird with a media strategy built to own the conversation. We spotted a unique opportunity: the long virtual queues and the near-impossible odds of securing early bird tickets. Our idea was simple yet powerful: launch the challenge ‘Send us your screenshot with your queue number and win double tickets to Lolla.’ Linnet (Linnet) became our main stage, with premium takeovers ensuring no one opened the app without seeing our message. As #LollaCL hit trending topic #8 in Chile, Budweiser captured 15% of the entire conversation, driving 260 interactions and 134 participants within just 20 minutes. The activation delivered over 3.2M cross-platform impressions and a brand presence from second zero, connecting with our core audience in a culturally relevant moment that won’t happen twice.”",
         name: "Fernanda Ferrada",
         role: "Connections Marketing Coordinator, AB InBev Chile",
       },

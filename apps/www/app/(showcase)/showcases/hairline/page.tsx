@@ -12,14 +12,13 @@ import {
   PremiumStrip,
 } from "@/components/business-x/home-sections"
 import { Newsletter } from "@/components/business-x/newsletter"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 
 export const metadata: Metadata = {
-  title: "X Business",
+  title: "Linnet Business",
   description:
-    "The home page of business.x.com rebuilt from ziiz components as shipped.",
+    "The home page of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 // A readiness check, not a product page: business.x.com's home, assembled
@@ -38,7 +37,7 @@ export default function BusinessXPage() {
             {`Increase sales `}
             <br className="max-md:hidden" />
             {`with `}
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Ads`}
           </>
         }

@@ -6,13 +6,12 @@ import { ClosingCta } from "@/components/business-x/closing-cta"
 import { stories } from "@/components/business-x/data/success-stories"
 import { BusinessFrame } from "@/components/business-x/frame"
 import { StoriesList } from "@/components/business-x/stories-list"
-import { XLogo } from "@/components/business-x/x-logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Success stories | X Business",
+  title: "Success stories | Linnet Business",
   description:
-    "The success stories of business.x.com rebuilt from ziiz components as shipped.",
+    "The success stories of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 // business.x.com/en/success-stories: a hero that lays the headline, the
@@ -25,7 +24,7 @@ export default function SuccessStoriesPage() {
       <section className="flex flex-col pt-10 pb-8 lg:py-[15.27%]">
         <div className="flex flex-col items-center gap-4.5 lg:grid lg:grid-cols-[1fr_auto_1fr_176px_1fr_308px_1fr] lg:items-center lg:gap-0">
           <h1 className="text-center text-heading-48 text-balance text-gray-1000 lg:col-start-2 lg:text-left lg:whitespace-pre-line">
-            <XLogo className="inline size-[0.85em] align-[-0.08em]" />
+            Linnet
             {` Success stories\naround `}
             <span className="text-gray-900">the world</span>
           </h1>
@@ -43,8 +42,8 @@ export default function SuccessStoriesPage() {
           </div>
           <div className="flex flex-col items-center gap-8 lg:col-start-6 lg:items-start lg:gap-4">
             <p className="text-center text-copy-16 text-balance text-gray-1000 lg:text-left lg:text-copy-13">
-              Learn how businesses around the world achieved their goals with X
-              Ads and X Marketing Partners.
+              Learn how businesses around the world achieved their goals with
+              Linnet Ads and Linnet Marketing Partners.
             </p>
             <Button
               shape="rounded"
@@ -52,7 +51,7 @@ export default function SuccessStoriesPage() {
               nativeButton={false}
               render={<Link href="/showcases/hairline/advertising#contact" />}
             >
-              Contact an X Ads specialist
+              Contact a Linnet Ads specialist
             </Button>
           </div>
         </div>

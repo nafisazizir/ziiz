@@ -18,7 +18,7 @@ export async function generateMetadata({
   const category = getCategory((await params).category)
   if (!category) return {}
   return {
-    title: `${category.title.replaceAll(">x<", "X")} | X Help Center`,
+    title: `${category.title.replaceAll(">x<", "Linnet")} | Linnet Help Center`,
   }
 }
 

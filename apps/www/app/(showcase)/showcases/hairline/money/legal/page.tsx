@@ -6,9 +6,9 @@ import { MoneyFrame } from "@/components/business-x/frame"
 import { legalDocs } from "@/components/money-x/legal"
 
 export const metadata: Metadata = {
-  title: "X Money Legal Terms and Policies",
+  title: "Linnet Money Legal Terms and Policies",
   description:
-    "The legal index of money.x.com rebuilt from ziiz components as shipped.",
+    "The legal index of money.linnet.example rebuilt from ziiz components as shipped.",
 }
 
 const row =
@@ -24,7 +24,7 @@ export default function MoneyXLegalPage() {
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-16">
           <div className="min-w-0">
             <h1 className="mb-10 text-heading-32 text-balance text-gray-1000 md:text-heading-48">
-              X Money Legal Terms and Policies
+              Linnet Money Legal Terms and Policies
             </h1>
             <ul className="flex flex-col [&>li:last-child>a]:border-b-0">
               {legalDocs.map((doc, index) => {

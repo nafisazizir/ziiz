@@ -14,7 +14,7 @@ import {
 
 import { Phone } from "@/components/business-x/mocks/phone"
 import { Post } from "@/components/business-x/mocks/post"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs"
@@ -117,18 +117,18 @@ export function ComposerPhone() {
       </div>
       <div className="flex gap-3 px-4 pt-2">
         <Avatar size="sm">
-          <AvatarFallback>X</AvatarFallback>
+          <AvatarFallback>Linnet</AvatarFallback>
         </Avatar>
         <div className="flex flex-1 flex-col gap-3">
           <p className="text-copy-13 text-gray-1000">
-            X Money is rolling out to Premium and Premium+ subscribers in the US
-            starting today. To mark the milestone, we’ve also rolled out an
-            all-new landing page. Now live:{" "}
-            <span className="text-blue-700">http://money.x.com</span>
+            Linnet Money is rolling out to Premium and Premium+ subscribers in
+            the US starting today. To mark the milestone, we’ve also rolled out
+            an all-new landing page. Now live:{" "}
+            <span className="text-blue-700">http://money.linnet.example</span>
           </p>
           <div className="flex aspect-4/3 items-center justify-center rounded-lg bg-gray-200">
             <span className="flex size-10 items-center justify-center rounded-lg bg-gray-1000 text-background-100">
-              <XLogo className="size-4" />
+              <LinnetLogo className="size-4" />
             </span>
           </div>
         </div>
@@ -150,7 +150,7 @@ export function FeedPhone() {
         <Avatar size="sm">
           <AvatarFallback>B</AvatarFallback>
         </Avatar>
-        <XLogo className="size-5 text-gray-1000" />
+        <LinnetLogo className="size-5 text-gray-1000" />
         <span className="size-6" />
       </div>
       <Tabs defaultValue="for-you">

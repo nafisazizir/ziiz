@@ -5,10 +5,10 @@ const notes: Run[][] = [
   [
     "Annual Percentage Yield (“APY”) is accurate as of 7/27/2026 and subject to change. Rates and eligibility vary by subscription and jurisdiction. Premium+ users are eligible for 6.00% APY. All other users may be eligible for a boosted APY of 6.00% when Qualifying Direct Deposit requirements are met. New York residents do not obtain APY, interest, or interest boosts on Stored Value Accounts. See ",
     { a: "/showcases/hairline/money/interest-faq", r: ["here"] },
-    " for details, eligibility, and current rates. Fees may impact your earnings. Your funds are held at Cross River Bank, Member FDIC and other FDIC-insured institutions. Certain conditions must be satisfied for pass-through deposit insurance coverage to apply. X Payments LLC is not an FDIC-insured bank. Deposit insurance only covers the failure of an insured bank.",
+    " for details, eligibility, and current rates. Fees may impact your earnings. Your funds are held at Cross River Bank, Member FDIC and other FDIC-insured institutions. Certain conditions must be satisfied for pass-through deposit insurance coverage to apply. Linnet Payments LLC is not an FDIC-insured bank. Deposit insurance only covers the failure of an insured bank.",
   ],
   [
-    "Premium and Premium+ users earn up to 3% cashback on eligible purchases made with the >x< Card. All other users may be eligible for boosted cashback up to 3%. Boosted rate applies when you receive Qualifying Deposits in the total amount of $1,000 or more within a trailing 34 day period into your Stored Value Account. A Qualifying Deposit is (i) a direct deposit received via the Automated Clearing House (“ACH”) with SEC code = PPD or (ii) an X Creator payout from ",
+    "Premium and Premium+ users earn up to 3% cashback on eligible purchases made with the >x< Card. All other users may be eligible for boosted cashback up to 3%. Boosted rate applies when you receive Qualifying Deposits in the total amount of $1,000 or more within a trailing 34 day period into your Stored Value Account. A Qualifying Deposit is (i) a direct deposit received via the Automated Clearing House (“ACH”) with SEC code = PPD or (ii) a Linnet Creator payout from ",
     {
       a: "/showcases/hairline/help-center/using-x/original-content-rewards",
       r: ["Original Content Rewards"],
@@ -36,7 +36,7 @@ const notes: Run[][] = [
       a: "/showcases/hairline/money/faq#fdic-insurance-and-sweep-program",
       r: ["terms"],
     },
-    ". X Payments LLC is not an FDIC-insured bank. Deposit insurance only covers the failure of an insured bank.",
+    ". Linnet Payments LLC is not an FDIC-insured bank. Deposit insurance only covers the failure of an insured bank.",
   ],
   [
     '“More than 10x the national average" compares the 6.00% Annual Percentage Yield (APY) on the >x< Money Account to the national average interest rate for savings accounts of 0.38%, as published by the FDIC in its ',
@@ -47,7 +47,7 @@ const notes: Run[][] = [
     " as of July 20, 2026. The FDIC updates national deposit rates monthly; comparison is accurate as of the date stated.",
   ],
   [
-    'Deposits are eligible for up to $10,000,000 in aggregate FDIC insurance through placement at multiple FDIC-insured network banks via IntraFi\'s ICS® service. "40x" compares this aggregate maximum to the standard FDIC insurance amount of $250,000 per depositor, per insured bank, per ownership category. X Payments LLC is a financial technology company, not an FDIC-insured depository institution. Banking services provided by Cross River Bank, Member FDIC. Certain conditions must be satisfied for pass-through deposit insurance coverage to apply. See network bank list ',
+    'Deposits are eligible for up to $10,000,000 in aggregate FDIC insurance through placement at multiple FDIC-insured network banks via IntraFi\'s ICS® service. "40x" compares this aggregate maximum to the standard FDIC insurance amount of $250,000 per depositor, per insured bank, per ownership category. Linnet Payments LLC is a financial technology company, not an FDIC-insured depository institution. Banking services provided by Cross River Bank, Member FDIC. Certain conditions must be satisfied for pass-through deposit insurance coverage to apply. See network bank list ',
     { a: "https://depositorcontrol.com/x-money", r: ["here"] },
     ".",
   ],

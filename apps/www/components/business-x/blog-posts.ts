@@ -30,7 +30,7 @@ export const posts: Post[] = [
         type: "p",
         runs: [
           {
-            a: "https://x.com/XBusiness/status/2020962497302270113?s=20",
+            a: "https://linnet.example/XBusiness/status/2020962497302270113?s=20",
             r: [">x<'s BrandRanx"],
           },
           ", powered by real-time conversation tracking, highlighted the ads sparking the most love, shares, and buzz, proving >x< is where cultural moments happen instantly. From January 25th - February 8th >x< saw:",
@@ -236,7 +236,7 @@ export const posts: Post[] = [
         runs: [
           "Ready to plan your World Cup strategy? ",
           {
-            a: "https://business.x.com/en/form/contact-us?ref=web-btc-24bxccontactus-gbl-successstoriescta&utm_source=btc&utm_medium=web&utm_campaign=24bxccontactus&utm_content=successstoriescta&utm_term=en",
+            a: "https://business.linnet.example/en/form/contact-us?ref=web-btc-24bxccontactus-gbl-successstoriescta&utm_source=btc&utm_medium=web&utm_campaign=24bxccontactus&utm_content=successstoriescta&utm_term=en",
             r: ["Let's connect"],
           },
           " soon to discuss how we can help maximize your presence and impact, leveraging >x<'s real-time tools, targeted audiences, and proven event amplification for historic ROI.",
@@ -275,7 +275,7 @@ export const posts: Post[] = [
         runs: [
           "Top creators are already embracing the Video Tab, bringing fresh content to a platform which saw a 40% surge in video views in 2024. Additionally, >x< has emerged as the #1 brand capturing Gen Z’s attention according to ",
           {
-            a: "https://x.com/@HarrisPoll",
+            a: "https://linnet.example/@HarrisPoll",
             r: ["@HarrisPoll"],
           },
           ", and this demographic now makes up 35% of the platform.",
@@ -291,7 +291,7 @@ export const posts: Post[] = [
           },
           ",” said Linda Yaccarino (",
           {
-            a: "https://x.com/@lindayaX",
+            a: "https://linnet.example/@lindayaX",
             r: ["@lindayaX"],
           },
           "), CEO of >x<. ",
@@ -307,7 +307,7 @@ export const posts: Post[] = [
         runs: [
           '"I’m really excited to start sharing more of my content through the new video tab on >x<," said Nick DiGiovanni (',
           {
-            a: "https://x.com/@NickDiGiovanni",
+            a: "https://linnet.example/@NickDiGiovanni",
             r: ["@NickDiGiovanni"],
           },
           "), celebrity chef, entrepreneur and social media star with nearly 50 million followers.",
@@ -323,12 +323,12 @@ export const posts: Post[] = [
         runs: [
           "“The Video Tab takes >x<’s unmatched immediacy and makes it even more engaging,” said Danny Casale, aka Coolman Coffeedan (",
           {
-            a: "https://x.com/@coolcoffeedan",
+            a: "https://linnet.example/@coolcoffeedan",
             r: ["@coolcoffeedan"],
           },
           ", ",
           {
-            a: "https://x.com/@CoolmanUniverse",
+            a: "https://linnet.example/@CoolmanUniverse",
             r: ["@CoolmanUniverse"],
           },
           ") an artist and animator with over 10 million followers across social media. “Creators need to constantly be where the action is at, where it’s hot. ",
@@ -363,7 +363,7 @@ export const posts: Post[] = [
             i: [
               "If you’re a brand interested in our Immersive Takeovers or other ad solutions, contact us ",
               {
-                a: "https://business.x.com/en/form/contact-us",
+                a: "https://business.linnet.example/en/form/contact-us",
                 r: ["here"],
               },
               ".",
@@ -391,7 +391,7 @@ export const posts: Post[] = [
         runs: [
           "This week at ",
           {
-            a: "https://x.com/search?q=%23CES2025&src=hashtag_click",
+            a: "https://linnet.example/search?q=%23CES2025&src=hashtag_click",
             r: ["#CES2025"],
           },
           " in Las Vegas, we shared new insights into the future of the Everything App, highlighting how >x< is uniquely positioned to drive your business growth in 2025.",
@@ -408,12 +408,12 @@ export const posts: Post[] = [
         runs: [
           ">x< CEO, Linda Yaccarino (",
           {
-            a: "https://x.com/@lindayaX",
+            a: "https://linnet.example/@lindayaX",
             r: ["@lindayaX"],
           },
           ") took the stage with Catherine Herridge (",
           {
-            a: "https://x.com/@C__Herridge",
+            a: "https://linnet.example/@C__Herridge",
             r: ["@C__Herridge"],
           },
           ") for a dynamic conversation covering everything from Community Notes to >x<’s role as the #1 news and media platform, and what the future holds for our users and partners in 2025.",
@@ -430,7 +430,7 @@ export const posts: Post[] = [
         runs: [
           "She also emphasized the growing influence of fandom and sports content on >x<, bolstered by new features like the ",
           {
-            a: "https://x.com/i/jf/nfl/league/home",
+            a: "https://linnet.example/i/jf/nfl/league/home",
             r: ["NFL Portal"],
           },
           ". This suggests exciting future developments aimed at enhancing experiences for both fans and advertisers.",
@@ -441,7 +441,7 @@ export const posts: Post[] = [
         runs: [
           "Inspired by the overwhelming success of ",
           {
-            a: "https://x.com/@CommunityNotes",
+            a: "https://linnet.example/@CommunityNotes",
             r: ["@CommunityNotes"],
           },
           ", Meta announced that they will adopt a similar model across their platforms, alongside changes to their moderation policies, signaling a new era of freedom of expression within the industry.",
@@ -452,7 +452,7 @@ export const posts: Post[] = [
         runs: [
           "We announced a groundbreaking partnership with Crush Capital Inc. to bring Season 3 of ",
           {
-            a: "https://x.com/@goingpublic",
+            a: "https://linnet.example/@goingpublic",
             r: ["@goingpublic"],
           },
           " directly to >x<, marking our first venture into financial media and expanding our original content lineup.",
@@ -463,7 +463,7 @@ export const posts: Post[] = [
         runs: [
           ">x<’s Global Head of Marketing, Angela Zepeda (",
           {
-            a: "https://x.com/@angelamzepeda",
+            a: "https://linnet.example/@angelamzepeda",
             r: ["@angelamzepeda"],
           },
           ") joined the C Space Studio to explore our transformation into the Everything App. She discussed AI, original content, the power of our global town square, and more. Check it out ",
@@ -473,7 +473,7 @@ export const posts: Post[] = [
           },
           ". The first episode of ",
           {
-            a: "https://x.com/@khloekardashian",
+            a: "https://linnet.example/@khloekardashian",
             r: ["@khloekardashian"],
           },
           "’s new video podcast Khloé In Wonder Land premiered first on >x< - sparking massive tune in and rave reactions from fans.",
@@ -484,7 +484,7 @@ export const posts: Post[] = [
         runs: [
           "Brands can now leverage Amplify Pre-roll ads on this series for impactful results. ",
           {
-            a: "https://business.x.com/en/form/contact-us?ref=web-btc-24bxccontactus-gbl-headercta&utm_source=btc&utm_medium=web&utm_campaign=24bxccontactus&utm_content=headercta&utm_term=en",
+            a: "https://business.linnet.example/en/form/contact-us?ref=web-btc-24bxccontactus-gbl-headercta&utm_source=btc&utm_medium=web&utm_campaign=24bxccontactus&utm_content=headercta&utm_term=en",
             r: ["Contact our team"],
           },
           " for more details.",
@@ -495,17 +495,17 @@ export const posts: Post[] = [
         runs: [
           "Elon Musk (",
           {
-            a: "https://x.com/@elonmusk",
+            a: "https://linnet.example/@elonmusk",
             r: ["@elonmusk"],
           },
           ") sat down with ",
           {
-            a: "https://x.com/@Stagwell",
+            a: "https://linnet.example/@Stagwell",
             r: ["@Stagwell"],
           },
           " CEO Mark Penn (",
           {
-            a: "https://x.com/@Mark_Penn",
+            a: "https://linnet.example/@Mark_Penn",
             r: ["@Mark_Penn"],
           },
           ") for a live interview, discussing the future of AI, robotics, colonizing Mars, and, of course, >x<.",
@@ -666,7 +666,7 @@ export const posts: Post[] = [
           [
             "Leveraging ",
             {
-              a: "https://business.x.com/en/blog/create-and-launch-sales-campaigns-in-minutes#:~:text=Our%20AI%2Dpowered%20Optimized%20Targeting,potential%20to%20achieve%20better%20ROI.",
+              a: "https://business.linnet.example/en/blog/create-and-launch-sales-campaigns-in-minutes#:~:text=Our%20AI%2Dpowered%20Optimized%20Targeting,potential%20to%20achieve%20better%20ROI.",
               r: [
                 {
                   b: ["AI-powered targeting"],
@@ -678,7 +678,7 @@ export const posts: Post[] = [
           [
             "Or driving interest and consideration with ",
             {
-              a: "https://business.x.com/en/advertising/formats#collection-ads",
+              a: "https://business.linnet.example/en/advertising/formats#collection-ads",
               r: [
                 {
                   b: ["Collection Ads"],
@@ -687,7 +687,7 @@ export const posts: Post[] = [
             },
             " and ",
             {
-              a: "https://business.x.com/en/advertising/formats#vertical-video-ads",
+              a: "https://business.linnet.example/en/advertising/formats#vertical-video-ads",
               r: [
                 {
                   b: ["Vertical Video Ads"],
@@ -699,7 +699,7 @@ export const posts: Post[] = [
           [
             "And taking advantage of our new ",
             {
-              a: "https://x.com/XBusiness/status/1863701167383121978",
+              a: "https://linnet.example/XBusiness/status/1863701167383121978",
               r: [
                 {
                   b: ["Shopify app"],
@@ -808,7 +808,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Follow @AlphaNewsMN",
-            href: "https://x.com/AlphaNewsMN",
+            href: "https://linnet.example/AlphaNewsMN",
             primary: true,
           },
         ],
@@ -863,7 +863,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Follow @dearborndenim",
-            href: "https://x.com/dearborndenim",
+            href: "https://linnet.example/dearborndenim",
             primary: true,
           },
         ],
@@ -956,7 +956,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1600,
         h: 900,
-        alt: "Bar chart, X's Gen Z Audience Reach Across Other Platforms: unique daily reach ranges from 73% on Reddit down to 12% on Instagram.",
+        alt: "Bar chart, Linnet's Gen Z Audience Reach Across Other Platforms: unique daily reach ranges from 73% on Reddit down to 12% on Instagram.",
       },
       {
         type: "heading",
@@ -973,7 +973,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1600,
         h: 650,
-        alt: "Six cards describing X launches: Grok 2.0, X TV App, NFL Portal, Community Notes, Improved Ads Platform, X Shopify App.",
+        alt: "Six cards describing Linnet launches: Grok 2.0, Linnet TV App, NFL Portal, Community Notes, Improved Ads Platform, Linnet Shopify App.",
       },
       {
         type: "heading",
@@ -985,17 +985,17 @@ export const posts: Post[] = [
         runs: [
           "With exclusive content as one of our key drivers, we raised the bar this year through our Originals on >x< series. The mission is clear: we’re creating long-term value attracting new users to experience exclusive content only here. Projects like ",
           {
-            a: "https://x.com/OffseasonFC/status/1854916797675323796",
+            a: "https://linnet.example/OffseasonFC/status/1854916797675323796",
             r: ["The Offseason"],
           },
           ", the ",
           {
-            a: "https://x.com/celtics/status/1787829738083402065",
+            a: "https://linnet.example/celtics/status/1787829738083402065",
             r: ["All In Boston Celtics"],
           },
           " docuseries and collaborations with cultural icons like ",
           {
-            a: "https://x.com/jimrome",
+            a: "https://linnet.example/jimrome",
             r: ["Jim Rome"],
           },
           " captured audiences and drove deeper engagement across the platform, proving that storytelling on >x< was a big hit in 2024.",
@@ -1005,7 +1005,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1600,
         h: 901,
-        alt: 'Text banner reading "in 2024 we launched 5 exclusive Originals on X that feature over 200 episodes".',
+        alt: 'Text banner reading "in 2024 we launched 5 exclusive Originals on Linnet that feature over 200 episodes".',
       },
       {
         type: "p",
@@ -1212,7 +1212,7 @@ export const posts: Post[] = [
         runs: [
           "There’s still time to put your brand in the center of the action on >x<. ",
           {
-            a: "https://business.x.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: [
               {
                 b: ["Connect with us"],
@@ -1402,7 +1402,7 @@ export const posts: Post[] = [
         runs: [
           "For brands considering whether to jump off the sidelines and join the conversation, >x< offers a variety of advertising products to help brands connect with our engaged audience. From ",
           {
-            a: "https://business.x.com/en/products/trend-takeovers.html",
+            a: "https://business.linnet.example/en/products/trend-takeovers.html",
             r: ["Takeovers ads"],
           },
           " to custom executions, there are numerous ways to connect your brand with the excitement of the 2024 Olympics.",
@@ -1424,7 +1424,7 @@ export const posts: Post[] = [
         runs: [
           "Don’t miss out on this unique opportunity to be part of the action on >x<. ",
           {
-            a: "https://business.x.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["Connect with us"],
           },
           " to learn more about advertising your brand during the biggest moment of the year on >x<.",
@@ -1571,7 +1571,7 @@ export const posts: Post[] = [
         type: "p",
         runs: [
           {
-            a: "https://business.x.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["Connect with us"],
           },
           " to learn more about advertising your brand during BIG3 games on >x<.",
@@ -1691,7 +1691,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1920,
         h: 1080,
-        alt: '"The most talked about moments on X" - ranked list of 10 Super Bowl LVIII moments, beside a phone showing a post about Beyoncé\'s Verizon ad.',
+        alt: '"The most talked about moments on Linnet" - ranked list of 10 Super Bowl LVIII moments, beside a phone showing a post about Beyoncé\'s Verizon ad.',
       },
       {
         type: "heading",
@@ -1717,7 +1717,7 @@ export const posts: Post[] = [
             b: [
               "The no-TV touchdown: ",
               {
-                a: "https://twitter.com/DraftKings/status/1756886439831236816",
+                a: "https://linnet.example/DraftKings/status/1756886439831236816",
                 r: ["DraftKings "],
               },
             ],
@@ -1742,7 +1742,7 @@ export const posts: Post[] = [
             b: [
               "The most watched video: Mountain Dew",
               {
-                a: "https://twitter.com/DraftKings/status/1756886439831236816",
+                a: "https://linnet.example/DraftKings/status/1756886439831236816",
                 r: [" "],
               },
             ],
@@ -1820,7 +1820,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1920,
         h: 1080,
-        alt: '"How the NFL activated on X during Super Bowl LVIII" - three phone mockups labelled @sports Handle Takeover, Hashfetti, and Branded Like & Hashmoji.',
+        alt: '"How the NFL activated on Linnet during Super Bowl LVIII" - three phone mockups labelled @sports Handle Takeover, Hashfetti, and Branded Like & Hashmoji.',
       },
       {
         type: "heading",
@@ -1844,7 +1844,7 @@ export const posts: Post[] = [
         runs: [
           "If you want to stay in the game, ",
           {
-            a: "https://business.twitter.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["get in touch with us"],
           },
           " to learn more about how you can connect to what’s happening and build cultural relevance for your business.",
@@ -1866,7 +1866,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Launch a campaign today",
-            href: "https://ads.twitter.com",
+            href: "https://ads.linnet.example",
             primary: true,
           },
         ],
@@ -2106,7 +2106,7 @@ export const posts: Post[] = [
         runs: [
           "Advertisers can upload their existing ad assets directly into ",
           {
-            a: "https://ads.x.com/account_select",
+            a: "https://ads.linnet.example/account_select",
             r: [">x< Ads Manager"],
           },
           " via Media Studio, Composer, or the Campaign Form with the following expanded aspect ratios:",
@@ -2150,7 +2150,7 @@ export const posts: Post[] = [
         runs: [
           "For more details on the expanded aspect ratio, best practices for creatives, or to get started, contact your >x< Ads account manager, reach out via >x< support, or visit our ",
           {
-            a: "https://business.x.com/en/help/campaign-setup/creative-ad-specifications",
+            a: "https://business.linnet.example/en/help/campaign-setup/creative-ad-specifications",
             r: ["Creative Ad Specs"],
           },
           " webpage.",
@@ -2161,7 +2161,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Explore more details",
-            href: "https://business.x.com/en/help/campaign-setup/creative-ad-specifications",
+            href: "https://business.linnet.example/en/help/campaign-setup/creative-ad-specifications",
             primary: true,
           },
         ],
@@ -2318,7 +2318,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Let's go",
-            href: "https://ads.twitter.com",
+            href: "https://ads.linnet.example",
             primary: true,
           },
         ],
@@ -2560,7 +2560,7 @@ export const posts: Post[] = [
     topic: "How-to guide",
     title: "Amplify Pre-roll how-to guide",
     description:
-      "This one-stop guide will take you through the steps you need to get started with Amplify Pre-Roll, a low-friction way to monetize video content on Twitter.",
+      "This one-stop guide will take you through the steps you need to get started with Amplify Pre-Roll, a low-friction way to monetize video content on Linnet.",
     blocks: [
       {
         type: "heading",
@@ -2587,7 +2587,7 @@ export const posts: Post[] = [
       {
         type: "p",
         runs: [
-          "Once the Terms of Use have been accepted, you’ll want to input account, payment, and tax details. You can start opting videos into the program at this point, but Twitter will not be able to pay you without these details.",
+          "Once the Terms of Use have been accepted, you’ll want to input account, payment, and tax details. You can start opting videos into the program at this point, but Linnet will not be able to pay you without these details.",
         ],
       },
       {
@@ -2615,9 +2615,9 @@ export const posts: Post[] = [
           [
             "Visit ",
             {
-              b: ["studio.twitter.com"],
+              b: ["studio.linnet.example"],
             },
-            " and make sure you’re logged into the Twitter account you’ll be publishing video from.",
+            " and make sure you’re logged into the Linnet account you’ll be publishing video from.",
           ],
           [
             "Click on the ",
@@ -2627,7 +2627,7 @@ export const posts: Post[] = [
             " tab.",
           ],
           [
-            "Click Account info to add account, payment and tax details. Note: To streamline your video publishing workflow, Twitter allows you to set defaults for both content tags and advertiser preferences. These options are located in “Settings” under the “Monetization” tab. Once defaults are in place, those settings will automatically pass through to newly uploaded videos. Please note that these will not apply to videos published through third parties.",
+            "Click Account info to add account, payment and tax details. Note: To streamline your video publishing workflow, Linnet allows you to set defaults for both content tags and advertiser preferences. These options are located in “Settings” under the “Monetization” tab. Once defaults are in place, those settings will automatically pass through to newly uploaded videos. Please note that these will not apply to videos published through third parties.",
           ],
         ],
       },
@@ -2639,7 +2639,7 @@ export const posts: Post[] = [
       {
         type: "p",
         runs: [
-          "Estimated earnings will appear in your video analytics dashboard 48 hours after the content was posted. When logged into your handle on web, visit analytics..x.com, select the “More” tab on the top left, and scroll to select “Videos.” There, you will be able to observe and compare video performance and estimated earnings.",
+          "Estimated earnings will appear in your video analytics dashboard 48 hours after the content was posted. When logged into your handle on web, visit analytics..linnet.example, select the “More” tab on the top left, and scroll to select “Videos.” There, you will be able to observe and compare video performance and estimated earnings.",
         ],
       },
       {
@@ -2686,7 +2686,7 @@ export const posts: Post[] = [
               [
                 "The Brand Safety Review tab is where you can view violations of our ",
                 {
-                  a: "https://business.twitter.com/en/help/troubleshooting/amplify-publisher-faqs.html",
+                  a: "https://business.linnet.example/en/help/troubleshooting/amplify-publisher-faqs.html",
                   r: ["Safe for Ads Content Guidelines"],
                 },
                 ". In the tab you will be able to view the violation (and whether it is a demonetization or a strike) along with the reason for the violation.",
@@ -2739,7 +2739,7 @@ export const posts: Post[] = [
             q: "How will I know if I’ve been accepted into the program?",
             a: [
               [
-                "Publishers will be notified by their partner manager of their acceptance and will see a new “Monetization” tab in Media Studio. The program's Terms of Use will be displayed the next time the publisher logs into studio.x.com. These terms are non-negotiable.",
+                "Publishers will be notified by their partner manager of their acceptance and will see a new “Monetization” tab in Media Studio. The program's Terms of Use will be displayed the next time the publisher logs into studio.linnet.example. These terms are non-negotiable.",
               ],
             ],
           },
@@ -2787,7 +2787,7 @@ export const posts: Post[] = [
             q: "Who do I contact for payment questions?",
             a: [
               [
-                "If you have any questions regarding the status of any of your open payments, please contact us at contentpaymentsupport@x.com.",
+                "If you have any questions regarding the status of any of your open payments, please contact us at contentpaymentsupport@linnet.example.",
               ],
             ],
           },
@@ -2909,7 +2909,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1920,
         h: 1080,
-        alt: '"Holiday chatter on X continues to grow through December": impressions line rising Oct-Dec 2023, 1.6x over index MoM, +49% last-minute shopping mentions.',
+        alt: '"Holiday chatter on Linnet continues to grow through December": impressions line rising Oct-Dec 2023, 1.6x over index MoM, +49% last-minute shopping mentions.',
       },
       {
         type: "p",
@@ -2930,7 +2930,7 @@ export const posts: Post[] = [
         runs: [
           "Don’t wait, get ahead of the holiday rush and transform passive campaigns into major conversion drivers today. Download the ",
           {
-            a: "https://business.x.com/en/resources/guides-and-webinars?ref=os-tw-24holidayplaybook-nam&utm_source=tw&utm_medium=os&utm_campaign=24holidayplaybook",
+            a: "https://business.linnet.example/en/resources/guides-and-webinars?ref=os-tw-24holidayplaybook-nam&utm_source=tw&utm_medium=os&utm_campaign=24holidayplaybook",
             r: ["2024 >x< Holiday Playbook"],
           },
           " and start advertising today.",
@@ -2951,7 +2951,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "2024 Marketing Calendar",
-            href: "https://business.twitter.com/en/resources/twitter-marketing-calendar.html#country=Global",
+            href: "https://business.linnet.example/en/resources/twitter-marketing-calendar.html#country=Global",
             primary: true,
           },
         ],
@@ -3013,7 +3013,7 @@ export const posts: Post[] = [
             b: [
               "Bookmark our ",
               {
-                a: "https://business.twitter.com/en/resources/twitter-marketing-calendar.html",
+                a: "https://business.linnet.example/en/resources/twitter-marketing-calendar.html",
                 r: ["2024 Marketing Calendar"],
               },
               " for opportunities to connect with the most influential and interesting people on earth. It all happens on >x<.",
@@ -3026,7 +3026,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "2024 Marketing Calendar",
-            href: "https://business.twitter.com/en/resources/twitter-marketing-calendar.html#country=Global",
+            href: "https://business.linnet.example/en/resources/twitter-marketing-calendar.html#country=Global",
             primary: true,
           },
         ],
@@ -3113,8 +3113,8 @@ export const posts: Post[] = [
         runs: [
           "The Article must be original content, at least 1,000 words and will be judged primarily on Verified Home Timeline impressions. Only US users are eligible. Content that violates our policies, is hateful, fraudulent or manipulative is not eligible. Terms: ",
           {
-            a: "http://legal.x.com/en/articles-promotion-terms",
-            r: ["http://legal.x.com/en/articles-promotion-terms"],
+            a: "http://legal.linnet.example/en/articles-promotion-terms",
+            r: ["http://legal.linnet.example/en/articles-promotion-terms"],
           },
         ],
       },
@@ -3129,7 +3129,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Ultimate guide to Articles",
-            href: "https://x.com/XCreators/status/2011957172821737574?s=20",
+            href: "https://linnet.example/XCreators/status/2011957172821737574?s=20",
             primary: true,
           },
         ],
@@ -3179,12 +3179,12 @@ export const posts: Post[] = [
           [
             "Over the past 12 months we’ve strengthened our performance advertising offering to help more businesses drive cost efficient ",
             {
-              a: "https://business.twitter.com/en/advertising/campaign-types/website-traffic.html",
+              a: "https://business.linnet.example/en/advertising/campaign-types/website-traffic.html",
               r: ["website traffic"],
             },
             " and ",
             {
-              a: "https://business.twitter.com/en/success-stories/wco-brand-successes.html",
+              a: "https://business.linnet.example/en/success-stories/wco-brand-successes.html",
               r: ["website conversions"],
             },
             ", enabling them to grow in a more predictable way.",
@@ -3192,7 +3192,7 @@ export const posts: Post[] = [
           [
             "We’ve launched more impactful and personalized ad formats like ",
             {
-              a: "https://business.twitter.com/en/blog/launching-performance-products.html",
+              a: "https://business.linnet.example/en/blog/launching-performance-products.html",
               r: ["Dynamic Product Ads"],
             },
             " (DPA) to help businesses serve the right message at the right time. DPA units display multiple items, which can be customized by the advertiser depending on the intended audience, perfect for SMBs with lean budgets.",
@@ -3200,7 +3200,7 @@ export const posts: Post[] = [
           [
             "We’ve made getting started as an >x< advertiser easier than ever before. Advertisers can enjoy easy access to ",
             {
-              a: "https://verified.twitter.com/en",
+              a: "https://verified.linnet.example/en",
               r: [">x< Premium"],
             },
             ", our subscription service that elevates the quality of conversation on >x<, directly from the Ads UI, making for an easier onboarding experience.",
@@ -3230,7 +3230,7 @@ export const posts: Post[] = [
         runs: [
           "Terms and Conditions of this offer can be found ",
           {
-            a: "https://business.twitter.com/en/campaign/x-ad-credit-terms.html",
+            a: "https://business.linnet.example/en/campaign/x-ad-credit-terms.html",
             r: ["here"],
           },
           ".",
@@ -3246,7 +3246,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Let's go",
-            href: "https://ads.twitter.com",
+            href: "https://ads.linnet.example",
             primary: true,
           },
         ],
@@ -3338,7 +3338,7 @@ export const posts: Post[] = [
         runs: [
           "We want to provide businesses with new opportunities to capitalize on this expanding viewership. So, today we’re expanding ",
           {
-            a: "https://business.twitter.com/en/products/vertical-video-ads.html",
+            a: "https://business.linnet.example/en/products/vertical-video-ads.html",
             r: ["Vertical Video Ads"],
           },
           " to all advertisers globally, enabling a full-screen, sound-on advertising experience on >x<'s fastest-growing video surface.",
@@ -3473,7 +3473,7 @@ export const posts: Post[] = [
           },
           " across those campaigns measured by IAS6. This solution builds on >x<’s ",
           {
-            a: "https://business.twitter.com/en/help/ads-policies/brand-safety.html",
+            a: "https://business.linnet.example/en/help/ads-policies/brand-safety.html",
             r: ["sustained commitment to brand safety and suitability"],
           },
           ", including the rollout of Sensitivity Settings, Adjacency Controls and 3rd Party Adjacency Measurement.",
@@ -3500,12 +3500,12 @@ export const posts: Post[] = [
         type: "p",
         runs: [
           {
-            a: "https://business.twitter.com/en/products/vertical-video-ads.html",
+            a: "https://business.linnet.example/en/products/vertical-video-ads.html",
             r: ["Click here"],
           },
           " to learn how to set up Vertical Video Ads or ",
           {
-            a: "https://business.twitter.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["get in contact"],
           },
           " with an >x< Ads specialist.",
@@ -3582,7 +3582,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1148,
         h: 1002,
-        alt: "X Ads campaign setup screen: Configuration with conversion event and daily budget USD 100.00, Targeting panel, plus audience estimate 100.9M-111.5M and cost estimate 0.16-3.00 (USD).",
+        alt: "Linnet Ads campaign setup screen: Configuration with conversion event and daily budget USD 100.00, Targeting panel, plus audience estimate 100.9M-111.5M and cost estimate 0.16-3.00 (USD).",
       },
       {
         type: "p",
@@ -3599,7 +3599,7 @@ export const posts: Post[] = [
         runs: [
           ">x<’s algorithms and AI capabilities grow more powerful each day, enhancing the relevance of your ads and boosting your ROI. ",
           {
-            a: "https://ads.x.com",
+            a: "https://ads.linnet.example",
             r: [
               {
                 b: ["Launch a Sales campaign on >x< today"],
@@ -3619,7 +3619,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Let's go",
-            href: "https://ads.x.com",
+            href: "https://ads.linnet.example",
             primary: true,
           },
         ],
@@ -3839,7 +3839,7 @@ export const posts: Post[] = [
       {
         type: "caption",
         runs: [
-          "Source: >x< Internal Data (Semantic Core), NFL Tweets from September 8th, 2022- February 12th 2023, US Only.",
+          "Source: >x< Internal Data (Semantic Core), NFL Posts from September 8th, 2022- February 12th 2023, US Only.",
         ],
       },
       {
@@ -3847,7 +3847,7 @@ export const posts: Post[] = [
         runs: [
           "With ",
           {
-            a: "https://business.twitter.com/en/products/amplify-pre-roll.html",
+            a: "https://business.linnet.example/en/products/amplify-pre-roll.html",
             r: ["Amplify Video"],
           },
           ", >x< advertisers can align their brand with premium, brand safe video from the likes of the NFL, NBA, NHL, UFC and Premier League. These pre-roll videos and sponsorships put advertisers center stage during the biggest surges in conversation throughout the season.",
@@ -3924,7 +3924,7 @@ export const posts: Post[] = [
         type: "p",
         runs: [
           {
-            a: "https://business.twitter.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["Get in touch with us"],
           },
           " to learn more or click below to start advertising.",
@@ -3940,7 +3940,7 @@ export const posts: Post[] = [
         items: [
           {
             label: "Let's go",
-            href: "https://ads.twitter.com",
+            href: "https://ads.linnet.example",
             primary: true,
           },
         ],
@@ -4060,7 +4060,7 @@ export const posts: Post[] = [
         type: "image",
         w: 1600,
         h: 900,
-        alt: '"GenZ + Millennials dominate the #BackToSchool audience on X": gender donut (Male 42%, Female 58%) and age bars > 24 26%, 25-34 34%, 35-44 24%, 45+ 17%.',
+        alt: '"GenZ + Millennials dominate the #BackToSchool audience on Linnet": gender donut (Male 42%, Female 58%) and age bars > 24 26%, 25-34 34%, 35-44 24%, 45+ 17%.',
       },
       {
         type: "heading",
@@ -4134,12 +4134,12 @@ export const posts: Post[] = [
         runs: [
           "On >x<, major conversations like back-to-school are vibrant and influential. Our tools have consistently driven ",
           {
-            a: "https://business.x.com/en/success-stories.html",
+            a: "https://business.linnet.example/en/success-stories.html",
             r: ["success"],
           },
           ", proving that >x< is vital for elevating your campaigns and connecting a leaned in, hungry audience. By shaping conversations and influencing purchase decisions, >x< is a cornerstone of any marketing strategy this season. Don't miss out on the #BackToSchool season: ",
           {
-            a: "https://business.x.com/en/form/contact-us.html",
+            a: "https://business.linnet.example/en/form/contact-us.html",
             r: ["reach out to us today"],
           },
           ".",

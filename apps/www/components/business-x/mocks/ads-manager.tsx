@@ -14,7 +14,7 @@ import {
 import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from "recharts"
 
 import { Browser } from "@/components/business-x/mocks/browser"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { ChartContainer, type ChartConfig } from "@/components/ui/chart"
@@ -55,7 +55,7 @@ export function AdsManager({
 function SignIn() {
   return (
     <div className="relative flex h-full flex-col justify-center overflow-hidden bg-gray-100 px-16 py-10">
-      <XLogo className="absolute top-1/2 right-[6%] size-[70%] -translate-y-1/2 text-gray-200" />
+      <LinnetLogo className="absolute top-1/2 right-[6%] size-[70%] -translate-y-1/2 text-gray-200" />
       <h3 className="relative text-heading-32 text-gray-1000">
         Happening
         <br />
@@ -109,7 +109,7 @@ function Workspace({ step }: { step: Exclude<AdsManagerStep, "signin"> }) {
     <div className="flex h-full gap-3 bg-gray-100 p-3 pr-0 pb-0">
       <Nav className="w-32 shrink-0 gap-4 rounded-t-lg bg-background-100 px-3 py-3 text-label-12">
         <div className="flex items-center gap-2 text-label-13 text-gray-1000">
-          <XLogo className="size-4" />
+          <LinnetLogo className="size-4" />
           Ads Manager
         </div>
         <NavList className="gap-3">

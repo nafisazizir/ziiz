@@ -21,12 +21,12 @@ import {
 } from "@/components/ui/input-group"
 
 export const metadata: Metadata = {
-  title: "Help Center | X Business",
+  title: "Help Center | Linnet Business",
   description:
-    "The X Ads Help Center landing of business.x.com rebuilt from ziiz components as shipped.",
+    "The Linnet Ads Help Center landing of business.linnet.example rebuilt from ziiz components as shipped.",
 }
 
-const help = "https://business.x.com/en/help"
+const help = "https://business.linnet.example/en/help"
 
 const contents = [
   {
@@ -36,7 +36,7 @@ const contents = [
   },
   {
     title: "Account Setup",
-    copy: "Learn more about how to get started with your X Ads Manager account and setup requirements.",
+    copy: "Learn more about how to get started with your Linnet Ads Manager account and setup requirements.",
     href: `${help}/account-setup`,
   },
   {
@@ -51,7 +51,7 @@ const contents = [
   },
   {
     title: "Analytics",
-    copy: "Dive deeper into our campaign measurement resources to monitor your ad performance on X.",
+    copy: "Dive deeper into our campaign measurement resources to monitor your ad performance on Linnet.",
     href: `${help}/campaign-measurement-analytics`,
   },
   {
@@ -60,21 +60,21 @@ const contents = [
     href: `${help}/troubleshooting`,
   },
   {
-    title: "X Ads Policies",
-    copy: "Learn about our policies and requirements for ad campaigns and advertisers that are active on X.",
+    title: "Linnet Ads Policies",
+    copy: "Learn about our policies and requirements for ad campaigns and advertisers that are active on Linnet.",
     href: `${help}/ads-policies`,
   },
 ]
 
 const popular = [
   {
-    title: "How X Ads Work",
-    copy: "Here's an overview of how X Ads work, why you see certain ads, your privacy settings, and other options.",
+    title: "How Linnet Ads Work",
+    copy: "Here's an overview of how Linnet Ads work, why you see certain ads, your privacy settings, and other options.",
     href: `${help}/overview/how-x-ads-work`,
   },
   {
     title: "Ads Pricing",
-    copy: "Whether you’re a small business or a large brand, X Ads campaigns can be customized to your budget.",
+    copy: "Whether you’re a small business or a large brand, Linnet Ads campaigns can be customized to your budget.",
     href: `${help}/overview/ads-pricing`,
   },
   {
@@ -84,17 +84,17 @@ const popular = [
   },
   {
     title: "Campaign Setup",
-    copy: "Walk through how to set up your campaigns on X.",
+    copy: "Walk through how to set up your campaigns on Linnet.",
     href: `${help}/campaign-setup`,
   },
   {
     title: "Account Eligibility",
-    copy: "Ensure your business meets the requirements to advertise on X.",
+    copy: "Ensure your business meets the requirements to advertise on Linnet.",
     href: `${help}/account-setup/ads-account-eligibility`,
   },
   {
     title: "Conversion Tracking",
-    copy: "Explore how X can measure your ROAS and connect web experiences with X Ad engagement.",
+    copy: "Explore how Linnet can measure your ROAS and connect web experiences with Linnet Ad engagement.",
     href: `${help}/campaign-measurement-analytics/conversion-tracking-for-websites`,
   },
 ]
@@ -116,11 +116,11 @@ const ctas = [
     title: "Ready to launch a campaign?",
     copy: "Let's dive in! Use this knowledge to craft standout posts and ads that make an impact today.",
     action: "Get started",
-    href: "https://ads.x.com",
+    href: "https://ads.linnet.example",
   },
   {
     title: "Got a big campaign coming up?",
-    copy: "Connect with a X Ads specialist to get personalized help buying ads, launching IOs, and more.",
+    copy: "Connect with a Linnet Ads specialist to get personalized help buying ads, launching IOs, and more.",
     action: "Contact us",
     href: "/showcases/hairline/advertising#contact",
   },
@@ -128,7 +128,7 @@ const ctas = [
     title: "Experiencing another issue?",
     copy: "File a support ticket for specific account-related queries and troubleshooting.",
     action: "Submit a ticket",
-    href: "https://help.x.com/forms/ads",
+    href: "https://help.linnet.example/forms/ads",
   },
 ]
 
@@ -138,8 +138,8 @@ export default function HelpPage() {
   return (
     <BusinessFrame>
       <Hero
-        title="X Ads Help Center"
-        description="You’re in the right place. Here you'll find answers and assistance for all things related to X Ads."
+        title="Linnet Ads Help Center"
+        description="You’re in the right place. Here you'll find answers and assistance for all things related to Linnet Ads."
         actions={
           <InputGroup className="w-full max-w-100">
             <InputGroupAddon align="inline-start">
@@ -191,8 +191,8 @@ export default function HelpPage() {
           </h2>
           <Body className="lg:col-span-4">
             <p>
-              Get quick solutions and answers to your questions in the X Ads
-              Help Center. Browse helpful guides, troubleshoot issues, and
+              Get quick solutions and answers to your questions in the Linnet
+              Ads Help Center. Browse helpful guides, troubleshoot issues, and
               access support.
             </p>
           </Body>

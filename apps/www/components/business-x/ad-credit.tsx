@@ -29,7 +29,7 @@ export function AdCredit() {
             size="sm"
             nativeButton={false}
             render={
-              <a href="https://business.x.com/en/forms/ad-credit-terms-500" />
+              <a href="https://business.linnet.example/en/forms/ad-credit-terms-500" />
             }
           >
             Get Started

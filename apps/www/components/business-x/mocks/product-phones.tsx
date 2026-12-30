@@ -14,7 +14,7 @@ import {
 } from "@/components/business-x/mocks/feed"
 import { Phone } from "@/components/business-x/mocks/phone"
 import { Post } from "@/components/business-x/mocks/post"
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { AspectRatio } from "@/components/ui/aspect-ratio"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
@@ -82,7 +82,7 @@ export function ExplorePhone({ className }: { className?: string }) {
         <Avatar size="sm">
           <AvatarFallback>B</AvatarFallback>
         </Avatar>
-        <XLogo className="size-5" />
+        <LinnetLogo className="size-5" />
         <span className="size-6" />
       </div>
       <Tabs value="For You" className="gap-0">

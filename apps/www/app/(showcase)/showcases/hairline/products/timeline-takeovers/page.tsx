@@ -23,9 +23,9 @@ import { StatTiles } from "@/components/business-x/stat-tiles"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "Timeline Takeovers | X Business",
+  title: "Timeline Takeovers | Linnet Business",
   description:
-    "business.x.com's Timeline Takeovers page rebuilt from ziiz components as shipped.",
+    "business.linnet.example's Timeline Takeovers page rebuilt from ziiz components as shipped.",
 }
 
 const contact = (

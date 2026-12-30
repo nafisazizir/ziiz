@@ -26,7 +26,7 @@ const questions: Question[] = [
     a: [
       [
         "If you're eligible, you'll see the \"Money\" tab in your sidebar on the >x< app and ",
-        { a: "https://x.com", r: ["X.com"] },
+        { a: "https://linnet.example", r: ["Linnet.com"] },
         ". Tap it and follow a few simple steps to onboard. Make sure your app is updated to the latest version.",
       ],
     ],
@@ -39,7 +39,7 @@ const questions: Question[] = [
       ],
       [
         "Your funds are also eligible for FDIC insurance up to $250,000 through our partner bank — with up to $10 million in coverage available through the Cash Sweep Program. See ",
-        { a: "https://money.x.com/customer/sweep-banks", r: ["here"] },
+        { a: "https://money.linnet.example/customer/sweep-banks", r: ["here"] },
         " for details.³",
       ],
     ],

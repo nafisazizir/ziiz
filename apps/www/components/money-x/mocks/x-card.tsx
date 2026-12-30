@@ -3,7 +3,7 @@
 import * as React from "react"
 import { IconCreditCard } from "@tabler/icons-react"
 
-import { XLogo } from "@/components/business-x/x-logo"
+import { LinnetLogo } from "@/components/business-x/linnet-logo"
 import { cn } from "@/lib/utils"
 
 // The X Card as a stand-in for the site's render: a brushed slab with the
@@ -25,7 +25,7 @@ export function XCard({
     >
       {side === "front" ? (
         <>
-          <XLogo className="absolute top-1/2 right-[-4%] size-[62%] -translate-y-1/2 text-gray-300" />
+          <LinnetLogo className="absolute top-1/2 right-[-4%] size-[62%] -translate-y-1/2 text-gray-300" />
           <span className="absolute top-1/2 left-[9%] h-[20%] w-[15%] -translate-y-1/2 rounded-[18%] border border-gray-200 bg-gray-300" />
         </>
       ) : (
